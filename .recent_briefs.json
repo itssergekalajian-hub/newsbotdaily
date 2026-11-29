@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "stories": [
-   {
-    "topic": "Markets",
-    "headline": "Tech Stocks Slide Amid Nvidia Reinstatement Backlash",
-    "tease": "Tech shares tumble as politicians probe Trump's role at Nvidia"
-   },
-   {
-    "topic": "United States",
-    "headline": "Administration Faces Backlash Over Security and AI",
-    "tease": "Trump administration faces mounting pressure over AI national security"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Riyadh Scrambles for Air Defense Under Fire",
-    "tease": "Saudi Arabia urgently requests air defense interceptors from allies"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Zelenskyy Urges Immediate Winter Air Defense Deployment",
-    "tease": "Ukraine demands urgent anti-air missiles as winter strikes intensify"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Legal Clashes and Tragic Remnants Around Globe",
-    "tease": "States file lawsuits over AI as Syria faces explosive toll"
-   },
-   {
-    "topic": "Football",
-    "headline": "Tottenham Secures Future With Midfield Prodigy Williams-Ba",
-    "tease": "Tottenham secures rising teenage sensation with long-term deal"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Congressional Showdowns and Middle East Supply Deadlines",
-    "tease": "Key hearings and diplomatic decisions set to reshape coming days"
-   }
-  ]
- },
- {
   "date": "2026-11-25",
   "stories": [
    {
@@ -166,6 +126,51 @@
     "topic": "What to Watch",
     "headline": "Spanish Elections and European Budget Battles Ahead",
     "tease": "Crucial weekend snap elections and impending diplomatic deadlines ahead next week"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Netanyahu Proposes Rival Takes Office First",
+    "tease": "Netanyahu offers to step aside first in dramatic unity government proposal"
+   },
+   {
+    "topic": "Europe",
+    "headline": "Spain Votes as Right Prepares for Victory",
+    "tease": "Spanish voters head to polls with conservatives poised to oust left"
+   },
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Ukraine Restricts Strike Coverage Amid Winter Strain",
+    "tease": "Kyiv tightens blackout on Russian strikes as frontline peace talk builds"
+   },
+   {
+    "topic": "United States",
+    "headline": "Regulators Shutter United Fidelity Bank",
+    "tease": "Federal regulators shut down century-old bank in largest failure since 2024"
+   },
+   {
+    "topic": "Asia",
+    "headline": "Taiwan Counts Ballots Under Beijing's Gaze",
+    "tease": "Taiwan counts local election ballots as Beijing monitors high-stakes races"
+   },
+   {
+    "topic": "Football",
+    "headline": "Manchester United Plunges Into Historic Crisis",
+    "tease": "Manchester United slumps to worst European defensive record in decades"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs Cover Vienna London and Sanaa",
+    "tease": "Technology clashes and military alerts unfold around the globe"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Spain Decides Its Future While Israeli Coalition Talks Beg",
+    "tease": "Crucial elections and leadership negotiations loom across the globe"
    }
   ]
  }
