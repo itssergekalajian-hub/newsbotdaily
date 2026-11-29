@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A clean, vivid, high-impact photorealistic global collage set against a dramatic curved Earth horizon, seamlessly blending visual elements from the day's top events: a damaged grey naval warship smoking against a Mediterranean harbor, emergency searchlights cutting through urban concrete rubble, and a silver robotic planetary probe gliding past a sunlit cratered world. Vertical 4:5 editorial composition with naturally rich cinematic lighting and atmospheric color, no text.",
- "comment_question": "Which of today's headlines surprised or alarmed you the most?",
+ "cover_scene_prompt": "A clean, vivid, high-impact photorealistic global collage with a dramatic Earth horizon against deep space. In the foreground, an emergency humanitarian vest rests beside concrete dust, a set of heavy steel chains hangs locked across glass commercial doors, and distant ocean waves reflect glowing orange light from a smoking offshore vessel. Vertical 4:5 editorial composition with naturally rich atmospheric lighting and sharp textures; no text.",
+ "comment_question": "Which of today's stories impacts your perspective on global events the most?",
  "slides": [
   {
-   "region": "Libya",
-   "headline": "RUSSIAN WARSHIP **SINKS IN LIBYA** AFTER A SUSPECTED UKRAINIAN **DRONE STRIKE** AT DOCKS",
-   "caption": "A suspected drone attack struck the Russian navy corvette Merkury while docked for refueling at the Benghazi naval base, causing a massive explosion and sinking the vessel. Satellite imagery verified by international observers confirmed heavy smoke rising from the destroyed ship at the eastern Libyan port.",
-   "scene_prompt": "A dramatic dawn photorealistic shot of a grey naval warship docked beside an industrial concrete pier in Benghazi, thick black smoke and bright orange flames rising from the ruptured hull across calm harbor waters. Vertical 4:5 composition, documentary maritime photography, no text.",
-   "badge": "WARSHIP SUNK",
-   "photo": 33,
-   "source_post": 33,
-   "source_url": "https://www.upi.com/Top_News/World-News/2026/11/22/libya-russia-ukraine-naval-attack/3851795380483/"
+   "region": "Middle East",
+   "headline": "**TWO AID WORKERS** ARE DEAD AFTER AN AIRSTRIKE HITS A MARKED **CLINIC IN GAZA**",
+   "caption": "An Israeli airstrike directly struck a Doctors Without Borders clinic in Gaza City, killing two staff members. The medical charity emphasized that its facility was clearly marked with logos and coordinates had been provided to the Israeli military.",
+   "scene_prompt": "Photorealistic 4:5 editorial medium shot of an outdoor medical compound in Gaza, showing concrete walls marked with medical humanitarian insignia, rubble scattered across the courtyard, and medical personnel standing somberly under overcast daylight.",
+   "badge": "2 KILLED",
+   "photo": 21,
+   "source_post": 21,
+   "source_url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
   },
   {
-   "region": "Mexico",
-   "headline": "MEXICAN FORCES CAPTURE **MOST WANTED CARTEL BOSS** IN BLOODY FIREFIGHT LEAVING **ELEVEN DEAD**",
-   "caption": "Mexican military special forces arrested fugitive cartel leader Fausto Isidro Meza Flores following an intense gun battle in the northern state of Sinaloa. The violent confrontation left 11 people dead and triggered widespread panic across the city of Guasave.",
-   "scene_prompt": "A gritty editorial photo of Mexican military special forces in tactical camouflage gear guarding a dusty street in northern Mexico, armored olive-drab vehicles positioned along a perimeter under bright desert daylight. Vertical 4:5 composition, photojournalism style, no text.",
-   "badge": "11 KILLED",
+   "region": "Markets",
+   "headline": "REGULATORS SEIZE UNITED FIDELITY BANK MARKING THE **BIGGEST AMERICAN BANK COLLAPSE** IN **TWO YEARS**",
+   "caption": "Regulators have officially closed United Fidelity Bank after 112 years of operation, marking the largest American bank failure since 2024. The shutdown is estimated to cost the Federal Deposit Insurance Corporation approximately 1.83 billion dollars.",
+   "scene_prompt": "Photorealistic 4:5 editorial shot of modern glass double doors of a financial institution closed shut, secured firmly with a heavy steel chain and brass padlock, with the quiet interior teller counters dimly visible in soft afternoon light.",
+   "badge": "$1.8B IMPACT",
+   "photo": 25,
+   "source_post": 25,
+   "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5"
+  },
+  {
+   "region": "Central Asia",
+   "headline": "A DEVASTATING EXPLOSION NEAR AN AFGHAN SCHOOL KILLS **TEN STUDENTS** AND **INJURES OVER ONE HUNDRED**",
+   "caption": "At least ten students were killed and over one hundred people injured after explosives at a nearby depot ignited next to an Afghan middle school in Kunar. Officials reported that the blast was caused by severe negligence and an active investigation remains underway.",
+   "scene_prompt": "Photorealistic 4:5 documentary photograph of a damaged rural school courtyard in eastern Afghanistan, with shattered clay walls, scattered schoolbooks, and emergency responders assisting victims under dusty morning sunlight.",
+   "badge": "10 DEAD",
    "photo": null,
-   "source_post": 1,
-   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRGJ0ZlNfMk15LUxiOFhwZHhFVXlLM0pNcV8yU0JzSElqVkZTZHprRm1ZUl84SS1wY0kyTExIUXF3SEE1WXk5T2c3YTR4SHZWc2N6V3VvWnlOVHpJUW9RemlLQkRmNEdxUmFwQW9oSF95eE5aNU5fRmU5dXh3bXFRRGdoNVl6eFFXcmMxcHAtNTlreVRaLUtSVVFR?oc=5"
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Ukraine",
-   "headline": "RESCUERS PULL **SURVIVORS FROM DEBRIS** AFTER DEADLY RUSSIAN STRIKES HIT **APARTMENTS NEAR KYIV**",
-   "caption": "Emergency teams in Ukraine worked through the wreckage of a collapsed residential building near Kyiv after heavy Russian aerial bombardments struck the region. Rescuers successfully pulled a seven-year-old boy alive from the debris after fourteen hours as casualty counts continued to climb.",
-   "scene_prompt": "A poignant photorealistic rescue scene in a Kyiv suburb, where emergency responders wearing helmets and reflective protective jackets carefully navigate broken concrete slabs and tangled rebar beneath an overcast grey sky. Vertical 4:5 composition, authentic news photography, no text.",
-   "badge": "BOY RESCUED",
+   "region": "Europe",
+   "headline": "SEPARATED FAMILIES CELEBRATE EMOTIONAL REUNIONS AS **MORE UKRAINIAN CHILDREN** ARE **SAFELY BROUGHT HOME**",
+   "caption": "Additional Ukrainian children have safely reunited with their families after enduring prolonged separations caused by the war. Repatriation teams and humanitarian workers continue complex cross-border rescue operations to return separated minors home.",
+   "scene_prompt": "Photorealistic 4:5 candid portrait of Ukrainian mothers tearfully embracing their young children outdoors next to a passenger bus, with warm wool coats, bright blue-and-yellow knit scarves, and authentic emotional relief.",
+   "badge": "REUNITED",
+   "photo": 16,
+   "source_post": 16,
+   "source_url": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine"
+  },
+  {
+   "region": "Energy",
+   "headline": "AN OIL TANKER CATCHES FIRE AFTER **STRIKING A NAVAL MINE** NEAR THE **STRAIT OF HORMUZ**",
+   "caption": "An oil tanker caught fire in the strategic Strait of Hormuz after detonating a naval mine. Nearby commercial vessels abruptly changed course as regional naval forces responded to the emergency.",
+   "scene_prompt": "Photorealistic 4:5 maritime scene of a commercial oil supertanker billowing thick gray smoke on open waters near a rugged desert coastline, with naval rescue tugboats spraying water cannons across choppy turquoise sea.",
+   "badge": "TANKER FIRE",
+   "photo": null,
+   "source_post": 37,
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+  },
+  {
+   "region": "Society",
+   "headline": "THOUSANDS MARCH ACROSS FRANCE IN **NATIONWIDE PROTESTS** DEMANDING IMMEDIATE ACTION AGAINST **GENDER-BASED VIOLENCE**",
+   "caption": "Demonstrators filled streets across France in large-scale rallies demanding stronger government protections against violence toward women. Organizers called for sweeping legal reforms and increased funding to tackle femicide and domestic abuse nationwide.",
+   "scene_prompt": "Photorealistic 4:5 street protest in central Paris showing a sea of demonstrators holding large crimson banners, united under clear autumn skies with historic Parisian architecture framing the passionate gathering.",
+   "badge": "NATIONWIDE",
+   "photo": 15,
+   "source_post": 15,
+   "source_url": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women"
+  },
+  {
+   "region": "Technology",
+   "headline": "CLASSIFIED REPORT REVEALS IRANIAN FORCES UTILIZED **SPACEX STARLINK TERMINALS** DURING **MILITARY CONFLICT** WITH AMERICA",
+   "caption": "A classified briefing revealed Iranian military forces operated SpaceX Starlink terminals as backup communication links during recent clashes with the United States. The satellite units were brought online after American strikes disabled conventional Iranian military networks.",
+   "scene_prompt": "Photorealistic 4:5 editorial still of a white Starlink phased-array satellite dish mounted inconspicuously atop a weathered concrete rooftop in a Middle Eastern urban setting, with overcast skies and radio towers in the background.",
+   "badge": "INTEL REPORT",
+   "photo": null,
+   "source_post": 32,
+   "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+  },
+  {
+   "region": "Markets",
+   "headline": "THE TRUMP FAMILY BACKED CRYPTO TOKEN WLFI **CRASHES OVER FIFTY PERCENT** TO AN **ALL-TIME LOW**",
+   "caption": "The Trump-backed World Liberty Financial token plunged more than 50 percent overnight to roughly 0.016 dollars. Project leaders attributed the dramatic sell-off to trading dynamics on major exchanges as market losses mounted.",
+   "scene_prompt": "Photorealistic 4:5 close-up of a digital financial trading monitor displaying steep red candlestick charts and tumbling market indicators, bathed in moody neon red and cool amber lighting in a trading room.",
+   "badge": "DOWN 50%",
+   "photo": null,
+   "source_post": 31,
+   "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5"
+  },
+  {
+   "region": "Sports",
+   "headline": "MANCHESTER UNITED HITS ROCK BOTTOM AFTER CONCEDING **FORTY GOALS** IN A **HISTORIC SEASON COLLAPSE**",
+   "caption": "Manchester United has conceded 40 goals across all competitions this season, the worst defensive record among Europe's top five leagues. The club has managed only one victory through twelve Premier League fixtures, lingering near the relegation zone.",
+   "scene_prompt": "Photorealistic 4:5 editorial sports portrait of a dejected football captain in a red jersey standing on a floodlit pitch with hands pressed together over his face, surrounded by blurred stadium lights and rainy grass.",
+   "badge": "40 CONCEDED",
    "photo": 23,
    "source_post": 23,
-   "source_url": "https://www.azernews.az/region/267888.html"
+   "source_url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss"
   },
   {
-   "region": "United States",
-   "headline": "MASKED ICE AGENTS SPARK **FIERCE OUTRAGE** AFTER ARRESTING PASSENGERS AT **SEATTLE AIRPORT GATE**",
-   "caption": "Masked Immigration and Customs Enforcement officers boarded a jet bridge at Seattle-Tacoma International Airport to detain a passenger boarding a Los Angeles-bound flight. Washington Governor Bob Ferguson strongly condemned the operation, calling the confrontation chilling and horrific.",
-   "scene_prompt": "An eye-level editorial view down an airport terminal jet bridge corridor with polished floors and glass windows, where law enforcement officers in dark tactical jackets conduct an enforcement action near a boarding gate. Vertical 4:5 composition, realistic interior lighting, no text.",
-   "badge": "AIRPORT DETENTION",
-   "photo": 17,
-   "source_post": 17,
-   "source_url": "https://www.dw.com/en/us-ice-arrests-2-at-seattle-airport-in-chilling-scenes-governor/a-80012480?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "Baltic Sea",
-   "headline": "RUSSIAN CARGO VESSEL **BURSTS INTO FLAMES** IN BALTIC SEA AFTER **DEADLY DRONE STRIKE**",
-   "caption": "A Russian cargo vessel caught fire in the Gulf of Finland following a suspected sea drone strike in regional waters. Finnish officials warned that the incident demonstrates how the war in Ukraine is actively spilling over into Baltic maritime corridors.",
-   "scene_prompt": "A photorealistic maritime view across cold grey choppy waters of the Gulf of Finland, showing a large blue commercial container ship adrift with white and grey smoke rising from damaged containers on deck. Vertical 4:5 composition, natural northern coastal daylight, no text.",
-   "badge": "BALTIC ESCALATION",
-   "photo": 18,
-   "source_post": 18,
-   "source_url": "https://www.france24.com/en/europe/20261122-live-finland-says-war-spilling-over-after-baltic-sea-drone-strike-on-russian-cargo-ship"
-  },
-  {
-   "region": "Global",
-   "headline": "UN CLIMATE SUMMIT **ENDS IN TOTAL COLLAPSE** AS NATIONS REJECT **FOSSIL FUEL DEAL**",
-   "caption": "Negotiations at the COP31 climate conference in Antalya collapsed after running two days into overtime when delegates rejected the final draft agreement. The proposed deal sparked widespread outrage among the European Union and developing nations because it omitted any explicit mention of fossil fuels.",
-   "scene_prompt": "A photorealistic wide-angle interior of an expansive international summit plenary hall, featuring tired delegates in business suits whispering anxiously beneath bright ceiling floodlights and large blue conference backdrops. Vertical 4:5 composition, sharp editorial detail, no text.",
-   "badge": "TALKS COLLAPSE",
-   "photo": 9,
-   "source_post": 9,
-   "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRG9odk56QnZYYWdjalF0a2Zfc2hfLVUyUFVuVHh0aHN1TUFMTmNJbEhzYjRIWnctNDFxX3p1Zl9RY3h1VzZLbzBMWjB4cnh1cFNoX1NXY3EyaEF1VXlvWGkwSUlFa1dYUFRMcUxEbFNPa2FaUmkwRW90TUJXQklock10QXhlSVNpWHhIM2hPTmlxSWZRTmRINEZiTHI3cGlMLTRiUEVCQkk?oc=5"
-  },
-  {
-   "region": "Sudan",
-   "headline": "DRONES HIT **UNITED NATIONS BUILDING** IN SUDAN CAPITAL SPARKING ALARM OVER **HUMANITARIAN SAFETY**",
-   "caption": "A drone attack struck and damaged a United Nations facility located in a civilian residential neighborhood of Khartoum, Sudan. Humanitarian officials condemned the strike as unacceptable and raised grave concerns about the escalating perils confronting aid workers.",
-   "scene_prompt": "A photorealistic documentary view of a sun-baked urban neighborhood in Khartoum, showing fractured ochre brick walls, shattered windows, and scattered debris around a compound gate under a harsh midday sun. Vertical 4:5 composition, documentary journalism style, no text.",
-   "badge": "UN FACILITY HIT",
-   "photo": 34,
-   "source_post": 34,
-   "source_url": "https://www.dw.com/en/sudan-drones-hit-un-building-residential-area-in-khartoum/a-80015122?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "California",
-   "headline": "CALIFORNIA SURFER **SURVIVES SHARK ATTACK** AFTER MASSIVE TWENTY FOOT PREDATOR **SHREDS SURFBOARD**",
-   "caption": "Jack Canigiula, a 21-year-old surfer, was launched into the air off Santa Barbara when a 20-foot great white shark clamped down on his board. He miraculously escaped without a scratch, though the predator tore massive chunks out of the shredded surfboard.",
-   "scene_prompt": "A photorealistic shot of a wet surfboard resting on a rocky California beach, featuring a massive jagged semi-circular bite taken out of the tail with foam exposed, overlooking breaking ocean waves. Vertical 4:5 composition, golden hour coastal lighting, no text.",
-   "badge": "SURFBOARD SHREDDED",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://nypost.com/2026/11/22/us-news/california-surfers-chilling-encounter-with-20ft-great-white-shark-off-santa-barbara/"
-  },
-  {
-   "region": "South Korea",
-   "headline": "SOUTH KOREA EDUCATION MINISTER **RESIGNS IN DISGRACE** FOLLOWING SHOCKING **AI EXAM CHEATING SCANDAL**",
-   "caption": "South Korea Education Minister Choi Kyo-jin stepped down after a national cheating scandal involving miniature cameras and artificial intelligence exposed major security flaws. The confession from a top test scorer triggered nationwide anxiety just days before the high-stakes suneung university entrance exams.",
-   "scene_prompt": "A photorealistic editorial photo inside a Seoul government briefing room, showing an official in a dark suit offering a formal bow at a lectern packed with press microphones under cool studio lighting. Vertical 4:5 composition, solemn atmosphere, no text.",
-   "badge": "MINISTER RESIGNS",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams"
-  },
-  {
-   "region": "Science",
-   "headline": "EUROPEAN AND JAPANESE SPACECRAFT **REACHES MERCURY ORBIT** AFTER AN EPIC **EIGHT YEAR JOURNEY**",
-   "caption": "The joint European-Japanese BepiColombo probe has entered orbit around Mercury after an eight-year interplanetary voyage from Earth. Scientists confirmed the spacecraft is safe and functioning despite investigating a brief software glitch during its arrival thruster burn.",
-   "scene_prompt": "A stunning photorealistic render of the metallic BepiColombo probe in space, its solar arrays gleaming in harsh unfiltered sunlight against the backdrop of Mercury's heavily cratered grey surface and deep velvet black space. Vertical 4:5 composition, scientific realism, no text.",
-   "badge": "MERCURY ORBIT",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.space.com/space-exploration/missions/esa-jaxa-bepicolomobo-mission-mercury-orbit-arrival"
+   "region": "Conflict",
+   "headline": "A RUSSIAN STRIKE DESTROYS **CRUCIAL GRAIN STOCKS** IN ODESA ON **HOLODOMOR REMEMBRANCE DAY**",
+   "caption": "A Russian military strike tore through agricultural infrastructure in Odesa, destroying vital stockpiles of Ukrainian grain. The attack occurred on Holodomor Remembrance Day, a solemn national observance commemorating the historical famine.",
+   "scene_prompt": "Photorealistic 4:5 interior shot of an expansive agricultural warehouse in Odesa with a shattered metal roof, beams of cold daylight shining through onto large mounds of scorched grain and twisted steel girders.",
+   "badge": "GRAIN STRIKE",
+   "photo": 38,
+   "source_post": 38,
+   "source_url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
   }
  ],
- "date": "2026-11-23",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nA suspected drone attack struck the Russian navy corvette Merkury while docked for refueling at the Benghazi naval base, causing a massive explosion and sinking the vessel.\n\nMexican military special forces arrested fugitive cartel leader Fausto Isidro Meza Flores following an intense gun battle in the northern state of Sinaloa. The violent confrontation left 11 people dead and triggered widespread panic across the city of Guasave.\n\nEmergency teams in Ukraine worked through the wreckage of a collapsed residential building near Kyiv after heavy Russian aerial bombardments struck the region.\n\nMasked Immigration and Customs Enforcement officers boarded a jet bridge at Seattle-Tacoma International Airport to detain a passenger boarding a Los Angeles-bound flight.\n\nA Russian cargo vessel caught fire in the Gulf of Finland following a suspected sea drone strike in regional waters. Finnish officials warned that the incident demonstrates how the war in Ukraine is actively spilling over into Baltic maritime corridors.\n\nNegotiations at the COP31 climate conference in Antalya collapsed after running two days into overtime when delegates rejected the final draft agreement.\n\nA drone attack struck and damaged a United Nations facility located in a civilian residential neighborhood of Khartoum, Sudan.\n\nJack Canigiula, a 21-year-old surfer, was launched into the air off Santa Barbara when a 20-foot great white shark clamped down on his board. He miraculously escaped without a scratch, though the predator tore massive chunks out of the shredded surfboard.\n\nSouth Korea Education Minister Choi Kyo-jin stepped down after a national cheating scandal involving miniature cameras and artificial intelligence exposed major security flaws.\n\nThe joint European-Japanese BepiColombo probe has entered orbit around Mercury after an eight-year interplanetary voyage from Earth.\n\nWhich of today's headlines surprised or alarmed you the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-11-29",
+ "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nAn Israeli airstrike directly struck a Doctors Without Borders clinic in Gaza City, killing two staff members. The medical charity emphasized that its facility was clearly marked with logos and coordinates had been provided to the Israeli military.\n\nRegulators have officially closed United Fidelity Bank after 112 years of operation, marking the largest American bank failure since 2024.\n\nAt least ten students were killed and over one hundred people injured after explosives at a nearby depot ignited next to an Afghan middle school in Kunar.\n\nAdditional Ukrainian children have safely reunited with their families after enduring prolonged separations caused by the war.\n\nAn oil tanker caught fire in the strategic Strait of Hormuz after detonating a naval mine. Nearby commercial vessels abruptly changed course as regional naval forces responded to the emergency.\n\nDemonstrators filled streets across France in large-scale rallies demanding stronger government protections against violence toward women.\n\nA classified briefing revealed Iranian military forces operated SpaceX Starlink terminals as backup communication links during recent clashes with the United States.\n\nThe Trump-backed World Liberty Financial token plunged more than 50 percent overnight to roughly 0.016 dollars. Project leaders attributed the dramatic sell-off to trading dynamics on major exchanges as market losses mounted.\n\nManchester United has conceded 40 goals across all competitions this season, the worst defensive record among Europe's top five leagues. The club has managed only one victory through twelve Premier League fixtures, lingering near the relegation zone.\n\nA Russian military strike tore through agricultural infrastructure in Odesa, destroying vital stockpiles of Ukrainian grain. The attack occurred on Holodomor Remembrance Day, a solemn national observance commemorating the historical famine.\n\nWhich of today's stories impacts your perspective on global events the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
 }
