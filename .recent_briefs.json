@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-11-25",
-  "stories": [
-   {
-    "topic": "Trade Policy",
-    "headline": "Trump Proposes Sweeping Tariffs on Global Partners",
-    "tease": "Washington prepares sweeping tariffs targeting key allies and economic rivals"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Nvidia Scrutiny Intensifies as Huang Faces Backlash",
-    "tease": "Jensen Huang admits conduct breaches as political scrutiny mounts"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Tech Rout Sinks Nasdaq Amid Tariff Fears",
-    "tease": "Wall Street slides as artificial intelligence valuations come under pressure"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Saudi Forces Intercept Houthis as Netanyahu Trial Wobbles",
-    "tease": "Regional strikes escalate while Israeli judges recommend dropping Netanyahu charges"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Kyiv Resets Central Europe Ties as Strategy Shifts",
-    "tease": "Zelenskyy requests funding as Hungarian relations begin fresh chapter"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Migrant Influx and Space Data Approvals",
-    "tease": "Record migration hits Spanish islands alongside federal approvals in space"
-   },
-   {
-    "topic": "Football",
-    "headline": "European Heavyweights Cruise Through Champions League",
-    "tease": "Real Madrid and Barcelona secure dominant continental victories"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Crucial Energy Summits and Transatlantic Trade Clashes",
-    "tease": "Major trade deadlines and regional security summits approach"
-   }
-  ]
- },
- {
   "date": "2026-11-26",
   "stories": [
    {
@@ -171,6 +126,51 @@
     "topic": "What to Watch",
     "headline": "Spain Decides Its Future While Israeli Coalition Talks Beg",
     "tease": "Crucial elections and leadership negotiations loom across the globe"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "stories": [
+   {
+    "topic": "Europe",
+    "headline": "Record Turnout in High Stakes Spanish Election",
+    "tease": "Record voter turnout sweeps Spain as right wing challenges Sanchez"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Mine Hits Tanker in Strait of Hormuz",
+    "tease": "Tanker catches fire as Iran vows to keep Hormuz shut"
+   },
+   {
+    "topic": "Israel",
+    "headline": "Netanyahu and Eisenkot Talks End Inconclusively",
+    "tease": "Netanyahu unity government offer collapses after inconclusive talks"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Black Friday Boom Contrasts Crypto Plunge",
+    "tease": "Holiday shoppers spend big while Trump crypto token plunges"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Pentagon Reviews Alleged Iranian Starlink Usage",
+    "tease": "Pentagon examines reports Iran tapped Starlink during conflict"
+   },
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Russian Strikes Hit Odesa Grain Infrastructure",
+    "tease": "Russian strikes devastate Odesa grain depot on memorial day"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Developments Across Haiti Spain and Space",
+    "tease": "Salvadoran forces deploy to Haiti as Spanish football condemns racism"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Spain Coalition Formation and Middle East Shipping",
+    "tease": "Spanish election aftermath and Hormuz shipping threats ahead"
    }
   ]
  }
