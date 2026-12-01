@@ -50,6 +50,24 @@ MAX_SLIDES = MAX_STORIES + 2      # cover + stories + closing follow slide
 CAPTION_HEADER = "Here's What Happened in the World in the Last 24 Hours:"
 CAPTION_FOOTER = (
     "Follow @midworlddaily — join our live 24/7 Telegram channels via the link in bio.")
+CAPTION_VARIANTS = (
+    (
+        CAPTION_HEADER,
+        CAPTION_FOOTER,
+    ),
+    (
+        "Your 24-Hour World News Brief:",
+        "Follow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio.",
+    ),
+    (
+        "The World in the Last 24 Hours: The Stories That Matter",
+        "Follow @midworlddaily — find our live 24/7 Telegram channels through the link in bio.",
+    ),
+    (
+        "Today's Global News: A 24-Hour Brief",
+        "Follow @midworlddaily. Get live 24/7 Telegram updates through the link in bio.",
+    ),
+)
 BRAND = "MIDWORLD DAILY"
 IG_HANDLE = os.getenv("IG_HANDLE", "@midworlddaily").strip() or "@midworlddaily"
 if not IG_HANDLE.startswith("@"):
@@ -462,17 +480,32 @@ def _safe_instagram_copy(text: str) -> str:
     return text.replace(protected_handle, IG_HANDLE)
 
 
+def _caption_boilerplate(day: dt.date | str | None = None) -> tuple[str, str]:
+    if isinstance(day, str):
+        try:
+            day = dt.date.fromisoformat(day)
+        except ValueError:
+            day = None
+    index = day.toordinal() % len(CAPTION_VARIANTS) if day else 0
+    return CAPTION_VARIANTS[index]
+
+
 def _fit_caption(caption: str, limit: int = 2180,
-                 comment_question: str = "") -> str:
+                 comment_question: str = "",
+                 day: dt.date | str | None = None) -> str:
     """Keep the ordered story copy, question, header, and footer within limit."""
-    limit = max(limit, len(CAPTION_HEADER) + len(CAPTION_FOOTER) + 4)
+    header, footer = _caption_boilerplate(day)
+    limit = max(limit, len(header) + len(footer) + 4)
     text = str(caption or "").strip()
-    if text.startswith(CAPTION_HEADER):
-        body = text[len(CAPTION_HEADER):].strip()
-    else:
-        body = text
-    if body.endswith(CAPTION_FOOTER):
-        body = body[:-len(CAPTION_FOOTER)].rstrip()
+    for existing_header, _ in CAPTION_VARIANTS:
+        if text.startswith(existing_header):
+            text = text[len(existing_header):].strip()
+            break
+    body = text
+    for _, existing_footer in CAPTION_VARIANTS:
+        if body.endswith(existing_footer):
+            body = body[:-len(existing_footer)].rstrip()
+            break
     existing_paragraphs = re.split(r"\n\s*\n", body)
     if (existing_paragraphs
             and re.search(r"24/7 live breaking wire & market alerts",
@@ -488,10 +521,10 @@ def _fit_caption(caption: str, limit: int = 2180,
         paragraphs.pop()
 
     def assemble(stories: list[str], prompt: str) -> str:
-        parts = [CAPTION_HEADER, *stories]
+        parts = [header, *stories]
         if prompt:
             parts.append(prompt)
-        parts.append(CAPTION_FOOTER)
+        parts.append(footer)
         return "\n\n".join(parts)
 
     for index in sorted(range(len(paragraphs)),
@@ -507,7 +540,7 @@ def _fit_caption(caption: str, limit: int = 2180,
         return result
 
     stories = "\n\n".join(paragraphs)
-    fixed_length = (len(CAPTION_HEADER) + 2 + 2 + len(CAPTION_FOOTER)
+    fixed_length = (len(header) + 2 + 2 + len(footer)
                     + (len(question) + 2 if question else 0))
     available = max(0, limit - fixed_length - 3)
     truncated = stories[:available]
@@ -522,7 +555,7 @@ def _fit_caption(caption: str, limit: int = 2180,
     if len(result) <= limit:
         return result
     question_space = max(
-        0, limit - len(CAPTION_HEADER) - len(CAPTION_FOOTER) - 4)
+        0, limit - len(header) - len(footer) - 4)
     question = question[:max(0, question_space - 3)].rsplit(" ", 1)[0].rstrip()
     if question:
         question += "..."
@@ -1422,7 +1455,7 @@ def render() -> None:
     deck["comment_question"] = str(deck.get("comment_question", "")).strip()
     deck["caption"] = _fit_caption(
         deck.get("caption", ""),
-        comment_question=deck["comment_question"])
+        comment_question=deck["comment_question"], day=day)
     total = MAX_SLIDES
     date_text = f"{day:%d %B %Y}"
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -1593,31 +1626,116 @@ def _wait_for_container(container_id: str, token: str, graph: str,
         f"{json.dumps(payload, ensure_ascii=False)}")
 
 
-def _is_transient_ingestion_error(exc: Exception) -> bool:
+def _meta_error_payload(exc: Exception) -> dict:
     response = getattr(exc, "response", None)
-    payload = {}
     if response is not None:
         try:
             payload = response.json()
         except ValueError:
-            pass
-    if not payload:
-        message = str(exc)
-        json_start = message.find("{")
-        if json_start >= 0:
-            try:
-                payload = json.loads(message[json_start:])
-            except ValueError:
-                pass
-    if not isinstance(payload, dict):
+            payload = {}
+        if isinstance(payload, dict) and payload:
+            return payload
+    message = str(exc)
+    json_start = message.find("{")
+    if json_start >= 0:
+        try:
+            payload = json.loads(message[json_start:])
+        except ValueError:
+            payload = {}
+        if isinstance(payload, dict):
+            return payload
+    return {}
+
+
+def _is_transient_ingestion_error(
+        exc: Exception, allow_container_error_status: bool = False) -> bool:
+    response = getattr(exc, "response", None)
+    if response is not None and getattr(response, "status_code", None) == 403:
         return False
-    if str(payload.get("status_code", "")).upper() == "ERROR":
-        return True
+    if re.search(r"\bHTTP(?:Error)?\s+403\b", str(exc), re.IGNORECASE):
+        return False
+
+    payload = _meta_error_payload(exc)
     error = payload.get("error")
-    return (isinstance(error, dict)
-            and str(error.get("code")) in {
-                "2207032", "2207001", "2207003", "2207053",
-            })
+    if not isinstance(error, dict):
+        error = {}
+    code = str(error.get("code", payload.get("code", "")))
+    error_codes = {
+        code,
+        str(error.get("error_subcode", "")),
+        str(error.get("subcode", "")),
+        str(payload.get("error_subcode", "")),
+        str(payload.get("subcode", "")),
+    }
+    if "4" in error_codes or error_codes.intersection(
+            {"2207051", "2207042", "2207050"}):
+        return False
+    if code in {"2207032", "2207001", "2207003", "2207053"}:
+        return True
+    return (
+        allow_container_error_status
+        and str(payload.get("status_code", "")).upper() == "ERROR"
+    )
+
+
+def _ambiguous_media_publish_error(exc: Exception) -> bool:
+    response = getattr(exc, "response", None)
+    if isinstance(exc, requests.exceptions.Timeout):
+        return True
+    if response is not None:
+        status = getattr(response, "status_code", None)
+        if status is not None and 500 <= status < 600:
+            return True
+    payload = _meta_error_payload(exc)
+    error = payload.get("error")
+    if not isinstance(error, dict):
+        error = {}
+    error_codes = {
+        str(error.get("code", "")),
+        str(error.get("error_subcode", "")),
+        str(error.get("subcode", "")),
+        str(payload.get("code", "")),
+        str(payload.get("error_subcode", "")),
+        str(payload.get("subcode", "")),
+    }
+    return "2207051" in error_codes
+
+
+def _verify_published_recently(
+        uid: str, tok: str, graph: str, caption: str) -> str | None:
+    time.sleep(15)
+    response = requests.get(
+        f"{graph}/{uid}/media",
+        params={
+            "fields": "id,caption,timestamp,media_type",
+            "limit": 5,
+            "access_token": tok,
+        },
+        timeout=30,
+    )
+    response.raise_for_status()
+    payload = _meta_response_json(response, "verify recent media")
+    expected_prefix = "".join(caption.split())[:60]
+    now = dt.datetime.now(dt.timezone.utc)
+    cutoff = now - dt.timedelta(minutes=15)
+    for item in payload.get("data", []):
+        if item.get("media_type") != "CAROUSEL_ALBUM" or not item.get("id"):
+            continue
+        actual_prefix = "".join(str(item.get("caption", "")).split())[:60]
+        caption_matches = bool(expected_prefix) and actual_prefix.startswith(
+            expected_prefix)
+        try:
+            timestamp = dt.datetime.fromisoformat(
+                str(item.get("timestamp", "")).replace("Z", "+00:00"))
+            if timestamp.tzinfo is None:
+                timestamp = timestamp.replace(tzinfo=dt.timezone.utc)
+            timestamp = timestamp.astimezone(dt.timezone.utc)
+        except ValueError:
+            timestamp = None
+        is_recent = timestamp is not None and cutoff <= timestamp <= now
+        if is_recent or caption_matches:
+            return str(item["id"])
+    return None
 
 
 def check_auth() -> None:
@@ -1665,9 +1783,9 @@ def publish() -> None:
 
     caption = _fit_caption(
         deck.get("caption", ""),
-        comment_question=deck.get("comment_question", ""))
-    if not caption.startswith(
-            "Here's What Happened in the World in the Last 24 Hours:"):
+        comment_question=deck.get("comment_question", ""), day=day)
+    if not any(caption.startswith(header)
+               for header, _ in CAPTION_VARIANTS):
         raise RuntimeError("deck is missing its formatted 24-hour caption")
     if len(caption) > 2200:
         raise RuntimeError(
@@ -1690,8 +1808,11 @@ def publish() -> None:
         raise RuntimeError(
             f"carousel must contain exactly {MAX_SLIDES} numbered JPEG images")
     published_id = None
+    verified_after_2207051 = False
+    child_creation_count = 0
     try:
         for carousel_attempt in range(1, 4):
+            parent_waiting = False
             try:
                 children = []
                 for f in files:
@@ -1701,7 +1822,11 @@ def publish() -> None:
                         image_url = f"{raw}/{f}"
                         if attempt_number > 1:
                             image_url += f"?attempt={attempt_number}"
+                        waiting_for_child = False
                         try:
+                            if child_creation_count:
+                                time.sleep(2.5)
+                            child_creation_count += 1
                             response = requests.post(
                                 f"{graph}/{uid}/media",
                                 data={"image_url": image_url,
@@ -1718,18 +1843,26 @@ def publish() -> None:
                             response.raise_for_status()
                             child = payload["id"]
                             print(f"  container for {f}: {child}")
+                            waiting_for_child = True
                             _wait_for_container(child, tok, graph)
+                            waiting_for_child = False
                             break
                         except Exception as exc:
-                            if (not _is_transient_ingestion_error(exc)
-                                    or child_attempt == 3):
+                            retryable = _is_transient_ingestion_error(exc)
+                            if waiting_for_child:
+                                retryable = retryable or (
+                                    _is_transient_ingestion_error(
+                                        exc, allow_container_error_status=True))
+                            if not retryable or child_attempt == 3:
                                 raise
+                            waiting_for_child = False
                             time.sleep(6 * child_attempt)
                     if child is None:
                         raise RuntimeError(
                             f"could not create Instagram container for {f}")
                     children.append(child)
 
+                time.sleep(4.0)
                 response = requests.post(
                     f"{graph}/{uid}/media",
                     data={"media_type": "CAROUSEL",
@@ -1744,37 +1877,81 @@ def publish() -> None:
                     raise RuntimeError(json.dumps(payload, ensure_ascii=False))
                 response.raise_for_status()
                 carousel = payload["id"]
+                parent_waiting = True
                 _wait_for_container(carousel, tok, graph)
+                parent_waiting = False
 
                 for publish_attempt in range(10):
-                    response = requests.post(
-                        f"{graph}/{uid}/media_publish",
-                        data={"creation_id": carousel,
-                              "access_token": tok}, timeout=60)
+                    try:
+                        response = requests.post(
+                            f"{graph}/{uid}/media_publish",
+                            data={"creation_id": carousel,
+                                  "access_token": tok}, timeout=60)
+                    except requests.exceptions.RequestException as exc:
+                        if not _ambiguous_media_publish_error(exc):
+                            raise
+                        published_id = _verify_published_recently(
+                            uid, tok, graph, caption)
+                        if published_id is None:
+                            raise
+                        verified_after_2207051 = True
+                        break
                     payload = _meta_response_json(response, "publish carousel")
                     if payload.get("config_issue"):
                         print(f"::warning::Instagram media_publish config_issue: "
                               f"{json.dumps(payload['config_issue'], ensure_ascii=False)}",
                               flush=True)
+                    if not response.ok:
+                        try:
+                            response.raise_for_status()
+                        except requests.exceptions.HTTPError as exc:
+                            if not _ambiguous_media_publish_error(exc):
+                                raise
+                            published_id = _verify_published_recently(
+                                uid, tok, graph, caption)
+                            if published_id is None:
+                                raise
+                            verified_after_2207051 = True
+                            break
                     if str(payload.get("status_code", "")).upper() == "ERROR":
-                        raise RuntimeError(
+                        error = RuntimeError(
                             json.dumps(payload, ensure_ascii=False))
+                        if not _ambiguous_media_publish_error(error):
+                            raise error
+                        published_id = _verify_published_recently(
+                            uid, tok, graph, caption)
+                        if published_id is None:
+                            raise error
+                        verified_after_2207051 = True
+                        break
                     if response.ok and not isinstance(
                             payload.get("error"), dict):
                         print(f"published to Instagram: media {payload.get('id')}")
                         published_id = payload.get("id")
                         break
                     if isinstance(payload.get("error"), dict):
-                        raise RuntimeError(
+                        error = RuntimeError(
                             json.dumps(payload, ensure_ascii=False))
+                        if not _ambiguous_media_publish_error(error):
+                            raise error
+                        published_id = _verify_published_recently(
+                            uid, tok, graph, caption)
+                        if published_id is None:
+                            raise error
+                        verified_after_2207051 = True
+                        break
                     time.sleep(15)
                 if published_id is None:
                     raise RuntimeError(
                         f"carousel publish failed after 10 attempts: "
                         f"{json.dumps(payload, ensure_ascii=False)}")
+                if verified_after_2207051:
+                    print("published to Instagram (verified after 2207051): "
+                          f"media {published_id}")
                 break
             except Exception as exc:
-                if (not _is_transient_ingestion_error(exc)
+                if (not _is_transient_ingestion_error(
+                        exc, allow_container_error_status=parent_waiting)
                         or carousel_attempt == 3):
                     raise
                 time.sleep(10)

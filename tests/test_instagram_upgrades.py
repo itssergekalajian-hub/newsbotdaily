@@ -20,6 +20,65 @@ import video
 
 
 class InstagramUpgradeTests(unittest.TestCase):
+    def test_caption_boilerplate_varies_by_day_without_other_handles(self):
+        rendered = [
+            insta_slides._fit_caption("A story.", day=dt.date(2026, 11, 28)
+                                      + dt.timedelta(days=offset))
+            for offset in range(4)
+        ]
+        headers = [caption.split("\n\n", 1)[0] for caption in rendered]
+        self.assertEqual(len(set(headers)), 4)
+        for caption in rendered:
+            self.assertIn("@midworlddaily", caption)
+            self.assertIn("link in bio", caption.lower())
+            self.assertNotIn("@midworldnews", caption.lower())
+
+    def test_transient_ingestion_codes_exclude_throttles_and_403(self):
+        self.assertTrue(insta_slides._is_transient_ingestion_error(
+            RuntimeError('{"error":{"code":2207032}}')))
+        for error in (
+                '{"error":{"code":4,"error_subcode":2207051},'
+                '"status_code":"ERROR"}',
+                '{"error":{"code":2207042},"status_code":"ERROR"}',
+                '{"error":{"code":2207050},"status_code":"ERROR"}'):
+            self.assertFalse(insta_slides._is_transient_ingestion_error(
+                RuntimeError(error), allow_container_error_status=True))
+        forbidden = insta_slides.requests.Response()
+        forbidden.status_code = 403
+        error = insta_slides.requests.HTTPError("403", response=forbidden)
+        self.assertFalse(insta_slides._is_transient_ingestion_error(
+            error, allow_container_error_status=True))
+        self.assertTrue(insta_slides._is_transient_ingestion_error(
+            RuntimeError('{"status_code":"ERROR"}'),
+            allow_container_error_status=True))
+        self.assertFalse(insta_slides._is_transient_ingestion_error(
+            RuntimeError('{"status_code":"ERROR"}')))
+
+    def test_verify_recently_published_carousel_by_caption(self):
+        response = insta_slides.requests.Response()
+        response.status_code = 200
+        matching_caption = (
+            "A story from the right caption prefix and enough words to make "
+            "this comfortably longer than sixty characters.")
+        response._content = json.dumps({"data": [{
+            "id": "carousel-live",
+            "media_type": "CAROUSEL_ALBUM",
+            "caption": matching_caption,
+            "timestamp": "2020-01-01T00:00:00+00:00",
+        }]}).encode()
+        with (
+            mock.patch.object(insta_slides.requests, "get",
+                              return_value=response) as get,
+            mock.patch.object(insta_slides.time, "sleep") as sleep,
+        ):
+            result = insta_slides._verify_published_recently(
+                "user", "token", "https://graph.test/v21.0",
+                matching_caption + "\n\nFooter")
+
+        self.assertEqual(result, "carousel-live")
+        sleep.assert_called_once_with(15)
+        self.assertEqual(get.call_args.kwargs["params"]["limit"], 5)
+
     def test_recent_headline_file_prunes_old_and_caps_to_40(self):
         day = dt.date(2026, 11, 28)
         with tempfile.TemporaryDirectory() as work:
@@ -207,10 +266,91 @@ class InstagramUpgradeTests(unittest.TestCase):
                 "/01.jpg?attempt=2"))
             self.assertTrue(retried_image_url.endswith(
                 "/01.jpg?attempt=2"))
-            self.assertEqual(
-                sleep.call_args_list,
-                [mock.call(6), mock.call(10)],
+            sleep_values = [call.args[0] for call in sleep.call_args_list]
+            self.assertIn(6, sleep_values)
+            self.assertIn(10, sleep_values)
+            self.assertIn(4.0, sleep_values)
+            self.assertEqual(sleep_values.count(2.5), 2 * (
+                insta_slides.MAX_SLIDES - 1) + 2)
+
+    def test_2207051_verifies_live_post_without_recreating_containers(self):
+        with tempfile.TemporaryDirectory() as work:
+            with open(os.path.join(work, "deck.json"), "w",
+                      encoding="utf-8") as file:
+                json.dump({
+                    "date": "2026-11-28",
+                    "caption": ("Here's What Happened in the World in the "
+                                "Last 24 Hours:\n\nLive caption story."),
+                }, file)
+            for index in range(1, insta_slides.MAX_SLIDES + 1):
+                with open(os.path.join(work, f"{index:02d}.jpg"), "wb") as file:
+                    file.write(b"image")
+
+            child_posts = 0
+            carousel_posts = 0
+            publish_posts = 0
+
+            def response(payload, status=200):
+                result = insta_slides.requests.Response()
+                result.status_code = status
+                result._content = json.dumps(payload).encode()
+                return result
+
+            def post(url, data, timeout):
+                nonlocal child_posts, carousel_posts, publish_posts
+                if url.endswith("/media_publish"):
+                    publish_posts += 1
+                    return response({
+                        "error": {
+                            "code": 4,
+                            "error_subcode": 2207051,
+                            "message": "request throttled",
+                        },
+                    }, status=400)
+                if data.get("media_type") == "CAROUSEL":
+                    carousel_posts += 1
+                    return response({"id": "carousel-container"})
+                child_posts += 1
+                return response({"id": f"child-{child_posts}"})
+
+            with (
+                mock.patch.object(insta_slides, "OUT_DIR", work),
+                mock.patch.object(insta_slides, "IG_MARKER",
+                                  os.path.join(work, ".last_ig")),
+                mock.patch.dict(os.environ, {
+                    "IG_ACCESS_TOKEN": "test-token",
+                    "IG_USER_ID": "123",
+                    "GITHUB_REPOSITORY": "owner/repo",
+                    "FORCE_SLIDES": "1",
+                }),
+                mock.patch.object(insta_slides.subprocess, "check_output",
+                                  return_value="fresh-commit-sha\n"),
+                mock.patch.object(insta_slides.requests, "post",
+                                  side_effect=post),
+                mock.patch.object(insta_slides, "_wait_for_container"),
+                mock.patch.object(insta_slides,
+                                  "_verify_published_recently",
+                                  return_value="carousel-live") as verify,
+                mock.patch.object(insta_slides,
+                                  "_alert_instagram_publish_failure") as alert,
+                mock.patch.object(insta_slides.time, "sleep"),
+                contextlib.redirect_stdout(io.StringIO()) as output,
+            ):
+                insta_slides.publish()
+
+            self.assertEqual(child_posts, insta_slides.MAX_SLIDES)
+            self.assertEqual(carousel_posts, 1)
+            self.assertEqual(publish_posts, 1)
+            verify.assert_called_once()
+            alert.assert_not_called()
+            self.assertIn(
+                "published to Instagram (verified after 2207051): "
+                "media carousel-live",
+                output.getvalue(),
             )
+            with open(os.path.join(work, ".last_ig"),
+                      encoding="utf-8") as file:
+                self.assertEqual(file.read(), "2026-11-28")
 
     def test_large_telegram_video_is_safety_reencoded_before_send(self):
         with tempfile.TemporaryDirectory() as work:
