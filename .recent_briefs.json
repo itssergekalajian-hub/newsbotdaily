@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Deadly Strikes Hit Gulf Infrastructure as Regional Conflic",
-    "tease": "Deadly strikes hit Gulf infrastructure as regional conflict expands tonight"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Kyiv Expands Naval Strikes Beyond Black Sea While Washingt",
-    "tease": "Ukrainian naval attacks hit Russian vessels far from the Black Sea"
-   },
-   {
-    "topic": "Technology and Markets",
-    "headline": "Semiconductor Exports Eclipse Fossil Fuels as AI Turmoil H",
-    "tease": "Microchips overtake oil and gas as tech supply chains face fresh freezes"
-   },
-   {
-    "topic": "Europe",
-    "headline": "European Politics Fractures From Snap Spanish Polls to Fre",
-    "tease": "Voters head to the polls as European politics faces deep ideological shifts"
-   },
-   {
-    "topic": "United States",
-    "headline": "Trump Rejects Economic Growth Revision While Courts Halt B",
-    "tease": "Donald Trump demands federal probe into revised economic data as courts intervene"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Key Developments in Global Migration Nuclear Deterrence an",
-    "tease": "Global dispatches trace historic migration drops and heightened nuclear deterrence directives"
-   },
-   {
-    "topic": "Football",
-    "headline": "Arsenal Star Kai Havertz Walks Champions League Disciplina",
-    "tease": "Disciplinary rules put top Champions League stars at risk of costly bans"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Spanish Election Results and Gulf Defense Talks Lead the W",
-    "tease": "Critical election results and sensitive security summits headline the week ahead"
-   }
-  ]
- },
- {
   "date": "2026-11-27",
   "stories": [
    {
@@ -171,6 +126,51 @@
     "topic": "What to Watch",
     "headline": "Spain Coalition Formation and Middle East Shipping",
     "tease": "Spanish election aftermath and Hormuz shipping threats ahead"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "stories": [
+   {
+    "topic": "Europe",
+    "headline": "Spanish Right Wins Decisive Parliamentary Majority",
+    "tease": "Spanish conservatives sweep snap election as Prime Minister concedes defeat."
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Israel Approves Gaza Stabilization Force Under Pressure",
+    "tease": "Israel clears international Gaza peacekeeping force following White House pressure."
+   },
+   {
+    "topic": "Space and Security",
+    "headline": "SpaceX Rebuts Claims of Iranian Military Exploitation",
+    "tease": "SpaceX fiercely rejects report claiming Iran used Starlink against American forces."
+   },
+   {
+    "topic": "Baltics",
+    "headline": "Estonia Shuts Russian Border Amid Sabotage Inquiries",
+    "tease": "Estonia shuts Russian border crossings following alleged Moscow sabotage plot."
+   },
+   {
+    "topic": "Markets",
+    "headline": "Bitcoin Slides as Binance Insurance Fund Liquidates",
+    "tease": "Digital assets slide after Binance liquidates fifteen thousand emergency bitcoins."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Cyber Incidents and Capitol Hill Challenges Unfold",
+    "tease": "Global briefs track African bank limits and Capitol Hill maneuvers."
+   },
+   {
+    "topic": "Space",
+    "headline": "Pakistani Astronaut Completes Landmark Chinese Station Mis",
+    "tease": "Pakistani astronaut touches down safely after historic Chinese space station flight."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Spain Coalition Talks and Gaza Peacekeeper Deadlines",
+    "tease": "Key votes and summits command global attention this week."
    }
   ]
  }
