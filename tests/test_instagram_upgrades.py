@@ -1,5 +1,7 @@
 import asyncio
+import contextlib
 import datetime as dt
+import io
 import json
 import os
 import tempfile
@@ -100,16 +102,156 @@ class InstagramUpgradeTests(unittest.TestCase):
         self.assertEqual(daily_news.target_video_bitrate(1), 2200)
         self.assertEqual(
             daily_news.target_video_bitrate(600),
-            min(2200, max(750, int((46 * 8192) / 600) - 136)),
+            min(2200, max(100, int((40 * 8192) / 600) - 136)),
         )
-        self.assertEqual(daily_news.target_video_bitrate(100000), 750)
+        self.assertEqual(daily_news.target_video_bitrate(100000), 100)
         with mock.patch.object(video, "VIDEO_BITRATE_KBPS", None):
             video.set_video_bitrate(1234)
             args = video._encoding_args()
             self.assertIn("-b:v", args)
             self.assertIn("1234k", args)
+            self.assertIn("1382k", args)
+            self.assertIn("2468k", args)
             self.assertNotIn("-crf", args)
         video.VIDEO_BITRATE_KBPS = None
+
+    def test_safety_reencode_uses_42_mib_budget_and_vbv_limits(self):
+        with (
+            mock.patch.object(video, "probe_duration", return_value=600),
+            mock.patch.object(video, "run") as run,
+        ):
+            video.reencode_for_telegram("large.mp4", "safe.mp4", target_mib=42)
+
+        command = run.call_args.args[0]
+        self.assertIn("-preset", command)
+        self.assertEqual(command[command.index("-preset") + 1], "ultrafast")
+        self.assertEqual(command[command.index("-b:v") + 1], "395k")
+        self.assertEqual(command[command.index("-maxrate") + 1], "442k")
+        self.assertEqual(command[command.index("-bufsize") + 1], "790k")
+
+    def test_carousel_container_error_recreates_children_and_publishes(self):
+        with tempfile.TemporaryDirectory() as work:
+            deck = {
+                "date": "2026-11-28",
+                "caption": ("Here's What Happened in the World in the Last "
+                            "24 Hours:\n\nCaption."),
+            }
+            with open(os.path.join(work, "deck.json"), "w",
+                      encoding="utf-8") as file:
+                json.dump(deck, file)
+            for index in range(1, insta_slides.MAX_SLIDES + 1):
+                with open(os.path.join(work, f"{index:02d}.jpg"), "wb") as file:
+                    file.write(b"image")
+
+            carousel_count = 0
+            child_count = 0
+
+            def response(payload):
+                result = insta_slides.requests.Response()
+                result.status_code = 200
+                result._content = json.dumps(payload).encode()
+                return result
+
+            def post(url, data, timeout):
+                nonlocal carousel_count, child_count
+                if url.endswith("/media_publish"):
+                    return response({"id": "published"})
+                if data.get("media_type") == "CAROUSEL":
+                    carousel_count += 1
+                    return response({"id": f"carousel-{carousel_count}"})
+                child_count += 1
+                return response({"id": f"child-{child_count}"})
+
+            wait_results = (
+                [RuntimeError(
+                    '{"error":{"code":2207001},"status_code":"ERROR"}')]
+                + [None] * insta_slides.MAX_SLIDES
+                + [RuntimeError(
+                    '{"status_code":"ERROR","error":{"code":2207032}}')]
+                + [None] * (insta_slides.MAX_SLIDES + 1)
+            )
+            with (
+                mock.patch.object(insta_slides, "OUT_DIR", work),
+                mock.patch.object(insta_slides, "IG_MARKER",
+                                  os.path.join(work, ".last_ig")),
+                mock.patch.dict(os.environ, {
+                    "IG_ACCESS_TOKEN": "test-token",
+                    "IG_USER_ID": "123",
+                    "GITHUB_REPOSITORY": "owner/repo",
+                    "FORCE_SLIDES": "1",
+                }),
+                mock.patch.object(insta_slides.subprocess, "check_output",
+                                  return_value="fresh-commit-sha\n"),
+                mock.patch.object(insta_slides.requests, "post",
+                                  side_effect=post) as post_mock,
+                mock.patch.object(insta_slides, "_wait_for_container",
+                                  side_effect=wait_results) as wait,
+                mock.patch.object(insta_slides.time, "sleep") as sleep,
+            ):
+                insta_slides.publish()
+
+            self.assertEqual(carousel_count, 2)
+            self.assertEqual(child_count, insta_slides.MAX_SLIDES * 2 + 1)
+            self.assertEqual(wait.call_count, insta_slides.MAX_SLIDES * 2 + 3)
+            self.assertEqual(post_mock.call_args_list[-1].kwargs["data"]
+                             ["creation_id"], "carousel-2")
+            first_image_url = post_mock.call_args_list[0].kwargs["data"]["image_url"]
+            retried_child_url = post_mock.call_args_list[1].kwargs[
+                "data"]["image_url"]
+            retried_image_url = post_mock.call_args_list[
+                insta_slides.MAX_SLIDES + 2
+            ].kwargs["data"]["image_url"]
+            self.assertIn("fresh-commit-sha/", first_image_url)
+            self.assertTrue(first_image_url.endswith("/01.jpg"))
+            self.assertTrue(retried_child_url.endswith(
+                "/01.jpg?attempt=2"))
+            self.assertTrue(retried_image_url.endswith(
+                "/01.jpg?attempt=2"))
+            self.assertEqual(
+                sleep.call_args_list,
+                [mock.call(6), mock.call(10)],
+            )
+
+    def test_large_telegram_video_is_safety_reencoded_before_send(self):
+        with tempfile.TemporaryDirectory() as work:
+            source = os.path.join(work, "brief.mp4")
+            with open(source, "wb") as file:
+                file.truncate(48 * 1024 * 1024)
+            upload_sizes = []
+
+            def reencode(_source, target, target_mib):
+                self.assertEqual(target_mib, 42)
+                with open(target, "wb") as file:
+                    file.write(b"small safe video")
+
+            def send(_method, _data, files):
+                upload_sizes.append(os.path.getsize(files["video"].name))
+
+            with (
+                mock.patch.object(video, "reencode_for_telegram",
+                                  side_effect=reencode) as reencode_mock,
+                mock.patch.object(daily_news, "send", side_effect=send),
+            ):
+                daily_news.publish_video(dt.date(2026, 11, 28), "", source)
+
+            reencode_mock.assert_called_once()
+            self.assertEqual(upload_sizes, [len(b"small safe video")])
+
+    def test_telegram_send_video_logs_http_status_and_full_response(self):
+        response = insta_slides.requests.Response()
+        response.status_code = 413
+        response._content = b"full Telegram response body"
+        stderr = io.StringIO()
+        with (
+            mock.patch.object(daily_news.requests, "post",
+                              return_value=response),
+            contextlib.redirect_stderr(stderr),
+            self.assertRaises(insta_slides.requests.HTTPError),
+        ):
+            daily_news.send("sendVideo", {"chat_id": "test-chat"})
+
+        self.assertIn("HTTP 413", stderr.getvalue())
+        self.assertIn("full Telegram response body", stderr.getvalue())
 
     def test_reel_renders_three_4k_motion_clips_and_static_outro(self):
         with tempfile.TemporaryDirectory() as work:

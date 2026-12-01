@@ -27,6 +27,7 @@ import os
 import re
 import shutil
 import sys
+import subprocess
 import tempfile
 import time
 import textwrap
@@ -1592,6 +1593,33 @@ def _wait_for_container(container_id: str, token: str, graph: str,
         f"{json.dumps(payload, ensure_ascii=False)}")
 
 
+def _is_transient_ingestion_error(exc: Exception) -> bool:
+    response = getattr(exc, "response", None)
+    payload = {}
+    if response is not None:
+        try:
+            payload = response.json()
+        except ValueError:
+            pass
+    if not payload:
+        message = str(exc)
+        json_start = message.find("{")
+        if json_start >= 0:
+            try:
+                payload = json.loads(message[json_start:])
+            except ValueError:
+                pass
+    if not isinstance(payload, dict):
+        return False
+    if str(payload.get("status_code", "")).upper() == "ERROR":
+        return True
+    error = payload.get("error")
+    return (isinstance(error, dict)
+            and str(error.get("code")) in {
+                "2207032", "2207001", "2207003", "2207053",
+            })
+
+
 def check_auth() -> None:
     token = os.getenv("IG_ACCESS_TOKEN", "").strip()
     user_id = os.getenv("IG_USER_ID", "").strip()
@@ -1645,7 +1673,13 @@ def publish() -> None:
         raise RuntimeError(
             "carousel caption exceeds Instagram's 2,200-character limit")
     repo = os.getenv("GITHUB_REPOSITORY", "itssergekalajian-hub/newsbotdaily")
-    raw = f"https://raw.githubusercontent.com/{repo}/main/{OUT_DIR}"
+    try:
+        commit_sha = subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], text=True).strip()
+    except (OSError, subprocess.SubprocessError):
+        commit_sha = ""
+    raw = (f"https://raw.githubusercontent.com/{repo}/"
+           f"{commit_sha or 'main'}/{OUT_DIR}")
     graph = graph_base(tok)
     files = [f"{index:02d}.jpg" for index in range(1, MAX_SLIDES + 1)]
     actual_images = {
@@ -1657,55 +1691,93 @@ def publish() -> None:
             f"carousel must contain exactly {MAX_SLIDES} numbered JPEG images")
     published_id = None
     try:
-        children = []
-        for f in files:
-            response = requests.post(f"{graph}/{uid}/media",
-                                     data={"image_url": f"{raw}/{f}",
-                                           "is_carousel_item": "true",
-                                           "access_token": tok}, timeout=60)
-            payload = _meta_response_json(response, f"create child {f}")
-            if isinstance(payload.get("error"), dict):
-                raise RuntimeError(json.dumps(payload, ensure_ascii=False))
-            response.raise_for_status()
-            children.append(payload["id"])
-            print(f"  container for {f}: {children[-1]}")
+        for carousel_attempt in range(1, 4):
+            try:
+                children = []
+                for f in files:
+                    child = None
+                    for child_attempt in range(1, 4):
+                        attempt_number = max(carousel_attempt, child_attempt)
+                        image_url = f"{raw}/{f}"
+                        if attempt_number > 1:
+                            image_url += f"?attempt={attempt_number}"
+                        try:
+                            response = requests.post(
+                                f"{graph}/{uid}/media",
+                                data={"image_url": image_url,
+                                      "is_carousel_item": "true",
+                                      "access_token": tok}, timeout=60)
+                            payload = _meta_response_json(
+                                response, f"create child {f}")
+                            if isinstance(payload.get("error"), dict):
+                                raise RuntimeError(
+                                    json.dumps(payload, ensure_ascii=False))
+                            if str(payload.get("status_code", "")).upper() == "ERROR":
+                                raise RuntimeError(
+                                    json.dumps(payload, ensure_ascii=False))
+                            response.raise_for_status()
+                            child = payload["id"]
+                            print(f"  container for {f}: {child}")
+                            _wait_for_container(child, tok, graph)
+                            break
+                        except Exception as exc:
+                            if (not _is_transient_ingestion_error(exc)
+                                    or child_attempt == 3):
+                                raise
+                            time.sleep(6 * child_attempt)
+                    if child is None:
+                        raise RuntimeError(
+                            f"could not create Instagram container for {f}")
+                    children.append(child)
 
-        for child in children:
-            _wait_for_container(child, tok, graph)
+                response = requests.post(
+                    f"{graph}/{uid}/media",
+                    data={"media_type": "CAROUSEL",
+                          "children": ",".join(children),
+                          "caption": caption,
+                          "is_ai_generated": "true",
+                          "access_token": tok}, timeout=60)
+                payload = _meta_response_json(response, "create carousel")
+                if isinstance(payload.get("error"), dict):
+                    raise RuntimeError(json.dumps(payload, ensure_ascii=False))
+                if str(payload.get("status_code", "")).upper() == "ERROR":
+                    raise RuntimeError(json.dumps(payload, ensure_ascii=False))
+                response.raise_for_status()
+                carousel = payload["id"]
+                _wait_for_container(carousel, tok, graph)
 
-        response = requests.post(f"{graph}/{uid}/media",
-                                 data={"media_type": "CAROUSEL",
-                                       "children": ",".join(children),
-                                       "caption": caption,
-                                       "is_ai_generated": "true",
-                                       "access_token": tok}, timeout=60)
-        payload = _meta_response_json(response, "create carousel")
-        if isinstance(payload.get("error"), dict):
-            raise RuntimeError(json.dumps(payload, ensure_ascii=False))
-        response.raise_for_status()
-        carousel = payload["id"]
-        _wait_for_container(carousel, tok, graph)
-
-        for attempt in range(10):
-            response = requests.post(f"{graph}/{uid}/media_publish",
-                                     data={"creation_id": carousel,
-                                           "access_token": tok}, timeout=60)
-            payload = _meta_response_json(response, "publish carousel")
-            if payload.get("config_issue"):
-                print(f"::warning::Instagram media_publish config_issue: "
-                      f"{json.dumps(payload['config_issue'], ensure_ascii=False)}",
-                      flush=True)
-            if response.ok and not isinstance(payload.get("error"), dict):
-                print(f"published to Instagram: media {payload.get('id')}")
-                published_id = payload.get("id")
+                for publish_attempt in range(10):
+                    response = requests.post(
+                        f"{graph}/{uid}/media_publish",
+                        data={"creation_id": carousel,
+                              "access_token": tok}, timeout=60)
+                    payload = _meta_response_json(response, "publish carousel")
+                    if payload.get("config_issue"):
+                        print(f"::warning::Instagram media_publish config_issue: "
+                              f"{json.dumps(payload['config_issue'], ensure_ascii=False)}",
+                              flush=True)
+                    if str(payload.get("status_code", "")).upper() == "ERROR":
+                        raise RuntimeError(
+                            json.dumps(payload, ensure_ascii=False))
+                    if response.ok and not isinstance(
+                            payload.get("error"), dict):
+                        print(f"published to Instagram: media {payload.get('id')}")
+                        published_id = payload.get("id")
+                        break
+                    if isinstance(payload.get("error"), dict):
+                        raise RuntimeError(
+                            json.dumps(payload, ensure_ascii=False))
+                    time.sleep(15)
+                if published_id is None:
+                    raise RuntimeError(
+                        f"carousel publish failed after 10 attempts: "
+                        f"{json.dumps(payload, ensure_ascii=False)}")
                 break
-            if isinstance(payload.get("error"), dict):
-                raise RuntimeError(json.dumps(payload, ensure_ascii=False))
-            time.sleep(15)
-        if published_id is None:
-            raise RuntimeError(
-                f"carousel publish failed after 10 attempts: "
-                f"{json.dumps(payload, ensure_ascii=False)}")
+            except Exception as exc:
+                if (not _is_transient_ingestion_error(exc)
+                        or carousel_attempt == 3):
+                    raise
+                time.sleep(10)
     except Exception as exc:
         _alert_instagram_publish_failure(exc, tok)
         raise

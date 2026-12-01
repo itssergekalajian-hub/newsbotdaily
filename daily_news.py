@@ -1664,7 +1664,8 @@ def segment_image(seg: dict, posts: list[dict], path: str,
 def send(method: str, data: dict, files: dict | None = None) -> None:
     r = requests.post(f"{API}/{method}", data=data, files=files, timeout=900)
     if not r.ok:
-        print(f"{method} failed: {r.text}", file=sys.stderr)
+        print(f"{method} failed: HTTP {r.status_code}: {r.text}",
+              file=sys.stderr)
         r.raise_for_status()
 
 
@@ -1672,16 +1673,35 @@ def publish_video(day: dt.date, headline: str, mp4_path: str) -> None:
     caption = f"{DIGEST_MARK} — {day:%A, %d %B %Y}"
     if headline:
         caption += f"\n\n{headline[:900]}"
-    with open(mp4_path, "rb") as f:
-        send("sendVideo", {"chat_id": TARGET, "supports_streaming": True,
-                           "caption": caption, "width": video.W,
-                           "height": video.H}, {"video": f})
+    upload_path = mp4_path
+    safe_path = None
+    try:
+        if os.path.getsize(mp4_path) >= 48 * 1024 * 1024:
+            descriptor, safe_path = tempfile.mkstemp(
+                prefix="midworld-telegram-safe-", suffix=".mp4",
+                dir=os.path.dirname(os.path.abspath(mp4_path)))
+            os.close(descriptor)
+            print("video is at least 48 MiB; running fast Telegram safety re-encode")
+            video.reencode_for_telegram(mp4_path, safe_path, target_mib=42)
+            safe_size = os.path.getsize(safe_path)
+            if safe_size >= 48 * 1024 * 1024:
+                raise RuntimeError(
+                    f"Telegram safety re-encode remains over 48 MiB "
+                    f"({safe_size / 1024 / 1024:.1f} MiB); refusing upload")
+            upload_path = safe_path
+        with open(upload_path, "rb") as f:
+            send("sendVideo", {"chat_id": TARGET, "supports_streaming": True,
+                               "caption": caption, "width": video.W,
+                               "height": video.H}, {"video": f})
+    finally:
+        if safe_path and os.path.exists(safe_path):
+            os.remove(safe_path)
 
 
 def target_video_bitrate(duration_sec: float) -> int:
     return min(
         2200,
-        max(750, int((46 * 8192) / max(duration_sec, 1)) - 136),
+        max(100, int((40 * 8192) / max(duration_sec, 1)) - 136),
     )
 
 

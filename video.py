@@ -65,11 +65,30 @@ def _encoding_args() -> list[str]:
     return [
         "-c:v", "libx264", "-preset", "veryfast",
         "-b:v", f"{VIDEO_BITRATE_KBPS}k",
-        "-maxrate", f"{int(VIDEO_BITRATE_KBPS * 1.3)}k",
+        "-maxrate", f"{int(VIDEO_BITRATE_KBPS * 1.12)}k",
         "-bufsize", f"{VIDEO_BITRATE_KBPS * 2}k",
         "-pix_fmt", "yuv420p", "-r", str(FPS),
         "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
     ]
+
+
+def reencode_for_telegram(src: str, dst: str, target_mib: int = 42) -> None:
+    duration = max(probe_duration(src), 1)
+    target_kbps = max(
+        100,
+        int((target_mib * 1024 * 1024 * 8) / (duration * 1000)) - 192,
+    )
+    run([
+        "ffmpeg", "-y", "-loglevel", "error", "-i", src,
+        "-map", "0:v:0", "-map", "0:a?",
+        "-c:v", "libx264", "-preset", "ultrafast",
+        "-b:v", f"{target_kbps}k",
+        "-maxrate", f"{int(target_kbps * 1.12)}k",
+        "-bufsize", f"{int(target_kbps * 2.0)}k",
+        "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+        "-movflags", "+faststart", dst,
+    ])
 
 
 def run(cmd: list[str]) -> None:
