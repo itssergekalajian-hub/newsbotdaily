@@ -19,6 +19,7 @@ import base64
 import asyncio
 import concurrent.futures
 import datetime as dt
+import email.utils
 import functools
 import html
 import io
@@ -89,6 +90,8 @@ IG_EMOTION_FEEDS = (
     "https://www.goodnewsnetwork.org/feed/",
     "https://www.cbsnews.com/latest/rss/world",
     "https://www.independent.co.uk/news/world/rss",
+    "https://www.upi.com/rss/Odd_News/",
+    "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
 )
 _CHROME_USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -203,27 +206,42 @@ def scene_art(art: str | None) -> str | None:
 
 
 SLIDES_PROMPT = """You are the editor of MidWorld Daily, a global news carousel
-covering the last 24 hours ending {date}. Select exactly ten distinct, real,
-high-emotion stories from the channel posts, human-interest feeds, and agency
-headlines below. Prioritize stories that make readers feel happy, sad, mad,
-excited, amazed, or afraid, and that prompt genuine conversation. Be vivid but
-strictly factual; never exaggerate or invent. Explicitly exclude boring
-bureaucratic coverage such as political nominations or withdrawals, routine
-committee votes, and dry corporate filings. Do not repeat the same event. Put
-the most compelling story first. Ten story slides plus a cover and closing
+covering the last 24 hours ending {date}. Select exactly ten distinct,
+emotionally powerful stories grounded entirely in the supplied channel posts,
+human-interest feeds, and agency headlines. Never add, infer, or embellish a
+fact that those sources do not support. Use precise details and vivid human
+stakes so readers immediately feel joy, heartbreak, anger, excitement, awe, or
+fear without sensationalizing or overstating what happened.
+
+Build a varied emotional mix across all ten stories, choosing only categories
+supported by the actual reporting: heartwarming medical or rescue miracles;
+injustice, scams, or laws with a concrete impact on ordinary people's wallets
+or rights; alarming escalations, disasters, or immediate dangers; astonishing
+science, AI, or space breakthroughs; and genuinely wild real-world events.
+Prefer stories with clear people, consequences, and meaningful change. Skip
+routine arrivals, diplomatic meetings, dry corporate filings, and
+administrative announcements unless the reporting contains a specific,
+dramatic development that matters to people. Do not repeat the same event.
+Put the most compelling story first. Ten story slides plus a cover and closing
 slide make a 12-item Instagram carousel.
 
 Return ONLY JSON, no markdown fences:
-{{"cover_scene_prompt":"A clean, vivid, high-impact photorealistic global
-collage with a dramatic Earth horizon and clear visual subjects and signature
-props from today's three most striking stories. Vertical 4:5 editorial
-composition with naturally rich light and color; no text.",
+{{"cover_scene_prompt":"A bold, high-impact global-news centerpiece collage:
+a dramatic Earth horizon behind two or three expressive chest-up people, plus
+the single most striking visual prop grounded in today's stories. Layer the
+subjects into one cohesive, cinematic vertical 4:5 composition; do not use
+split landscape boxes. No text, letters, logos, or watermarks.",
  "comment_question":"One natural, engaging sentence ending with a question mark.",
  "slides":[{{"region":"World, Markets, or another concise category",
- "headline":"A punchy, uppercase, one-sentence statement of 8-16 words.
-Wrap 1-2 key phrases in **double asterisks**.",
- "caption":"Exactly two concise factual sentences for the Instagram caption.
-No emoji, numbering, bullets, headline, source list, or social handles.",
+ "headline":"One complete, self-contained, natural everyday-English sentence
+of 8-15 words, in uppercase, with no trailing period. Make the full event and
+why it matters immediately understandable on this slide alone; avoid clipped
+newspaper fragments or jargon such as ICC KILLING TRIAL or AFTER HOSPITAL
+STUDY. Wrap 1-2 key phrases in **double asterisks**.",
+ "caption":"Exactly two complete factual sentences, 130-165 characters total
+including spaces. Sentence one clearly says what happened; sentence two
+states the human impact, a supported number, or the consequence. No emoji,
+numbering, bullets, headline, source list, or social handles.",
  "scene_prompt":"A specific photorealistic 4:5 editorial scene for this story,
 clear, vivid, beautiful and tailored to the exact topic and subject. No text.",
  "badge":"A concise 2-3 word metric or status, or empty string.",
@@ -238,13 +256,17 @@ and importance order.
 - Avoid repeating any story from the recent published headlines below unless
   today's reporting contains a major new factual development. For an update,
   state the genuinely new facts and distinguish them from the prior coverage.
-- Headlines MUST be 8-16 words, uppercase, one sentence, and emphasize 1-2
-key phrases by wrapping each emphasized span in **double asterisks**. Do not
-use any other markdown.
-- Each caption paragraph must contain exactly two concise sentences and be
-understandable without reading the slide. Facts and numbers must come only
-from the supplied sources; never invent. Include one natural one-line
-comment_question that invites readers to respond to the stories.
+- Every headline MUST be one complete, self-contained natural sentence in
+everyday English, 8-15 words, uppercase, with no period at the end. Name what
+happened and its meaningful consequence so the slide makes sense by itself.
+Never use clipped fragments or newspaper shorthand. Emphasize 1-2 key phrases
+with **double asterisks**; use no other markdown.
+- Every caption MUST be exactly two complete, understandable sentences and
+130-165 characters including spaces. Sentence one states what happened;
+sentence two gives the human impact, supported number, or consequence. Keep
+the exact facts grounded in the supplied sources. This length lets all 20
+sentences fit the final Instagram caption without chopping sentences. Include
+one natural one-line comment_question inviting a response.
 - Scene prompts are clear, vivid, beautiful photorealistic 4:5 editorial
 images directly depicting each story's exact topic and subject. Badges are
 short 2-3 word metric/status labels or empty. Avoid unrelated decoration.
@@ -253,7 +275,8 @@ depicts this exact story; otherwise use null. "source_post" is the one-based
 channel POST most directly reporting this story, preferably one with an article link. "source_url"
 must exactly match an article URL provided in the context. Never choose a logo,
 screenshot, meme or unrelated photo. Never include social-media handles.
-- Keep reporting factual, concise and neutral. No emojis in any returned field.
+- Let emotion and human stakes come through; factual accuracy is absolute.
+No emojis in any returned field.
 
 POSTS FROM {date} (the available reporting window):
 {items}
@@ -316,21 +339,29 @@ def _validate_generated_deck(deck: dict, posts: list[dict], day: dt.date,
             f"Gemini returned {len(slides)} valid stories; expected {MAX_STORIES}")
     for slide in slides:
         slide["headline"] = re.sub(
-            r"\s+", " ", _safe_instagram_copy(slide["headline"])).strip().upper()
+            r"\s+", " ", _safe_instagram_copy(
+                slide["headline"])).strip()
+        slide["headline"] = _strip_headline_period(slide["headline"]).upper()
         emphasis = re.findall(r"\*\*(.+?)\*\*", slide["headline"])
         words = re.findall(r"\b[\w'-]+\b", slide["headline"].replace("**", ""))
-        if (not 8 <= len(words) <= 16
+        plain_headline = slide["headline"].replace("**", "")
+        if (not 8 <= len(words) <= 15
+                or slide["headline"].endswith(".")
+                or re.search(r"[.!?]\s", plain_headline)
                 or not 1 <= len(emphasis) <= 2
                 or slide["headline"].count("**") != len(emphasis) * 2):
             raise RuntimeError(
-                "Gemini returned a headline outside the 8-16 word / "
+                "Gemini returned a headline outside the complete 8-15 word / "
                 "1-2 highlighted-span requirements")
         paragraph = re.sub(
             r"^\s*(?:[-*•]|\d+[.)])\s*", "", slide["caption"]).strip()
         sentences = re.split(r"(?<=[.!?])\s+", paragraph)
-        if len(sentences) != 2 or any(not sentence for sentence in sentences):
+        if (len(sentences) != 2 or any(not sentence for sentence in sentences)
+                or not paragraph.endswith((".", "!", "?"))
+                or not 130 <= len(paragraph) <= 165):
             raise RuntimeError(
-                "Gemini returned a story caption that is not two sentences")
+                "Gemini returned a caption outside the two-sentence, "
+                "130-165 character requirements")
         slide["caption"] = _safe_instagram_copy(" ".join(sentences)).strip()
         badge = re.sub(
             r"\s+", " ", _safe_instagram_copy(
@@ -750,7 +781,7 @@ def _draw_story_badge(image: Image.Image, badge: str) -> None:
         return
     scale, height = 3, 68
     font = _ui_font(25 * scale)
-    width = min(390, round(_tracked_width(badge, font, 1 * scale) / scale) + 88)
+    width = min(420, round(_tracked_width(badge, font, 1 * scale) / scale) + 116)
     x, y = W - width - 38, 42
     accent = SIGNAL_GOLD if any(token in badge for token in ("%", "$", "BREAKING")) else CYAN
     layer = Image.new("RGBA", (width * scale, height * scale), (0, 0, 0, 0))
@@ -761,7 +792,7 @@ def _draw_story_badge(image: Image.Image, badge: str) -> None:
     mid_y = layer.height // 2
     draw.ellipse((18 * scale, mid_y - 7 * scale, 32 * scale, mid_y + 7 * scale),
                  fill=accent)
-    _draw_tracked_text(draw, 46 * scale, mid_y, badge, font, "#FFFFFF",
+    _draw_tracked_text(draw, 60 * scale, mid_y, badge, font, "#FFFFFF",
                        1 * scale)
     badge_layer = layer.resize((width, height), Image.Resampling.LANCZOS)
     image.paste(badge_layer, (x, y), badge_layer)
@@ -792,20 +823,31 @@ def _wrap_pixels(words: list[tuple[str, bool]], font: ImageFont.FreeTypeFont,
     return lines
 
 
+def _strip_headline_period(headline: str) -> str:
+    return re.sub(r"\.+(\*\*)?\s*$", lambda match: match.group(1) or "",
+                  headline).rstrip()
+
+
 def _headline_words(headline: str) -> list[tuple[str, bool]]:
     headline = _safe_instagram_copy(headline)
     headline = re.sub(r"(?:>{2}|[\u25c6\u26a1\u2022])", " ", headline)
+    headline = _strip_headline_period(headline)
     words = []
     for match in re.finditer(r"\*\*(.+?)\*\*|([^*]+)", headline.upper()):
         highlighted = match.group(1) is not None
         content = match.group(1) if highlighted else match.group(2)
-        words.extend((word, highlighted) for word in content.split())
+        for token in content.split():
+            if re.fullmatch(r"[!?,:'%.\u2026;]+", token) and words:
+                previous, was_highlighted = words[-1]
+                words[-1] = (previous + token, was_highlighted)
+            else:
+                words.append((token, highlighted))
     return words
 
 
 def _draw_story_headline(draw: ImageDraw.ImageDraw, headline: str) -> None:
     words = _headline_words(headline)
-    chosen_font = _font(86)
+    chosen_font = _font(50)
     lines = []
     for size in range(86, 49, -2):
         font = _font(size)
@@ -835,13 +877,16 @@ def _draw_story_headline(draw: ImageDraw.ImageDraw, headline: str) -> None:
 # the fixed house look every generated illustration is asked for — ONE style
 # across every slide, every day, is what makes the feed read as a brand
 SCENE_STYLE = (
-    ". Create a clear, vivid, beautiful photorealistic editorial scene that "
-    "directly depicts the exact topic and subject of this story. Use rich, "
-    "natural cinematic lighting and colors, with the sharp focal subject in "
-    "the upper 62% of the vertical 4:5 frame. Keep the lower third smooth, "
-    "dark and uncluttered for headline readability. This is illustrative "
-    "editorial artwork, not documentary evidence. Strictly zero text, words, "
-    "letters, numbers, labels, logos or watermarks inside the image.")
+    ". Create a photorealistic, emotionally expressive editorial scene in a "
+    "close-up or medium shot, not a distant landscape. Show authentic human "
+    "expressions such as relief, shock, determination, grief, or celebration "
+    "when people are relevant to this exact story. Include a dramatic "
+    "foreground prop or action that directly depicts the headline, with rich, "
+    "high-contrast cinematic lighting and a crisp focal subject in the upper "
+    "62% of the vertical 4:5 frame. Keep the lower third smooth, dark, and "
+    "uncluttered for headline readability. This is illustrative editorial "
+    "artwork, not documentary evidence. Include absolutely no text, letters, "
+    "numbers, labels, logos, or watermarks.")
 
 
 # set once per run when the key proves to have no image-generation quota
@@ -1130,10 +1175,26 @@ def _fetch_emotion_feed(feed_url: str) -> list[dict]:
         if element.tag.rsplit("}", 1)[-1].lower() in ("item", "entry")
     ]
     results = []
-    for entry in entries[:12]:
+    for entry in entries:
+        if len(results) >= 12:
+            break
         title = _feed_text(entry, {"title"})
         if not title:
             continue
+        published_text = _feed_text(
+            entry, {"pubdate", "published", "updated", "date"})
+        if published_text:
+            published_at = _parse_feed_datetime(published_text)
+            if published_at is None:
+                print(
+                    f"  skipping feed item with unreadable publication date: "
+                    f"{feed_url}",
+                    file=sys.stderr,
+                )
+                continue
+            age = dt.datetime.now(dt.timezone.utc) - published_at
+            if age > dt.timedelta(hours=36):
+                continue
         url = _feed_text(entry, {"link"})
         summary = _feed_text(entry, {"description", "summary", "content", "encoded"})
         results.append({
@@ -1143,6 +1204,19 @@ def _fetch_emotion_feed(feed_url: str) -> list[dict]:
             "feed": feed_url,
         })
     return results
+
+
+def _parse_feed_datetime(value: str) -> dt.datetime | None:
+    try:
+        parsed = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            parsed = email.utils.parsedate_to_datetime(value)
+        except (TypeError, ValueError, OverflowError):
+            return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=dt.timezone.utc)
+    return parsed.astimezone(dt.timezone.utc)
 
 
 def fetch_emotion_feeds() -> list[dict]:
@@ -1327,8 +1401,11 @@ def _load_cached_deck(deck_path: str, day: dt.date) -> dict:
             f"{str(slide.get('caption', '')).strip()}"
             for slide in slides[:3])
         deck["cover_scene_prompt"] = (
-            "Dramatic photorealistic 4:5 editorial cover illustrating these "
-            f"top world and market stories: {top_stories}. No text or logos.")
+            "Bold global-news centerpiece collage: a dramatic Earth horizon "
+            "behind two or three expressive chest-up foreground subjects, "
+            "plus the single most striking prop from these stories: "
+            f"{top_stories}. One cohesive cinematic vertical 4:5 image, not "
+            "split landscape boxes. No text, letters, logos, or watermarks.")
     else:
         deck["cover_scene_prompt"] = _safe_instagram_copy(
             deck["cover_scene_prompt"])

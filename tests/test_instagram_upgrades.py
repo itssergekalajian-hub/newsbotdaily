@@ -4,6 +4,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import tempfile
 import unittest
 from unittest import mock
@@ -17,9 +18,104 @@ zoneinfo.ZoneInfo = lambda _name: dt.timezone.utc
 import daily_news
 import insta_slides
 import video
+from PIL import Image
 
 
 class InstagramUpgradeTests(unittest.TestCase):
+    def test_slide_prompt_requires_grounded_emotional_complete_stories(self):
+        self.assertNotIn("neutral", insta_slides.SLIDES_PROMPT.lower())
+        self.assertIn("130-165 characters", insta_slides.SLIDES_PROMPT)
+        self.assertIn("8-15 words", insta_slides.SLIDES_PROMPT)
+        self.assertIn("never add, infer, or embellish",
+                      insta_slides.SLIDES_PROMPT.lower())
+        self.assertIn("dramatic Earth horizon", insta_slides.SLIDES_PROMPT)
+
+    def test_validate_deck_and_fit_caption_keep_all_twenty_sentences(self):
+        caption = (
+            "Rescuers brought the missing children home after finding them "
+            "safe before sunrise. Their family can finally reunite after a "
+            "terrifying night, giving neighbors hope.")
+        self.assertEqual(len(caption), 164)
+        slides = [{
+            "region": "World",
+            "headline": (
+                "DOCTORS CURE A BABY GIVEN **WEEKS TO LIVE** FROM A BRAIN TUMOR."),
+            "caption": caption,
+            "scene_prompt": "A rescue team welcomes a family home.",
+            "badge": "GOOD NEWS",
+            "photo": None,
+            "source_post": 1,
+            "source_url": "",
+        } for _ in range(insta_slides.MAX_STORIES)]
+        deck = insta_slides._validate_generated_deck(
+            {"slides": slides, "comment_question": "Which story moved you?",
+             "cover_scene_prompt": "Expressive people beneath Earth's horizon."},
+            [], dt.date(2026, 12, 1), wire="")
+        self.assertTrue(deck["slides"][0]["headline"].endswith("TUMOR"))
+        result = insta_slides._fit_caption(
+            deck["caption"], comment_question=deck["comment_question"],
+            day=dt.date(2026, 12, 1))
+        self.assertLessEqual(len(result), 2180)
+        self.assertEqual(result.count("Rescuers brought"), 10)
+        self.assertEqual(result.count(caption), 10)
+        self.assertEqual(
+            len(re.findall(
+                r"Rescuers brought[^.]+\.\s+Their family[^.]+\.", result)),
+            10,
+        )
+        self.assertIn("Which story moved you?", result)
+
+    def test_story_headline_and_badge_render_without_punctuation_gaps(self):
+        words = insta_slides._headline_words("**VITAL SUPPORT SHIPS**.")
+        self.assertEqual(
+            words,
+            [("VITAL", True), ("SUPPORT", True), ("SHIPS", True)],
+        )
+        self.assertEqual(insta_slides._headline_words("SHIPS .")[0][0], "SHIPS")
+        self.assertEqual(
+            insta_slides._headline_words("**VITAL SUPPORT SHIPS.**"),
+            words,
+        )
+        with tempfile.TemporaryDirectory() as work:
+            background = os.path.join(work, "background.png")
+            output = os.path.join(work, "slide.jpg")
+            Image.new("RGB", (insta_slides.W, insta_slides.H), "#243040").save(
+                background)
+            insta_slides.render_story(
+                work, 1, 12,
+                {"headline": "**VITAL SUPPORT SHIPS**.",
+                 "badge": "BREAKING NEWS"},
+                "1 December 2026", background, output)
+            self.assertTrue(os.path.isfile(output))
+            self.assertGreater(os.path.getsize(output), 0)
+
+    def test_emotion_feed_only_keeps_items_within_36_hours(self):
+        now = dt.datetime.now(dt.timezone.utc)
+        recent = (now - dt.timedelta(hours=4)).isoformat()
+        stale = (now - dt.timedelta(hours=40)).isoformat()
+        xml = f"""<rss><channel>
+          <item><title>Recent rescue</title><link>https://news.test/new</link>
+            <pubDate>{recent}</pubDate></item>
+          <item><title>Old rescue</title><link>https://news.test/old</link>
+            <updated>{stale}</updated></item>
+          <item><title>Undated item</title><link>https://news.test/undated</link>
+          </item>
+        </channel></rss>"""
+        response = mock.Mock(content=xml.encode())
+        response.raise_for_status.return_value = None
+        with mock.patch.object(insta_slides.requests, "get",
+                               return_value=response):
+            entries = insta_slides._fetch_emotion_feed(
+                "https://feed.test/rss")
+
+        self.assertEqual([entry["title"] for entry in entries],
+                         ["Recent rescue", "Undated item"])
+        self.assertIn("https://www.upi.com/rss/Odd_News/",
+                      insta_slides.IG_EMOTION_FEEDS)
+        self.assertIn(
+            "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+            insta_slides.IG_EMOTION_FEEDS)
+
     def test_caption_boilerplate_varies_by_day_without_other_handles(self):
         rendered = [
             insta_slides._fit_caption("A story.", day=dt.date(2026, 11, 28)
