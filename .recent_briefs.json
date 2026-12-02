@@ -139,43 +139,38 @@
   "stories": [
    {
     "topic": "Middle East",
-    "headline": "Iran Targets Support Fleet in Strategic Chokepoint",
-    "tease": "Iran strikes essential support ships keeping maritime traffic moving through Hormuz"
+    "headline": "Iran Targets Support Fleet in Hormuz",
+    "tease": "Iran strikes crucial support ships in the Strait of Hormuz"
    },
    {
     "topic": "Israel",
-    "headline": "Netanyahu Demands Mass Demonstrations Outside Knesset",
-    "tease": "Netanyahu rallies street supporters as political pressure threatens his governing coalition"
+    "headline": "Netanyahu Rallies Supporters Amid Government Crisis",
+    "tease": "Netanyahu calls street protests as coalition talks collapse"
    },
    {
     "topic": "Russia and Ukraine",
-    "headline": "Zelensky Seeks Concrete Guarantees Amid Fierce Strikes",
-    "tease": "Ukraine demands urgent NATO security pacts as Moscow intensifies heavy bombardments"
-   },
-   {
-    "topic": "US and China",
-    "headline": "Washington Warns Investors as Beijing Curbs Robotics",
-    "tease": "Washington cautions American businesses in China while Beijing slaps export curbs"
+    "headline": "Zelensky Seeks Concrete Guarantees From NATO",
+    "tease": "Zelensky demands concrete security guarantees from top NATO commander"
    },
    {
     "topic": "Markets",
-    "headline": "Nvidia Appoints Compliance Chief Amid Export Scrutiny",
-    "tease": "Nvidia creates executive export compliance role before grueling congressional hearings"
+    "headline": "Tech Scrutiny Deepens as Nvidia Reorganizes",
+    "tease": "Nvidia creates new compliance watchdog amid export curbs"
    },
    {
-    "topic": "Technology",
-    "headline": "Anthropic Discovers Theoretical Post Quantum Flaw",
-    "tease": "Artificial intelligence models uncover theoretical vulnerabilities in next generation encryption standards"
+    "topic": "Cybersecurity",
+    "headline": "Artificial Intelligence Cyberattacks Hit Canadian Networks",
+    "tease": "Automated cyberattacks force Canadian government websites offline"
    },
    {
     "topic": "Also Today",
-    "headline": "Briefs on Caribbean Interdictions and European Industry",
-    "tease": "A fatal maritime interdiction and major industrial shifts in Europe"
+    "headline": "US Strikes Suspected Drug Boat",
+    "tease": "A lethal strike unfolds in Latin American waters"
    },
    {
     "topic": "What to Watch",
-    "headline": "Miami G20 Summit and China Robotics Deadline",
-    "tease": "The diplomatic meetings and trade deadlines defining the days ahead"
+    "headline": "Crucial Deadlines Loom for Tech and Coalitions",
+    "tease": "Global tech deadlines and diplomatic summits approach"
    }
   ]
  }
