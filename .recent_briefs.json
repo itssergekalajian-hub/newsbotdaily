@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Netanyahu Proposes Rival Takes Office First",
-    "tease": "Netanyahu offers to step aside first in dramatic unity government proposal"
-   },
-   {
-    "topic": "Europe",
-    "headline": "Spain Votes as Right Prepares for Victory",
-    "tease": "Spanish voters head to polls with conservatives poised to oust left"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Ukraine Restricts Strike Coverage Amid Winter Strain",
-    "tease": "Kyiv tightens blackout on Russian strikes as frontline peace talk builds"
-   },
-   {
-    "topic": "United States",
-    "headline": "Regulators Shutter United Fidelity Bank",
-    "tease": "Federal regulators shut down century-old bank in largest failure since 2024"
-   },
-   {
-    "topic": "Asia",
-    "headline": "Taiwan Counts Ballots Under Beijing's Gaze",
-    "tease": "Taiwan counts local election ballots as Beijing monitors high-stakes races"
-   },
-   {
-    "topic": "Football",
-    "headline": "Manchester United Plunges Into Historic Crisis",
-    "tease": "Manchester United slumps to worst European defensive record in decades"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Briefs Cover Vienna London and Sanaa",
-    "tease": "Technology clashes and military alerts unfold around the globe"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Spain Decides Its Future While Israeli Coalition Talks Beg",
-    "tease": "Crucial elections and leadership negotiations loom across the globe"
-   }
-  ]
- },
- {
   "date": "2026-11-29",
   "stories": [
    {
@@ -171,6 +126,51 @@
     "topic": "What to Watch",
     "headline": "Crucial Deadlines Loom for Tech and Coalitions",
     "tease": "Global tech deadlines and diplomatic summits approach"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "stories": [
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Kyiv Strikes Hit Embassies as NATO Divides",
+    "tease": "Russian strikes hit western diplomatic sites as NATO divides over air defense"
+   },
+   {
+    "topic": "United States",
+    "headline": "Nvidia Leadership Grilled Over Suspected Chinese Espionage",
+    "tease": "Nvidia's chief executive faces marathon grilling on Capitol Hill over China"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Binance Apologizes for Massive North Korean Breach",
+    "tease": "Binance apologizes after North Korean hackers steal billions"
+   },
+   {
+    "topic": "Latin America",
+    "headline": "Venezuela Balances Political Pardons Against Crippling Deb",
+    "tease": "Caracas grants prisoner pardons while confronting crushing debt burden"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Instagram Curbs Reach of Unlabeled Synthetic Images",
+    "tease": "Instagram begins suppressing realistic artificial intelligence posts lacking disclosures"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Capitol Hill Permitting and Global Security Briefs",
+    "tease": "Energy reform clears Congress alongside domestic gun arguments"
+   },
+   {
+    "topic": "Football",
+    "headline": "England Women Near World Cup Qualification Berth",
+    "tease": "England cruise toward the Women's World Cup with four-goal cushion"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Senate Hearings and European Playoff Deciders Ahead",
+    "tease": "Crucial Senate hearings and decisive football second legs approach"
    }
   ]
  }
