@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A cinematic, high-impact vertical 4:5 editorial collage. In the upper background, the dramatic curvature of Earth glimmers against the blackness of orbit, crisscrossed by glowing satellite trajectories and a faint dusting of billions of stars. In the foreground, three expressive chest-up figures are seamlessly layered: an exhausted emergency worker in turnout gear looking upward, an older thoughtful astronomer peering into a luminous volumetric star projection, and a determined tech executive. A finely detailed golden astronomical sphere floats subtly between them, reflecting amber and cool blue studio light. Clean, photorealistic, no text, logos, or split screens.",
- "comment_question": "Which of today's headlines resonated with you the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon behind three expressive chest-up people, including an anxious Spanish voter, a concerned technology researcher, and a hopeful elderly man, layered alongside an illuminated humanoid robotic head facing forward. Layer the subjects into one cohesive, cinematic vertical 4:5 composition with rich atmospheric lighting. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's developments do you find most impactful for the future?",
  "slides": [
   {
-   "region": "Geopolitics",
-   "headline": "**RUSSIAN MISSILE STRIKES** DAMAGE BRITISH AMBASSADOR RESIDENCE AS CASUALTIES MOUNT IN KYIV",
-   "caption": "A daylight Russian strike in Kyiv damaged the British ambassador's residence. At least 17 people died as Moscow warned foreign envoys to flee.",
-   "scene_prompt": "A powerful photorealistic 4:5 shot of the exterior of a damaged diplomatic residence in Kyiv, showing shattered windows and smoke rising into a gray afternoon sky as firefighters work nearby. No text.",
-   "badge": "17 KILLED",
-   "photo": 3,
-   "source_post": 3,
-   "source_url": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home"
-  },
-  {
-   "region": "Business",
-   "headline": "**NVIDIA CEO JENSEN HUANG** FACES CONGRESSIONAL GRILLING OVER AN ALLEGED CHINESE SPY AFFAIR",
-   "caption": "Jensen Huang testified to Congress about an alleged spy he had an affair with. The Nvidia CEO denied leaking secrets or knowingly routing chips to China.",
-   "scene_prompt": "A dramatic 4:5 editorial portrait of Jensen Huang seated at a congressional witness table, microphones arrayed before him under bright hearing room lights, looking composed yet solemn. No text.",
-   "badge": "CONGRESSIONAL PROBE",
-   "photo": null,
-   "source_post": 1,
-   "source_url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
-  },
-  {
-   "region": "Obituary",
-   "headline": "**LEGENDARY INVESTOR WARREN BUFFETT** DIES AT NINETY-SIX AFTER PLEDGING HIS VAST FORTUNE TO CHARITY",
-   "caption": "Billionaire investor Warren Buffett has died peacefully at the age of 96. The revered market icon leaves behind billions in pledged gifts to global charities.",
-   "scene_prompt": "An elegant, respectful 4:5 black-and-white portrait of Warren Buffett smiling warmly with kind eyes, softly backlit against a classic wooden office library. No text.",
-   "badge": "AGE 96",
+   "region": "World",
+   "headline": "A DAMNING VATICAN REPORT FINDS **THOUSANDS OF NUNS AND FRIARS** SUFFERED ABUSE FROM CHURCH SUPERIORS",
+   "caption": "A Vatican commission revealed widespread abuse of Catholic nuns and friars by superiors. The report cited 24,000 cases and condemned institutional gaslighting.",
+   "scene_prompt": "Photorealistic editorial shot inside a somber, vaulted stone corridor of the Vatican, with soft dramatic light falling over an empty wooden bench. No text.",
+   "badge": "24,000 CASES",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss"
   },
   {
    "region": "Technology",
-   "headline": "**SPACEX AND NVIDIA UNVEIL BOLD PLAN** TO LAUNCH ORBITAL ARTIFICIAL INTELLIGENCE DATA CENTERS",
-   "caption": "SpaceX and Nvidia plan to launch 19 billion dollars in AI chips to orbit annually. The shielded systems will power up to one million data-center satellites.",
-   "scene_prompt": "A photorealistic 4:5 view of a sleek, solar-paneled orbital satellite in low Earth orbit, revealing an illuminated, radiation-shielded Kyber server bay glowing with blue circuitry. No text.",
-   "badge": "$19B ANNUALLY",
+   "headline": "CHINA PROPOSES NEW REGULATIONS REQUIRING HUMANOID ROBOTS TO **WARN USERS AGAINST FALLING IN LOVE**",
+   "caption": "China unveiled draft regulations to stop citizens from forming deep romances with robots. Humanoid devices must repeatedly remind owners that they are not human.",
+   "scene_prompt": "Photorealistic close-up of a sleek humanoid robot sitting across a table from a human, with soft ambient blue lighting reflecting off metallic surfaces. No text.",
+   "badge": "DRAFT RULES",
    "photo": null,
-   "source_post": 6,
-   "source_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+   "source_post": 2,
+   "source_url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Tragedy",
-   "headline": "**OVER TWO HUNDRED MIGRANTS DIE** AFTER A WOODEN BOAT OVERTURNS OFF THE COAST OF MAURITANIA",
-   "caption": "Over 220 migrants died when their boat capsized off the coast of Mauritania. The disaster marks another tragedy along the dangerous sea route to the Canary Islands.",
-   "scene_prompt": "A somber, atmospheric 4:5 shot of rough Atlantic ocean waves breaking against a desolate, sandy West African shoreline at dawn, with a lone Coast Guard rescue vessel on the horizon. No text.",
-   "badge": "220+ DEAD",
+   "region": "Geopolitics",
+   "headline": "A FATAL STRIKE IN SAUDI ARABIA KILLS **SYRIA'S TOP NAVAL COMMANDER** AND THREE SENIOR OFFICERS",
+   "caption": "Syrian naval chief Mohammed al-Saud and three officers died during a military exercise in Saudi Arabia. Officials and Houthi fighters offered conflicting accounts.",
+   "scene_prompt": "A photorealistic wide shot of a naval base coastline along the Red Sea at dusk, featuring naval vessels docked near harbor installations under heavy skies. No text.",
+   "badge": "4 KILLED",
+   "photo": null,
+   "source_post": 4,
+   "source_url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Policy",
+   "headline": "A SURGING FAR RIGHT COULD ENTER **SPAIN'S GOVERNMENT** FOR THE FIRST TIME SINCE GENERAL FRANCO",
+   "caption": "Spain's conservative People's Party won the general election and may form a coalition with far-right Vox. Immigrants voiced deep alarm over their future rights.",
+   "scene_prompt": "A photorealistic street scene in Madrid during an election night gathering, showing anxious faces of diverse residents watching a public broadcast. No text.",
+   "badge": "ELECTION RESULT",
+   "photo": 5,
+   "source_post": 5,
+   "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1ZGMzgzZnV3OE82Yi1QRnFnbW1RcXdFaTZoSU9tZnlSazdxZk9nQzkyWWpQelZCZ040T25ncVVMckRPTGZaLTFBQVhZYjZoZFllcVY4emEydTBpNnZYNVRMQ0VmTjAwdWdqMzd2VnAxM2tHdy1jV0c2SUJia05UUFY2ckprdzFGME1sSDJKdw?oc=5"
+  },
+  {
+   "region": "Markets",
+   "headline": "MAJOR TECH GIANTS WARN THAT **CURRENT ONLINE ENCRYPTION** IS NO LONGER SAFE FROM ARTIFICIAL INTELLIGENCE",
+   "caption": "Tech titans joined forces to warn governments that modern encryption can be cracked by emerging AI. Bitcoin plunged fourteen percent following the dire alert.",
+   "scene_prompt": "A photorealistic shot of an illuminated high-tech server room with glowing fiber optic cables and digital diagnostic monitors reflecting on glass. No text.",
+   "badge": "SECURITY ALERT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.dailymail.com/sciencetech/article-16341551/Encryption-no-longer-safe-Anthropic.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
   },
   {
    "region": "Science",
-   "headline": "**ASTRONOMERS RELEASE LARGEST COSMIC MAP** CHARTING NEARLY THREE BILLION STARS ACROSS THE MILKY WAY",
-   "caption": "Scientists unveiled a map of 2.8 billion stars charted by the Gaia space telescope. The 1.5 trillion observations offer an unprecedented view of our home galaxy.",
-   "scene_prompt": "A stunning photorealistic 4:5 visual representation of the Milky Way galaxy rendered with billions of glittering pinpoint stars, dust lanes, and glowing nebulae across deep velvet space. No text.",
-   "badge": "2.8B STARS",
+   "headline": "RUSSIA ABANDONS A FIFTY YEAR UNITED NATIONS TREATY BY **CONCEALING MILITARY SATELLITE LAUNCHES**",
+   "caption": "Moscow informed the United Nations that it will no longer register its military satellites. The abrupt move breaches a 1974 treaty and heightens orbital arms fears.",
+   "scene_prompt": "A photorealistic view of a military satellite orbiting high above Earth against the deep dark expanse of space, catching dramatic sunlight on its solar panels. No text.",
+   "badge": "TREATY BREACH",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video"
-  },
-  {
-   "region": "Crime",
-   "headline": "**SOUTH AFRICAN POLICE UNCOVER OVER ONE HUNDRED BODIES** AT A FRAUDULENT CAPE TOWN FUNERAL HOME",
-   "caption": "Police found 122 bodies during a fraud probe into a Cape Town funeral parlour. Some remains were discovered years after families believed they were cremated.",
-   "scene_prompt": "A tense 4:5 documentary scene outside an industrial brick funeral facility in Cape Town, cordoned off by yellow police tape as forensic investigators in protective gear stand outside. No text.",
-   "badge": "122 BODIES",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Community",
-   "headline": "**HUNDREDS OF STRANGERS GATHER IN THE COLD** TO HONOR A DECEASED LONE ARMY VETERAN",
-   "caption": "Hundreds of strangers attended a 94-year-old Army veteran's funeral in the cold. The turnout ensured the man was not buried alone after dying without any family.",
-   "scene_prompt": "A touching 4:5 scene at a quiet cemetery under a chilly gray sky, where a large crowd of respectful citizens and uniformed veterans stand with heads bowed beside an American-flag-draped casket. No text.",
-   "badge": "COMMUNITY HONOR",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/"
+   "source_url": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement"
   },
   {
    "region": "Space",
-   "headline": "**CHINA TESTS SATELLITE SMASHING WEAPON IN SPACE** RAISING ALARMS OVER AN ORBITAL ARMS RACE",
-   "caption": "China tested a kinetic satellite-smashing weapon aboard an orbiting spacecraft. The launch deepened security fears as global superpowers race to militarize orbit.",
-   "scene_prompt": "A dramatic 4:5 view in low Earth orbit showing a metallic defense satellite maneuvering near the blue edge of Earth, illuminated by harsh sunlight against deep black space. No text.",
-   "badge": "ORBITAL WEAPON",
+   "headline": "AMAZON PURCHASES ONE HUNDRED TWENTY ROCKET LAUNCHES IN THE **RICHEST DEAL IN SPACE HISTORY**",
+   "caption": "Amazon ordered 120 New Glenn rocket launches from Blue Origin for its broadband network. The deal marks the largest and richest launch contract in space history.",
+   "scene_prompt": "A photorealistic towering orbital class rocket standing on a coastal launch pad at sunrise, with steam rising from fueling vents under golden dawn light. No text.",
+   "badge": "120 LAUNCHES",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
+   "source_url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
   },
   {
-   "region": "Culture",
-   "headline": "**HOLLYWOOD ICON SIR MICHAEL CAINE DIES AT NINETY THREE** LEAVING A SIX DECADE CINEMATIC LEGACY",
-   "caption": "Two-time Oscar-winning actor Sir Michael Caine has died at the age of 93. The British screen legend starred in dozens of classics across six brilliant decades.",
-   "scene_prompt": "A distinguished 4:5 cinematic studio portrait of Sir Michael Caine in his later years, wearing a tailored black suit with his signature warm, knowing expression. No text.",
-   "badge": "1933–2026",
+   "region": "Human Interest",
+   "headline": "AN OUTPOURING OF GENEROSITY RAISES **OVER ONE HUNDRED THOUSAND DOLLARS** FOR AN ELDERLY DELIVERY DRIVER",
+   "caption": "A viral video showed 79-year-old deliveryman Brian Patrick struggling up porch stairs with a cane. Touched by his plight, online donors contributed over $119,000.",
+   "scene_prompt": "A photorealistic scene of an elderly delivery worker walking up the steps of a suburban home in warm afternoon light, carrying a package with care. No text.",
+   "badge": "$119K RAISED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
+   "source_url": "https://www.goodnewsnetwork.org/79-year-old-doordash-driver-115k-fundraiser/"
+  },
+  {
+   "region": "Environment",
+   "headline": "LAKE CHAD DEFIES CLIMATE PREDICTIONS BY **DOUBLING IN WATER VOLUME** OVER TWENTY FIVE YEARS",
+   "caption": "Satellite data revealed that Lake Chad has more than doubled in size over the past 25 years. The unexpected rebound unlocks vital irrigation for 30 million people.",
+   "scene_prompt": "A photorealistic aerial landscape of Lake Chad, showing lush green vegetation bordering expansive blue waterways teeming with local fishing boats. No text.",
+   "badge": "WATER REBOUND",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/"
+  },
+  {
+   "region": "Health",
+   "headline": "SCIENTISTS DISCOVER A COMMON GOLD ARTHRITIS DRUG CAN **OBLITERATE CANCER CELLS** IN LAB TRIALS",
+   "caption": "Researchers found that the gold-based arthritis medicine aurothiomalate triggers targeted cancer cell death. The breakthrough offers a new weapon against tumors.",
+   "scene_prompt": "A photorealistic laboratory setting with a scientist examining glowing cellular cultures under a high-magnification digital microscope. No text.",
+   "badge": "LAB FINDING",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://phys.org/news/2026-12-gold-arthritis-drug-compound-cancer.html"
   }
  ],
- "date": "2026-12-02",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nA daylight Russian strike in Kyiv damaged the British ambassador's residence. At least 17 people died as Moscow warned foreign envoys to flee.\n\nJensen Huang testified to Congress about an alleged spy he had an affair with. The Nvidia CEO denied leaking secrets or knowingly routing chips to China.\n\nBillionaire investor Warren Buffett has died peacefully at the age of 96. The revered market icon leaves behind billions in pledged gifts to global charities.\n\nSpaceX and Nvidia plan to launch 19 billion dollars in AI chips to orbit annually. The shielded systems will power up to one million data-center satellites.\n\nOver 220 migrants died when their boat capsized off the coast of Mauritania. The disaster marks another tragedy along the dangerous sea route to the Canary Islands.\n\nScientists unveiled a map of 2.8 billion stars charted by the Gaia space telescope. The 1.5 trillion observations offer an unprecedented view of our home galaxy.\n\nPolice found 122 bodies during a fraud probe into a Cape Town funeral parlour. Some remains were discovered years after families believed they were cremated.\n\nHundreds of strangers attended a 94-year-old Army veteran's funeral in the cold. The turnout ensured the man was not buried alone after dying without any family.\n\nChina tested a kinetic satellite-smashing weapon aboard an orbiting spacecraft. The launch deepened security fears as global superpowers race to militarize orbit.\n\nTwo-time Oscar-winning actor Sir Michael Caine has died at the age of 93. The British screen legend starred in dozens of classics across six brilliant decades.\n\nWhich of today's headlines resonated with you the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-03",
+ "caption": "Your 24-Hour World News Brief:\n\nA Vatican commission revealed widespread abuse of Catholic nuns and friars by superiors. The report cited 24,000 cases and condemned institutional gaslighting.\n\nChina unveiled draft regulations to stop citizens from forming deep romances with robots. Humanoid devices must repeatedly remind owners that they are not human.\n\nSyrian naval chief Mohammed al-Saud and three officers died during a military exercise in Saudi Arabia. Officials and Houthi fighters offered conflicting accounts.\n\nSpain's conservative People's Party won the general election and may form a coalition with far-right Vox. Immigrants voiced deep alarm over their future rights.\n\nTech titans joined forces to warn governments that modern encryption can be cracked by emerging AI. Bitcoin plunged fourteen percent following the dire alert.\n\nMoscow informed the United Nations that it will no longer register its military satellites. The abrupt move breaches a 1974 treaty and heightens orbital arms fears.\n\nAmazon ordered 120 New Glenn rocket launches from Blue Origin for its broadband network. The deal marks the largest and richest launch contract in space history.\n\nA viral video showed 79-year-old deliveryman Brian Patrick struggling up porch stairs with a cane. Touched by his plight, online donors contributed over $119,000.\n\nSatellite data revealed that Lake Chad has more than doubled in size over the past 25 years. The unexpected rebound unlocks vital irrigation for 30 million people.\n\nResearchers found that the gold-based arthritis medicine aurothiomalate triggers targeted cancer cell death. The breakthrough offers a new weapon against tumors.\n\nWhich of today's developments do you find most impactful for the future?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
 }
