@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "stories": [
-   {
-    "topic": "Europe",
-    "headline": "Record Turnout in High Stakes Spanish Election",
-    "tease": "Record voter turnout sweeps Spain as right wing challenges Sanchez"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Mine Hits Tanker in Strait of Hormuz",
-    "tease": "Tanker catches fire as Iran vows to keep Hormuz shut"
-   },
-   {
-    "topic": "Israel",
-    "headline": "Netanyahu and Eisenkot Talks End Inconclusively",
-    "tease": "Netanyahu unity government offer collapses after inconclusive talks"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Black Friday Boom Contrasts Crypto Plunge",
-    "tease": "Holiday shoppers spend big while Trump crypto token plunges"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Pentagon Reviews Alleged Iranian Starlink Usage",
-    "tease": "Pentagon examines reports Iran tapped Starlink during conflict"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Russian Strikes Hit Odesa Grain Infrastructure",
-    "tease": "Russian strikes devastate Odesa grain depot on memorial day"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Developments Across Haiti Spain and Space",
-    "tease": "Salvadoran forces deploy to Haiti as Spanish football condemns racism"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Spain Coalition Formation and Middle East Shipping",
-    "tease": "Spanish election aftermath and Hormuz shipping threats ahead"
-   }
-  ]
- },
- {
   "date": "2026-11-30",
   "stories": [
    {
@@ -166,6 +121,51 @@
     "topic": "What to Watch",
     "headline": "Congressional Showdowns and Wembley Qualification Decider",
     "tease": "Crucial Senate testimonies and qualification finals arrive later this week."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "stories": [
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Daytime Strikes Batter Kyiv Civilian Targets",
+    "tease": "Russian strikes batter central Kyiv as diplomatic tensions erupt"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Syrian Naval Chief Killed in Saudi Arabia",
+    "tease": "Syria's naval chief dies during Saudi military drills"
+   },
+   {
+    "topic": "United States",
+    "headline": "Nvidia Chief Faces Senate Over Smuggled Chips",
+    "tease": "Nvidia chief Jensen Huang admits chip leakages to China"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Tesla Revamps Service Centers for Autonomous Cybercab",
+    "tease": "Tesla begins physical overhaul for autonomous robotaxis"
+   },
+   {
+    "topic": "Europe",
+    "headline": "Migrant Unease Follows Spanish Right Election Victory",
+    "tease": "Election tremors in Spain spark deep anxiety among migrants"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Energy Shifts and Scotland Income Taxes",
+    "tease": "Energy leadership changes and Scottish tax rates make headlines"
+   },
+   {
+    "topic": "China and Asia",
+    "headline": "China Targets Robot Romance With New Rules",
+    "tease": "China moves to stop citizens falling for humanoid robots"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Wembley Decider and US Jobs Report Loom",
+    "tease": "Decisive qualification matches and key economic data approach"
    }
   ]
  }
