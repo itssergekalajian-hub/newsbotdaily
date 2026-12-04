@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon behind three expressive chest-up people, including an anxious Spanish voter, a concerned technology researcher, and a hopeful elderly man, layered alongside an illuminated humanoid robotic head facing forward. Layer the subjects into one cohesive, cinematic vertical 4:5 composition with rich atmospheric lighting. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's developments do you find most impactful for the future?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon glowing in deep twilight behind three expressive chest-up figures including an emotional returning political exile, an Indonesian community elder in contemplation, and a determined civilian rescuer, alongside the sleek reflective silhouette of the Europa Clipper spacecraft soaring overhead. Layer the subjects into one cohesive, cinematic vertical 4:5 composition with warm golden rim lighting and deep atmospheric shadows. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's stories moved or impacted you the most?",
  "slides": [
   {
    "region": "World",
-   "headline": "A DAMNING VATICAN REPORT FINDS **THOUSANDS OF NUNS AND FRIARS** SUFFERED ABUSE FROM CHURCH SUPERIORS",
-   "caption": "A Vatican commission revealed widespread abuse of Catholic nuns and friars by superiors. The report cited 24,000 cases and condemned institutional gaslighting.",
-   "scene_prompt": "Photorealistic editorial shot inside a somber, vaulted stone corridor of the Vatican, with soft dramatic light falling over an empty wooden bench. No text.",
-   "badge": "24,000 CASES",
+   "headline": "DEADLY RIOTS TRIGGERED BY FALSE RUMORS LEAVE **SIXTY-TWO PEOPLE KILLED** ACROSS INDONESIA",
+   "caption": "Deadly riots erupted across Papua after false reports spread of student deaths. Police confirmed sixty-two people died and sixty-nine others were injured.",
+   "scene_prompt": "A tense, smoky urban street in Papua, Indonesia, showing charred debris, distant emergency vehicle flashing red lights, and stunned onlookers in a photorealistic vertical 4:5 composition.",
+   "badge": "62 DEAD",
+   "photo": null,
+   "source_post": 16,
+   "source_url": "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Disaster",
+   "headline": "A SUDDEN FIRE AT A SECRET RUSSIAN NUCLEAR RESEARCH FACILITY **KILLS FIVE EMPLOYEES**",
+   "caption": "A deadly fire broke out during routine operations at a Russian nuclear facility in Sarov. Officials confirmed five staff members died in the incident.",
+   "scene_prompt": "A dramatic exterior view of an austere industrial nuclear research facility in Sarov shrouded in cold winter mist, with emergency responders in protective gear at dusk in 4:5 format.",
+   "badge": "5 DEAD",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss"
+   "source_url": "https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Technology",
-   "headline": "CHINA PROPOSES NEW REGULATIONS REQUIRING HUMANOID ROBOTS TO **WARN USERS AGAINST FALLING IN LOVE**",
-   "caption": "China unveiled draft regulations to stop citizens from forming deep romances with robots. Humanoid devices must repeatedly remind owners that they are not human.",
-   "scene_prompt": "Photorealistic close-up of a sleek humanoid robot sitting across a table from a human, with soft ambient blue lighting reflecting off metallic surfaces. No text.",
-   "badge": "DRAFT RULES",
-   "photo": null,
-   "source_post": 2,
-   "source_url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Geopolitics",
-   "headline": "A FATAL STRIKE IN SAUDI ARABIA KILLS **SYRIA'S TOP NAVAL COMMANDER** AND THREE SENIOR OFFICERS",
-   "caption": "Syrian naval chief Mohammed al-Saud and three officers died during a military exercise in Saudi Arabia. Officials and Houthi fighters offered conflicting accounts.",
-   "scene_prompt": "A photorealistic wide shot of a naval base coastline along the Red Sea at dusk, featuring naval vessels docked near harbor installations under heavy skies. No text.",
-   "badge": "4 KILLED",
-   "photo": null,
-   "source_post": 4,
-   "source_url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Policy",
-   "headline": "A SURGING FAR RIGHT COULD ENTER **SPAIN'S GOVERNMENT** FOR THE FIRST TIME SINCE GENERAL FRANCO",
-   "caption": "Spain's conservative People's Party won the general election and may form a coalition with far-right Vox. Immigrants voiced deep alarm over their future rights.",
-   "scene_prompt": "A photorealistic street scene in Madrid during an election night gathering, showing anxious faces of diverse residents watching a public broadcast. No text.",
-   "badge": "ELECTION RESULT",
-   "photo": 5,
-   "source_post": 5,
-   "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1ZGMzgzZnV3OE82Yi1QRnFnbW1RcXdFaTZoSU9tZnlSazdxZk9nQzkyWWpQelZCZ040T25ncVVMckRPTGZaLTFBQVhZYjZoZFllcVY4emEydTBpNnZYNVRMQ0VmTjAwdWdqMzd2VnAxM2tHdy1jV0c2SUJia05UUFY2ckprdzFGME1sSDJKdw?oc=5"
-  },
-  {
-   "region": "Markets",
-   "headline": "MAJOR TECH GIANTS WARN THAT **CURRENT ONLINE ENCRYPTION** IS NO LONGER SAFE FROM ARTIFICIAL INTELLIGENCE",
-   "caption": "Tech titans joined forces to warn governments that modern encryption can be cracked by emerging AI. Bitcoin plunged fourteen percent following the dire alert.",
-   "scene_prompt": "A photorealistic shot of an illuminated high-tech server room with glowing fiber optic cables and digital diagnostic monitors reflecting on glass. No text.",
-   "badge": "SECURITY ALERT",
+   "region": "Justice",
+   "headline": "A HONG KONG COURT CONVICTS THREE FAMILY MEMBERS FOR THE **BRUTAL MURDER OF ABBY CHOI**",
+   "caption": "Judges convicted the ex-husband and in-laws of model Abby Choi over her gruesome killing. Prosecutors proved the trio dismembered her over a money dispute.",
+   "scene_prompt": "The dignified exterior of the Hong Kong High Court building under heavy overcast skies, framed with solemn citizens and press cameras waiting outside, vertical 4:5 editorial style.",
+   "badge": "GUILTY VERDICT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dailymail.com/sciencetech/article-16341551/Encryption-no-longer-safe-Anthropic.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   "source_url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "World",
+   "headline": "EXILED VENEZUELAN LEADER EDMUNDO GONZÁLEZ MAKES A **DRAMATIC RETURN HOME** AFTER TWO YEARS",
+   "caption": "Opposition figure Edmundo González returned to Venezuela following twenty-seven months in exile. Cheering crowds welcomed him as supporters demanded new elections.",
+   "scene_prompt": "An emotional welcome scene at an airport terminal in Caracas, Venezuela, showing an elderly statesman waving as thousands of jubilant supporters gather in a vertical 4:5 shot.",
+   "badge": "EXILE ENDS",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Rights",
+   "headline": "A HISTORIC JAPANESE COURT RULING OFFICIALLY RECOGNIZES AN **OVERSEAS SAME-SEX MARRIAGE**",
+   "caption": "A court in Japan ruled that a gay couple married in France must be recognized as legally wed. The decision marks a major breakthrough for LGBTQ rights nationwide.",
+   "scene_prompt": "A joyful male couple embracing on the steps outside a Japanese district court in Tokyo, surrounded by supporters holding rainbow symbols and legal documents in vertical 4:5.",
+   "badge": "HISTORIC RULING",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Law",
+   "headline": "CALIFORNIA WILL NO LONGER DEFEND CAPITAL PUNISHMENT AGAINST **LEGAL COURT CHALLENGES**",
+   "caption": "Attorney General Rob Bonta announced California will stop defending capital punishment in court. The shift marks a historic end to state legal backing of executions.",
+   "scene_prompt": "An authoritative press conference podium set inside the California Department of Justice with microphones, state flags, and legal briefcases in a crisp 4:5 editorial framing.",
+   "badge": "POLICY SHIFT",
+   "photo": null,
+   "source_post": 11,
+   "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamxuWXNXVXFCRzgzeUFJcWdHY3E3SEkwTEo3bUxkSFpOM2dPQlM1Zl9rUWdqVF9GdmZIVVMyYldnd0lRQ1VNLS1tQ202ZmxfSkVscEVSOGJHcmxHdWVzdlJ3bEhUcWxNMFE1MzJYRjFiSGZaRk1rUjdtNlJ5b2U1cUJyMzVySUdpTTFjcEJERWk1Qk9Gc1ZjcU1RekRlLVktZHpmeG9SeUdMMks4SllqT0dsYjVueURiVXVaZkxhWk9HUQ?oc=5"
+  },
+  {
+   "region": "Heroism",
+   "headline": "A HEROIC BYSTANDER DRAGS AN UNCONSCIOUS MOTORCYCLIST OFF **TRAIN TRACKS SECONDS BEFORE IMPACT**",
+   "caption": "A man in Vietnam risked his life to pull an unconscious rider off railway tracks. Both escaped injury just seconds before a speeding train passed through.",
+   "scene_prompt": "A heart-stopping, cinematic moment at a rural Vietnamese railroad crossing where a brave rescuer hauls an injured man off the iron rails as headlights approach, vertical 4:5.",
+   "badge": "MIRACLE SAVE",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss"
+  },
+  {
+   "region": "Disaster",
+   "headline": "NEPAL OFFICIALLY DECLARES FOUR THOUSAND MISSING FLOOD VICTIMS DEAD TO **RESOLVE CRUEL LEGAL LIMBO**",
+   "caption": "Nepal formally declared four thousand victims missing from catastrophic August floods dead. The decision frees grieving families from painful legal limbo.",
+   "scene_prompt": "A poignant, misty mountain river valley in Nepal with weathered wooden houses, prayer flags fluttering, and a grieving family holding framed photographs in vertical 4:5.",
+   "badge": "CLOSURE GRANTED",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "region": "Science",
-   "headline": "RUSSIA ABANDONS A FIFTY YEAR UNITED NATIONS TREATY BY **CONCEALING MILITARY SATELLITE LAUNCHES**",
-   "caption": "Moscow informed the United Nations that it will no longer register its military satellites. The abrupt move breaches a 1974 treaty and heightens orbital arms fears.",
-   "scene_prompt": "A photorealistic view of a military satellite orbiting high above Earth against the deep dark expanse of space, catching dramatic sunlight on its solar panels. No text.",
-   "badge": "TREATY BREACH",
+   "headline": "NASA'S EUROPA CLIPPER ZOOMS PAST EARTH TO GAIN **CRITICAL SPEED FOR JUPITER**",
+   "caption": "NASA's Europa Clipper skimmed two thousand miles above Earth in a gravity-assist flyby. The crucial maneuver propels the probe toward Jupiter's icy moon.",
+   "scene_prompt": "A photorealistic view of NASA's Europa Clipper spacecraft with massive solar arrays gliding high above the bright blue curve of planet Earth, vertical 4:5 space perspective.",
+   "badge": "GRAVITY ASSIST",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement"
+   "source_url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html"
   },
   {
-   "region": "Space",
-   "headline": "AMAZON PURCHASES ONE HUNDRED TWENTY ROCKET LAUNCHES IN THE **RICHEST DEAL IN SPACE HISTORY**",
-   "caption": "Amazon ordered 120 New Glenn rocket launches from Blue Origin for its broadband network. The deal marks the largest and richest launch contract in space history.",
-   "scene_prompt": "A photorealistic towering orbital class rocket standing on a coastal launch pad at sunrise, with steam rising from fueling vents under golden dawn light. No text.",
-   "badge": "120 LAUNCHES",
+   "region": "Markets",
+   "headline": "OPENAI MISSES REVENUE TARGETS AS WEAK MODEL ADOPTION SPARKS A **GLOBAL TECH SELLOFF**",
+   "caption": "Reports showed OpenAI missed internal sales targets after a muted debut of its GPT-6.2 model. The disclosure triggered a widespread slump across tech shares.",
+   "scene_prompt": "A modern trading floor in New York with anxious stock traders watching glowing red financial monitors displaying falling tech indices, vertical 4:5 editorial style.",
+   "badge": "MARKET SLUMP",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
-  },
-  {
-   "region": "Human Interest",
-   "headline": "AN OUTPOURING OF GENEROSITY RAISES **OVER ONE HUNDRED THOUSAND DOLLARS** FOR AN ELDERLY DELIVERY DRIVER",
-   "caption": "A viral video showed 79-year-old deliveryman Brian Patrick struggling up porch stairs with a cane. Touched by his plight, online donors contributed over $119,000.",
-   "scene_prompt": "A photorealistic scene of an elderly delivery worker walking up the steps of a suburban home in warm afternoon light, carrying a package with care. No text.",
-   "badge": "$119K RAISED",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/79-year-old-doordash-driver-115k-fundraiser/"
-  },
-  {
-   "region": "Environment",
-   "headline": "LAKE CHAD DEFIES CLIMATE PREDICTIONS BY **DOUBLING IN WATER VOLUME** OVER TWENTY FIVE YEARS",
-   "caption": "Satellite data revealed that Lake Chad has more than doubled in size over the past 25 years. The unexpected rebound unlocks vital irrigation for 30 million people.",
-   "scene_prompt": "A photorealistic aerial landscape of Lake Chad, showing lush green vegetation bordering expansive blue waterways teeming with local fishing boats. No text.",
-   "badge": "WATER REBOUND",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/"
-  },
-  {
-   "region": "Health",
-   "headline": "SCIENTISTS DISCOVER A COMMON GOLD ARTHRITIS DRUG CAN **OBLITERATE CANCER CELLS** IN LAB TRIALS",
-   "caption": "Researchers found that the gold-based arthritis medicine aurothiomalate triggers targeted cancer cell death. The breakthrough offers a new weapon against tumors.",
-   "scene_prompt": "A photorealistic laboratory setting with a scientist examining glowing cellular cultures under a high-magnification digital microscope. No text.",
-   "badge": "LAB FINDING",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://phys.org/news/2026-12-gold-arthritis-drug-compound-cancer.html"
+   "source_post": 20,
+   "source_url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
   }
  ],
- "date": "2026-12-03",
- "caption": "Your 24-Hour World News Brief:\n\nA Vatican commission revealed widespread abuse of Catholic nuns and friars by superiors. The report cited 24,000 cases and condemned institutional gaslighting.\n\nChina unveiled draft regulations to stop citizens from forming deep romances with robots. Humanoid devices must repeatedly remind owners that they are not human.\n\nSyrian naval chief Mohammed al-Saud and three officers died during a military exercise in Saudi Arabia. Officials and Houthi fighters offered conflicting accounts.\n\nSpain's conservative People's Party won the general election and may form a coalition with far-right Vox. Immigrants voiced deep alarm over their future rights.\n\nTech titans joined forces to warn governments that modern encryption can be cracked by emerging AI. Bitcoin plunged fourteen percent following the dire alert.\n\nMoscow informed the United Nations that it will no longer register its military satellites. The abrupt move breaches a 1974 treaty and heightens orbital arms fears.\n\nAmazon ordered 120 New Glenn rocket launches from Blue Origin for its broadband network. The deal marks the largest and richest launch contract in space history.\n\nA viral video showed 79-year-old deliveryman Brian Patrick struggling up porch stairs with a cane. Touched by his plight, online donors contributed over $119,000.\n\nSatellite data revealed that Lake Chad has more than doubled in size over the past 25 years. The unexpected rebound unlocks vital irrigation for 30 million people.\n\nResearchers found that the gold-based arthritis medicine aurothiomalate triggers targeted cancer cell death. The breakthrough offers a new weapon against tumors.\n\nWhich of today's developments do you find most impactful for the future?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-04",
+ "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nDeadly riots erupted across Papua after false reports spread of student deaths. Police confirmed sixty-two people died and sixty-nine others were injured.\n\nA deadly fire broke out during routine operations at a Russian nuclear facility in Sarov. Officials confirmed five staff members died in the incident.\n\nJudges convicted the ex-husband and in-laws of model Abby Choi over her gruesome killing. Prosecutors proved the trio dismembered her over a money dispute.\n\nOpposition figure Edmundo González returned to Venezuela following twenty-seven months in exile. Cheering crowds welcomed him as supporters demanded new elections.\n\nA court in Japan ruled that a gay couple married in France must be recognized as legally wed. The decision marks a major breakthrough for LGBTQ rights nationwide.\n\nAttorney General Rob Bonta announced California will stop defending capital punishment in court. The shift marks a historic end to state legal backing of executions.\n\nA man in Vietnam risked his life to pull an unconscious rider off railway tracks. Both escaped injury just seconds before a speeding train passed through.\n\nNepal formally declared four thousand victims missing from catastrophic August floods dead. The decision frees grieving families from painful legal limbo.\n\nNASA's Europa Clipper skimmed two thousand miles above Earth in a gravity-assist flyby. The crucial maneuver propels the probe toward Jupiter's icy moon.\n\nReports showed OpenAI missed internal sales targets after a muted debut of its GPT-6.2 model. The disclosure triggered a widespread slump across tech shares.\n\nWhich of today's stories moved or impacted you the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
 }
