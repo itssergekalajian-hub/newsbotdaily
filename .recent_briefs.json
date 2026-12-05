@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "stories": [
-   {
-    "topic": "Europe",
-    "headline": "Spanish Right Wins Decisive Parliamentary Majority",
-    "tease": "Spanish conservatives sweep snap election as Prime Minister concedes defeat."
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Israel Approves Gaza Stabilization Force Under Pressure",
-    "tease": "Israel clears international Gaza peacekeeping force following White House pressure."
-   },
-   {
-    "topic": "Space and Security",
-    "headline": "SpaceX Rebuts Claims of Iranian Military Exploitation",
-    "tease": "SpaceX fiercely rejects report claiming Iran used Starlink against American forces."
-   },
-   {
-    "topic": "Baltics",
-    "headline": "Estonia Shuts Russian Border Amid Sabotage Inquiries",
-    "tease": "Estonia shuts Russian border crossings following alleged Moscow sabotage plot."
-   },
-   {
-    "topic": "Markets",
-    "headline": "Bitcoin Slides as Binance Insurance Fund Liquidates",
-    "tease": "Digital assets slide after Binance liquidates fifteen thousand emergency bitcoins."
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Cyber Incidents and Capitol Hill Challenges Unfold",
-    "tease": "Global briefs track African bank limits and Capitol Hill maneuvers."
-   },
-   {
-    "topic": "Space",
-    "headline": "Pakistani Astronaut Completes Landmark Chinese Station Mis",
-    "tease": "Pakistani astronaut touches down safely after historic Chinese space station flight."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Spain Coalition Talks and Gaza Peacekeeper Deadlines",
-    "tease": "Key votes and summits command global attention this week."
-   }
-  ]
- },
- {
   "date": "2026-12-01",
   "stories": [
    {
@@ -166,6 +121,46 @@
     "topic": "What to Watch",
     "headline": "Jobs Report and Wembley Play-off Headline Agenda",
     "tease": "Critical economic prints and championship clashes approach this week"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "stories": [
+   {
+    "topic": "Technology",
+    "headline": "Nvidia Chief Admits Smuggling Chips to China",
+    "tease": "Nvidia's chief executive concedes artificial intelligence chips slipped into China"
+   },
+   {
+    "topic": "Markets",
+    "headline": "AI Doubts Drag Global Equities Lower",
+    "tease": "Tech stocks slide worldwide on slowing artificial intelligence revenue"
+   },
+   {
+    "topic": "Southeast Asia",
+    "headline": "Deadly Papua Rioting Leaves Dozens Dead",
+    "tease": "Deadly riots across Indonesia's Papua region kill dozens"
+   },
+   {
+    "topic": "Diplomacy",
+    "headline": "Turkic Nations Bolster Eurasian Trade Corridors",
+    "tease": "Turkic nations meet in Baku to expand trade routes"
+   },
+   {
+    "topic": "United Nations",
+    "headline": "Emirati Diplomat Mounts United Nations Bid",
+    "tease": "An Emirati envoy emerges as frontrunner for United Nations chief"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Capital Punishment Moves and Nuclear Deterrence Talks",
+    "tease": "California ends death penalty defenses as deterrence talks near"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Washington Nuclear Talks and Wembley Play-off Headline Com",
+    "tease": "All eyes turn to Washington nuclear deterrence talks and Wembley"
    }
   ]
  }
