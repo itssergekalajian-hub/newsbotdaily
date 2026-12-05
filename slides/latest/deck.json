@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon glowing in deep twilight behind three expressive chest-up figures including an emotional returning political exile, an Indonesian community elder in contemplation, and a determined civilian rescuer, alongside the sleek reflective silhouette of the Europa Clipper spacecraft soaring overhead. Layer the subjects into one cohesive, cinematic vertical 4:5 composition with warm golden rim lighting and deep atmospheric shadows. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's stories moved or impacted you the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon illuminated by dawn light, layered behind three expressive chest-up figures including a concerned military pilot in flight gear, an intense female scientist examining optical laser reflections, and a rescue firefighter in yellow turnout gear, alongside a sleek titanium lunar rover wheel gleaming in the foreground. Cinematic vertical 4:5 composition, richly detailed and editorial with dramatic atmosphere, unified lighting, and shallow depth of field. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's global stories impacts you the most?",
  "slides": [
   {
    "region": "World",
-   "headline": "DEADLY RIOTS TRIGGERED BY FALSE RUMORS LEAVE **SIXTY-TWO PEOPLE KILLED** ACROSS INDONESIA",
-   "caption": "Deadly riots erupted across Papua after false reports spread of student deaths. Police confirmed sixty-two people died and sixty-nine others were injured.",
-   "scene_prompt": "A tense, smoky urban street in Papua, Indonesia, showing charred debris, distant emergency vehicle flashing red lights, and stunned onlookers in a photorealistic vertical 4:5 composition.",
-   "badge": "62 DEAD",
-   "photo": null,
-   "source_post": 16,
-   "source_url": "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "Disaster",
-   "headline": "A SUDDEN FIRE AT A SECRET RUSSIAN NUCLEAR RESEARCH FACILITY **KILLS FIVE EMPLOYEES**",
-   "caption": "A deadly fire broke out during routine operations at a Russian nuclear facility in Sarov. Officials confirmed five staff members died in the incident.",
-   "scene_prompt": "A dramatic exterior view of an austere industrial nuclear research facility in Sarov shrouded in cold winter mist, with emergency responders in protective gear at dusk in 4:5 format.",
-   "badge": "5 DEAD",
+   "headline": "AN AMERICAN FIGHTER JET **CRASHED NEAR IRAN** BEFORE RESCUERS PULLED THE PILOT TO SAFETY",
+   "caption": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday. Rescuers pulled the unharmed pilot to safety as investigators probe the cause.",
+   "scene_prompt": "A cinematic, dramatic editorial photograph of a naval search and rescue operation at sea near twilight, showing a military helicopter hovering low over choppy coastal waters with spotlights cutting through sea mist as a rescued pilot is secured on deck. Realistic lighting, high detail, 4:5 aspect ratio. No text.",
+   "badge": "MILITARY CRASH",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-top-1022-rdf"
   },
   {
    "region": "Justice",
-   "headline": "A HONG KONG COURT CONVICTS THREE FAMILY MEMBERS FOR THE **BRUTAL MURDER OF ABBY CHOI**",
-   "caption": "Judges convicted the ex-husband and in-laws of model Abby Choi over her gruesome killing. Prosecutors proved the trio dismembered her over a money dispute.",
-   "scene_prompt": "The dignified exterior of the Hong Kong High Court building under heavy overcast skies, framed with solemn citizens and press cameras waiting outside, vertical 4:5 editorial style.",
-   "badge": "GUILTY VERDICT",
+   "headline": "THE SUPREME COURT **CLEARED A MILITARY EXECUTION** BY REJECTING A TEXAS BASE SHOOTER'S FINAL APPEAL",
+   "caption": "The US Supreme Court rejected a final plea to halt the firing squad execution of Nidal Hasan. He was convicted of killing 13 soldiers at Fort Hood in 2009.",
+   "scene_prompt": "A solemn and austere architectural exterior shot of the United States Supreme Court marble columns at dusk, with deep shadows across the steps and warm interior illumination glowing through bronze doors. Photorealistic editorial aesthetic, 4:5 vertical framing. No text.",
+   "badge": "RULING CLEARED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "World",
-   "headline": "EXILED VENEZUELAN LEADER EDMUNDO GONZÁLEZ MAKES A **DRAMATIC RETURN HOME** AFTER TWO YEARS",
-   "caption": "Opposition figure Edmundo González returned to Venezuela following twenty-seven months in exile. Cheering crowds welcomed him as supporters demanded new elections.",
-   "scene_prompt": "An emotional welcome scene at an airport terminal in Caracas, Venezuela, showing an elderly statesman waving as thousands of jubilant supporters gather in a vertical 4:5 shot.",
-   "badge": "EXILE ENDS",
+   "region": "Politics",
+   "headline": "FORMER TRUMP ADVISER JOHN BOLTON WAS **SENTENCED TO SIX MONTHS IN PRISON** OVER CLASSIFIED RECORDS",
+   "caption": "John Bolton was sentenced to six months in prison for mishandling classified material. He admitted sharing high-level White House diary notes with his family.",
+   "scene_prompt": "A sharp, somber editorial photo outside a federal courthouse, showing a distinguished older diplomat in a dark suit with wire-rimmed glasses and silver mustache walking down the courthouse steps flanked by defense attorneys amid flashing press cameras. Cinematic 4:5 framing. No text.",
+   "badge": "SENTENCED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Rights",
-   "headline": "A HISTORIC JAPANESE COURT RULING OFFICIALLY RECOGNIZES AN **OVERSEAS SAME-SEX MARRIAGE**",
-   "caption": "A court in Japan ruled that a gay couple married in France must be recognized as legally wed. The decision marks a major breakthrough for LGBTQ rights nationwide.",
-   "scene_prompt": "A joyful male couple embracing on the steps outside a Japanese district court in Tokyo, surrounded by supporters holding rainbow symbols and legal documents in vertical 4:5.",
-   "badge": "HISTORIC RULING",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "Law",
-   "headline": "CALIFORNIA WILL NO LONGER DEFEND CAPITAL PUNISHMENT AGAINST **LEGAL COURT CHALLENGES**",
-   "caption": "Attorney General Rob Bonta announced California will stop defending capital punishment in court. The shift marks a historic end to state legal backing of executions.",
-   "scene_prompt": "An authoritative press conference podium set inside the California Department of Justice with microphones, state flags, and legal briefcases in a crisp 4:5 editorial framing.",
-   "badge": "POLICY SHIFT",
-   "photo": null,
-   "source_post": 11,
-   "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamxuWXNXVXFCRzgzeUFJcWdHY3E3SEkwTEo3bUxkSFpOM2dPQlM1Zl9rUWdqVF9GdmZIVVMyYldnd0lRQ1VNLS1tQ202ZmxfSkVscEVSOGJHcmxHdWVzdlJ3bEhUcWxNMFE1MzJYRjFiSGZaRk1rUjdtNlJ5b2U1cUJyMzVySUdpTTFjcEJERWk1Qk9Gc1ZjcU1RekRlLVktZHpmeG9SeUdMMks4SllqT0dsYjVueURiVXVaZkxhWk9HUQ?oc=5"
-  },
-  {
-   "region": "Heroism",
-   "headline": "A HEROIC BYSTANDER DRAGS AN UNCONSCIOUS MOTORCYCLIST OFF **TRAIN TRACKS SECONDS BEFORE IMPACT**",
-   "caption": "A man in Vietnam risked his life to pull an unconscious rider off railway tracks. Both escaped injury just seconds before a speeding train passed through.",
-   "scene_prompt": "A heart-stopping, cinematic moment at a rural Vietnamese railroad crossing where a brave rescuer hauls an injured man off the iron rails as headlights approach, vertical 4:5.",
-   "badge": "MIRACLE SAVE",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss"
-  },
-  {
-   "region": "Disaster",
-   "headline": "NEPAL OFFICIALLY DECLARES FOUR THOUSAND MISSING FLOOD VICTIMS DEAD TO **RESOLVE CRUEL LEGAL LIMBO**",
-   "caption": "Nepal formally declared four thousand victims missing from catastrophic August floods dead. The decision frees grieving families from painful legal limbo.",
-   "scene_prompt": "A poignant, misty mountain river valley in Nepal with weathered wooden houses, prayer flags fluttering, and a grieving family holding framed photographs in vertical 4:5.",
-   "badge": "CLOSURE GRANTED",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Science",
-   "headline": "NASA'S EUROPA CLIPPER ZOOMS PAST EARTH TO GAIN **CRITICAL SPEED FOR JUPITER**",
-   "caption": "NASA's Europa Clipper skimmed two thousand miles above Earth in a gravity-assist flyby. The crucial maneuver propels the probe toward Jupiter's icy moon.",
-   "scene_prompt": "A photorealistic view of NASA's Europa Clipper spacecraft with massive solar arrays gliding high above the bright blue curve of planet Earth, vertical 4:5 space perspective.",
-   "badge": "GRAVITY ASSIST",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html"
+   "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "region": "Markets",
-   "headline": "OPENAI MISSES REVENUE TARGETS AS WEAK MODEL ADOPTION SPARKS A **GLOBAL TECH SELLOFF**",
-   "caption": "Reports showed OpenAI missed internal sales targets after a muted debut of its GPT-6.2 model. The disclosure triggered a widespread slump across tech shares.",
-   "scene_prompt": "A modern trading floor in New York with anxious stock traders watching glowing red financial monitors displaying falling tech indices, vertical 4:5 editorial style.",
-   "badge": "MARKET SLUMP",
+   "headline": "NVIDIA CHIEF JENSEN HUANG **ADMITTED AI CHIPS WERE SMUGGLED** INTO CHINA DURING A SENATE GRILLING",
+   "caption": "Nvidia CEO Jensen Huang told senators he believes advanced AI chips were smuggled into China. The tense Capitol Hill testimony capped a grueling three-hour hearing.",
+   "scene_prompt": "Close-up editorial portrait of an executive with stylish silver hair and rimless glasses seated before a congressional committee microphone in a hearing chamber, looking focused and solemn under intense lighting. Clean 4:5 editorial style. No text.",
+   "badge": "CONGRESS GRILLING",
+   "photo": 11,
+   "source_post": 2,
+   "source_url": ""
+  },
+  {
+   "region": "Americas",
+   "headline": "FIREFIGHTERS **RESCUED TWO TRAPPED TRAVELERS AND A DOG** FROM RUSHING FLOODWATERS THROUGH A SUNROOF",
+   "caption": "Arizona firefighters extended a ladder over rushing floodwaters to reach a stranded car. Two occupants and their dog escaped safely through the vehicle's sunroof.",
+   "scene_prompt": "A gripping rescue scene in muddy, churning desert floodwaters, where a bright yellow fire engine ladder reaches precisely over the roof of a half-submerged silver SUV, as a helmeted firefighter carefully lifts a terrified dog while helping two people up from the open sunroof. Realistic documentary photo, 4:5 composition. No text.",
+   "badge": "DRAMATIC RESCUE",
    "photo": null,
-   "source_post": 20,
-   "source_url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Culture",
+   "headline": "DONALD TRUMP GRANTED A **POSTHUMOUS PARDON TO JAZZ LEGEND BILLIE HOLIDAY** DECADES AFTER HER DEATH",
+   "caption": "President Donald Trump pardoned jazz legend Billie Holiday on Friday. The symbolic action clears a 1947 drug conviction nearly 70 years after her death at age 44.",
+   "scene_prompt": "A warm, vintage-inspired editorial tribute photograph depicting an authentic 1940s vintage jazz microphone on a dimly lit wooden stage, adorned with a single white gardenia blossom, evocative of jazz history and legacy. Elegant, dignified 4:5 portrait orientation. No text.",
+   "badge": "PARDONED",
+   "photo": null,
+   "source_post": 12,
+   "source_url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Science",
+   "headline": "PHYSICISTS HAVE ACHIEVED A HISTORIC BREAKTHROUGH BY **MAKING A BEAM OF LIGHT TRAVEL BACKWARDS**",
+   "caption": "Physicists successfully made a beam of light travel backwards for the first time ever. The discovery could revolutionize optical computing and quantum research.",
+   "scene_prompt": "A stunning, pristine optics laboratory table with precision mirrors, prisms, and crystal lenses guiding a glowing, coherent cyan and violet laser beam that appears to loop and invert upon itself, captured with delicate atmospheric haze and deep bokeh. Scientific photorealism, 4:5 vertical framing. No text.",
+   "badge": "PHYSICS MILESTONE",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dailymail.com/sciencetech/article-16344497/light-travel-BACKWARDS-past-time.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+  },
+  {
+   "region": "Americas",
+   "headline": "MYSTERY PLANES **DROPPED LEAFLETS OVER HAVANA** CALLING FOR POLITICAL FREEDOMS AND PROVOKING OUTRAGE IN CUBA",
+   "caption": "Small aircraft dropped leaflets demanding political freedom and free press across Havana. Cuban officials condemned the incident as a severe airspace violation.",
+   "scene_prompt": "A wide-angle street-level perspective in Havana with weathered pastel colonial facades and classic vintage cars parked along the street, as thousands of white paper leaflets drift down slowly from a clear blue sky over crowds of onlookers looking upward. Realistic editorial photo, 4:5 framing. No text.",
+   "badge": "AIRSPACE BREACH",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Space",
+   "headline": "A FORMER CONTRACTOR **PLED GUILTY TO STEALING A NASA MOON ROVER WHEEL** LISTED ON FACEBOOK",
+   "caption": "A contractor pleaded guilty after listing a stolen NASA moon rover wheel on Facebook for $2,000. Authorities recovered the hardware, which is valued at over $40,000.",
+   "scene_prompt": "A sleek, intricate NASA lunar rover mesh wheel made of flexible metallic wire mesh and titanium treads resting carefully inside a secure cleanroom inspection foam crate under bright fluorescent lighting. Sharp, detailed industrial still life, 4:5 vertical framing. No text.",
+   "badge": "STOLEN HARDWARE",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+  },
+  {
+   "region": "Technology",
+   "headline": "META **BANNED NEARLY TWO MILLION ACCOUNTS** IN A CRACKDOWN AGAINST PREDATORY ONLINE SEXTORTION NETWORKS",
+   "caption": "Meta banned 1.8 million accounts tied to West African sextortion rings. The scam networks targeted thousands of people, including teenagers in the US and Europe.",
+   "scene_prompt": "A high-tech digital security monitoring room with an analyst seen from behind looking at an array of dark blue cybersecurity heatmaps displaying global network node disconnects and encrypted user traffic patterns. Moody, cinematic lighting, photorealistic 4:5 composition. No text.",
+   "badge": "ENFORCEMENT",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-top-1022-rdf"
   }
  ],
- "date": "2026-12-04",
- "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nDeadly riots erupted across Papua after false reports spread of student deaths. Police confirmed sixty-two people died and sixty-nine others were injured.\n\nA deadly fire broke out during routine operations at a Russian nuclear facility in Sarov. Officials confirmed five staff members died in the incident.\n\nJudges convicted the ex-husband and in-laws of model Abby Choi over her gruesome killing. Prosecutors proved the trio dismembered her over a money dispute.\n\nOpposition figure Edmundo González returned to Venezuela following twenty-seven months in exile. Cheering crowds welcomed him as supporters demanded new elections.\n\nA court in Japan ruled that a gay couple married in France must be recognized as legally wed. The decision marks a major breakthrough for LGBTQ rights nationwide.\n\nAttorney General Rob Bonta announced California will stop defending capital punishment in court. The shift marks a historic end to state legal backing of executions.\n\nA man in Vietnam risked his life to pull an unconscious rider off railway tracks. Both escaped injury just seconds before a speeding train passed through.\n\nNepal formally declared four thousand victims missing from catastrophic August floods dead. The decision frees grieving families from painful legal limbo.\n\nNASA's Europa Clipper skimmed two thousand miles above Earth in a gravity-assist flyby. The crucial maneuver propels the probe toward Jupiter's icy moon.\n\nReports showed OpenAI missed internal sales targets after a muted debut of its GPT-6.2 model. The disclosure triggered a widespread slump across tech shares.\n\nWhich of today's stories moved or impacted you the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
+ "date": "2026-12-05",
+ "caption": "Today's Global News: A 24-Hour Brief\n\nA US F-16 fighter jet went down near the Strait of Hormuz on Friday. Rescuers pulled the unharmed pilot to safety as investigators probe the cause.\n\nThe US Supreme Court rejected a final plea to halt the firing squad execution of Nidal Hasan. He was convicted of killing 13 soldiers at Fort Hood in 2009.\n\nJohn Bolton was sentenced to six months in prison for mishandling classified material. He admitted sharing high-level White House diary notes with his family.\n\nNvidia CEO Jensen Huang told senators he believes advanced AI chips were smuggled into China. The tense Capitol Hill testimony capped a grueling three-hour hearing.\n\nArizona firefighters extended a ladder over rushing floodwaters to reach a stranded car. Two occupants and their dog escaped safely through the vehicle's sunroof.\n\nPresident Donald Trump pardoned jazz legend Billie Holiday on Friday. The symbolic action clears a 1947 drug conviction nearly 70 years after her death at age 44.\n\nPhysicists successfully made a beam of light travel backwards for the first time ever. The discovery could revolutionize optical computing and quantum research.\n\nSmall aircraft dropped leaflets demanding political freedom and free press across Havana. Cuban officials condemned the incident as a severe airspace violation.\n\nA contractor pleaded guilty after listing a stolen NASA moon rover wheel on Facebook for $2,000. Authorities recovered the hardware, which is valued at over $40,000.\n\nMeta banned 1.8 million accounts tied to West African sextortion rings. The scam networks targeted thousands of people, including teenagers in the US and Europe.\n\nWhich of today's global stories impacts you the most?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
 }
