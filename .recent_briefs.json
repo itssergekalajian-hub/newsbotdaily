@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Iran Targets Support Fleet in Hormuz",
-    "tease": "Iran strikes crucial support ships in the Strait of Hormuz"
-   },
-   {
-    "topic": "Israel",
-    "headline": "Netanyahu Rallies Supporters Amid Government Crisis",
-    "tease": "Netanyahu calls street protests as coalition talks collapse"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Zelensky Seeks Concrete Guarantees From NATO",
-    "tease": "Zelensky demands concrete security guarantees from top NATO commander"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Tech Scrutiny Deepens as Nvidia Reorganizes",
-    "tease": "Nvidia creates new compliance watchdog amid export curbs"
-   },
-   {
-    "topic": "Cybersecurity",
-    "headline": "Artificial Intelligence Cyberattacks Hit Canadian Networks",
-    "tease": "Automated cyberattacks force Canadian government websites offline"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "US Strikes Suspected Drug Boat",
-    "tease": "A lethal strike unfolds in Latin American waters"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Crucial Deadlines Loom for Tech and Coalitions",
-    "tease": "Global tech deadlines and diplomatic summits approach"
-   }
-  ]
- },
- {
   "date": "2026-12-02",
   "stories": [
    {
@@ -161,6 +121,41 @@
     "topic": "What to Watch",
     "headline": "Washington Nuclear Talks and Wembley Play-off Headline Com",
     "tease": "All eyes turn to Washington nuclear deterrence talks and Wembley"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "stories": [
+   {
+    "topic": "Energy",
+    "headline": "Hormuz Shipping Disruptions Cost Qatar Billions",
+    "tease": "Strait of Hormuz disruptions inflict multi-billion-dollar losses on Qatari gas"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Nvidia Slides on Delayed Quarterly Filing",
+    "tease": "Nvidia shares sink over delayed quarterly financial filing"
+   },
+   {
+    "topic": "Europe",
+    "headline": "Stockholm Protesters Rally Over Gaza Campaign",
+    "tease": "Demonstrators in Stockholm demand immediate arms embargo against Israel"
+   },
+   {
+    "topic": "United States",
+    "headline": "Trump Issues Posthumous Billie Holiday Pardon",
+    "tease": "Trump grants posthumous pardon to jazz icon Billie Holiday"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "World News Roundup Across the Map",
+    "tease": "Military executions and fatal transport disasters lead quick headlines"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Coalition Deadlines and High Stakes Nuclear Talks",
+    "tease": "Decisive political deadlines and nuclear talks dominate the week"
    }
   ]
  }
