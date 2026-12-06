@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon illuminated by dawn light, layered behind three expressive chest-up figures including a concerned military pilot in flight gear, an intense female scientist examining optical laser reflections, and a rescue firefighter in yellow turnout gear, alongside a sleek titanium lunar rover wheel gleaming in the foreground. Cinematic vertical 4:5 composition, richly detailed and editorial with dramatic atmosphere, unified lighting, and shallow depth of field. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's global stories impacts you the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage in cinematic vertical 4:5 format: a dramatic glowing Earth horizon under twilight stars behind three expressive chest-up figures—a somber military officer, a determined civilian marcher, and a focused laboratory scientist in scrubs—alongside a floating high-tech astronomical star map projection and an offshore LNG vessel. Cohesive, atmospheric, photorealistic lighting with rich warm and cool tones, without split boxes, text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's developments do you believe will have the most lasting global impact?",
  "slides": [
   {
-   "region": "World",
-   "headline": "AN AMERICAN FIGHTER JET **CRASHED NEAR IRAN** BEFORE RESCUERS PULLED THE PILOT TO SAFETY",
-   "caption": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday. Rescuers pulled the unharmed pilot to safety as investigators probe the cause.",
-   "scene_prompt": "A cinematic, dramatic editorial photograph of a naval search and rescue operation at sea near twilight, showing a military helicopter hovering low over choppy coastal waters with spotlights cutting through sea mist as a rescued pilot is secured on deck. Realistic lighting, high detail, 4:5 aspect ratio. No text.",
-   "badge": "MILITARY CRASH",
+   "region": "United States",
+   "headline": "THE US MILITARY HAS **EXECUTED THE FORT HOOD ATTACKER** BY FIRING SQUAD",
+   "caption": "The US military executed Fort Hood shooter Nidal Hasan by firing squad. The action marked the first execution carried out by the military since 1961.",
+   "scene_prompt": "Editorial photo of a solemn, austere military judicial complex at dusk under heavy grey clouds, security floodlights illuminating an empty courtyard with military vehicles.",
+   "badge": "FIRST SINCE 1961",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Justice",
-   "headline": "THE SUPREME COURT **CLEARED A MILITARY EXECUTION** BY REJECTING A TEXAS BASE SHOOTER'S FINAL APPEAL",
-   "caption": "The US Supreme Court rejected a final plea to halt the firing squad execution of Nidal Hasan. He was convicted of killing 13 soldiers at Fort Hood in 2009.",
-   "scene_prompt": "A solemn and austere architectural exterior shot of the United States Supreme Court marble columns at dusk, with deep shadows across the steps and warm interior illumination glowing through bronze doors. Photorealistic editorial aesthetic, 4:5 vertical framing. No text.",
-   "badge": "RULING CLEARED",
+   "region": "South Asia",
+   "headline": "A BRUTAL **MILITANT ATTACK ON A PAKISTAN MINE** HAS LEFT EIGHT HOSTAGES DEAD",
+   "caption": "Militants stormed a mining project in Balochistan and seized dozens of workers. Eight hostages and seven attackers died during the deadly standoff.",
+   "scene_prompt": "Dramatic aerial documentary photo of an isolated industrial open-pit mine in the rugged desert mountains of Balochistan, with emergency vehicles parked along dusty perimeter roads under harsh sunlight.",
+   "badge": "8 CIVILIANS KILLED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Politics",
-   "headline": "FORMER TRUMP ADVISER JOHN BOLTON WAS **SENTENCED TO SIX MONTHS IN PRISON** OVER CLASSIFIED RECORDS",
-   "caption": "John Bolton was sentenced to six months in prison for mishandling classified material. He admitted sharing high-level White House diary notes with his family.",
-   "scene_prompt": "A sharp, somber editorial photo outside a federal courthouse, showing a distinguished older diplomat in a dark suit with wire-rimmed glasses and silver mustache walking down the courthouse steps flanked by defense attorneys amid flashing press cameras. Cinematic 4:5 framing. No text.",
-   "badge": "SENTENCED",
+   "region": "Asia",
+   "headline": "A FIERCE **HIGHWAY TUNNEL FIRE IN SOUTHERN CHINA** HAS KILLED TWENTY-SIX PEOPLE",
+   "caption": "A lorry caught fire inside a southern China highway tunnel, causing a massive blaze. Twenty-six people died in the deadliest recorded tunnel fire since 1999.",
+   "scene_prompt": "Editorial photography showing the exterior entrance of a modern mountain highway tunnel with flashing red and blue lights from fire engines and emergency responders lining the asphalt roadway.",
+   "badge": "26 DEAD",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
   },
   {
-   "region": "Markets",
-   "headline": "NVIDIA CHIEF JENSEN HUANG **ADMITTED AI CHIPS WERE SMUGGLED** INTO CHINA DURING A SENATE GRILLING",
-   "caption": "Nvidia CEO Jensen Huang told senators he believes advanced AI chips were smuggled into China. The tense Capitol Hill testimony capped a grueling three-hour hearing.",
-   "scene_prompt": "Close-up editorial portrait of an executive with stylish silver hair and rimless glasses seated before a congressional committee microphone in a hearing chamber, looking focused and solemn under intense lighting. Clean 4:5 editorial style. No text.",
-   "badge": "CONGRESS GRILLING",
-   "photo": 11,
-   "source_post": 2,
-   "source_url": ""
-  },
-  {
-   "region": "Americas",
-   "headline": "FIREFIGHTERS **RESCUED TWO TRAPPED TRAVELERS AND A DOG** FROM RUSHING FLOODWATERS THROUGH A SUNROOF",
-   "caption": "Arizona firefighters extended a ladder over rushing floodwaters to reach a stranded car. Two occupants and their dog escaped safely through the vehicle's sunroof.",
-   "scene_prompt": "A gripping rescue scene in muddy, churning desert floodwaters, where a bright yellow fire engine ladder reaches precisely over the roof of a half-submerged silver SUV, as a helmeted firefighter carefully lifts a terrified dog while helping two people up from the open sunroof. Realistic documentary photo, 4:5 composition. No text.",
-   "badge": "DRAMATIC RESCUE",
+   "region": "Human Rights",
+   "headline": "A BRITISH BUSINESSMAN HAS **WALKED FREE AFTER SPENDING EIGHTEEN YEARS** IN A UAE PRISON",
+   "caption": "British businessman Richard Cornelius was freed from a UAE prison after 18 years. The 72-year-old had been detained in a tiny cell shared with six other inmates.",
+   "scene_prompt": "Emotional candid portrait of an elderly, grey-haired 72-year-old British man stepping into an airport arrival terminal, tearfully embracing his family after years of separation.",
+   "badge": "FREED AFTER 18",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.dailymail.com/news/article-16348021/British-businessman-72-walks-free-28-years-bars-death-sentence-UAE-Ed-Miliband.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
   },
   {
-   "region": "Culture",
-   "headline": "DONALD TRUMP GRANTED A **POSTHUMOUS PARDON TO JAZZ LEGEND BILLIE HOLIDAY** DECADES AFTER HER DEATH",
-   "caption": "President Donald Trump pardoned jazz legend Billie Holiday on Friday. The symbolic action clears a 1947 drug conviction nearly 70 years after her death at age 44.",
-   "scene_prompt": "A warm, vintage-inspired editorial tribute photograph depicting an authentic 1940s vintage jazz microphone on a dimly lit wooden stage, adorned with a single white gardenia blossom, evocative of jazz history and legacy. Elegant, dignified 4:5 portrait orientation. No text.",
-   "badge": "PARDONED",
-   "photo": null,
-   "source_post": 12,
-   "source_url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Science",
-   "headline": "PHYSICISTS HAVE ACHIEVED A HISTORIC BREAKTHROUGH BY **MAKING A BEAM OF LIGHT TRAVEL BACKWARDS**",
-   "caption": "Physicists successfully made a beam of light travel backwards for the first time ever. The discovery could revolutionize optical computing and quantum research.",
-   "scene_prompt": "A stunning, pristine optics laboratory table with precision mirrors, prisms, and crystal lenses guiding a glowing, coherent cyan and violet laser beam that appears to loop and invert upon itself, captured with delicate atmospheric haze and deep bokeh. Scientific photorealism, 4:5 vertical framing. No text.",
-   "badge": "PHYSICS MILESTONE",
+   "region": "United States",
+   "headline": "THOUSANDS OF NEW YORKERS **MARCHED ACROSS BROOKLYN BRIDGE** TO DEMAND JUSTICE FOR A SLAIN CHEF",
+   "caption": "Thousands marched across the Brooklyn Bridge to honor Chinese chef Jacky Liang Jiecai. His fatal beating on the subway prompted widespread calls for public safety.",
+   "scene_prompt": "Powerful wide-angle photo of thousands of people carrying banners and floral tributes marching across the pedestrian walkway of the Brooklyn Bridge against the New York City skyline.",
+   "badge": "COMMUNITY MARCH",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dailymail.com/sciencetech/article-16344497/light-travel-BACKWARDS-past-time.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   "source_url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
   },
   {
-   "region": "Americas",
-   "headline": "MYSTERY PLANES **DROPPED LEAFLETS OVER HAVANA** CALLING FOR POLITICAL FREEDOMS AND PROVOKING OUTRAGE IN CUBA",
-   "caption": "Small aircraft dropped leaflets demanding political freedom and free press across Havana. Cuban officials condemned the incident as a severe airspace violation.",
-   "scene_prompt": "A wide-angle street-level perspective in Havana with weathered pastel colonial facades and classic vintage cars parked along the street, as thousands of white paper leaflets drift down slowly from a clear blue sky over crowds of onlookers looking upward. Realistic editorial photo, 4:5 framing. No text.",
-   "badge": "AIRSPACE BREACH",
+   "region": "Energy & Markets",
+   "headline": "STRAIT OF HORMUZ DISRUPTIONS HAVE **COST QATAR BILLIONS OF DOLLARS** IN VITAL ENERGY REVENUE",
+   "caption": "Hormuz shipping disruptions and missile strikes have cost Qatar billions in gas revenue. Energy Minister Saad Al Kaabi called 2026 a very bad year for the nation.",
+   "scene_prompt": "Dramatic dusk view of an LNG tanker anchored in calm open water near an industrial export terminal with massive gas storage tanks and offshore flares reflecting in the sea.",
+   "badge": "BILLIONS LOST",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-top-1022-rdf"
+   "source_post": 1,
+   "source_url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
   },
   {
-   "region": "Space",
-   "headline": "A FORMER CONTRACTOR **PLED GUILTY TO STEALING A NASA MOON ROVER WHEEL** LISTED ON FACEBOOK",
-   "caption": "A contractor pleaded guilty after listing a stolen NASA moon rover wheel on Facebook for $2,000. Authorities recovered the hardware, which is valued at over $40,000.",
-   "scene_prompt": "A sleek, intricate NASA lunar rover mesh wheel made of flexible metallic wire mesh and titanium treads resting carefully inside a secure cleanroom inspection foam crate under bright fluorescent lighting. Sharp, detailed industrial still life, 4:5 vertical framing. No text.",
-   "badge": "STOLEN HARDWARE",
+   "region": "Science & Space",
+   "headline": "EUROPE'S GAIA TELESCOPE HAS **UNVEILED A RECORD TWO-BILLION-STAR MAP** OF THE MILKY WAY",
+   "caption": "Europe's Gaia telescope mapped two billion stars across the Milky Way. The massive survey revealed thousands of new exoplanets and dormant black holes.",
+   "scene_prompt": "Breathtaking deep-space rendering of the spiral Milky Way galaxy glowing with billions of pinpoint starlight points and vivid nebulae against the velvet black cosmos.",
+   "badge": "2 BILLION STARS",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+   "source_url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
   },
   {
-   "region": "Technology",
-   "headline": "META **BANNED NEARLY TWO MILLION ACCOUNTS** IN A CRACKDOWN AGAINST PREDATORY ONLINE SEXTORTION NETWORKS",
-   "caption": "Meta banned 1.8 million accounts tied to West African sextortion rings. The scam networks targeted thousands of people, including teenagers in the US and Europe.",
-   "scene_prompt": "A high-tech digital security monitoring room with an analyst seen from behind looking at an array of dark blue cybersecurity heatmaps displaying global network node disconnects and encrypted user traffic patterns. Moody, cinematic lighting, photorealistic 4:5 composition. No text.",
-   "badge": "ENFORCEMENT",
+   "region": "Medicine",
+   "headline": "SCIENTISTS DISCOVER A GROUNDBREAKING WAY TO **EXPAND BLOOD STEM CELLS FIVE-HUNDRED-FOLD** FOR TRANSPLANTS",
+   "caption": "Japanese researchers multiplied blood stem cells 500-fold in laboratory dishes. The breakthrough could transform regenerative medicine and future transplants.",
+   "scene_prompt": "Macro photorealistic scientific image of glowing cellular stem cell clusters dividing under a high-precision laboratory microscope with soft blue and turquoise luminescence.",
+   "badge": "500X EXPANSION",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
+  },
+  {
+   "region": "Europe",
+   "headline": "RAGING FLASH FLOODS HAVE **SWEPT CARS THROUGH STREETS** ACROSS PORTUGAL'S AZORES ISLANDS",
+   "caption": "Torrential rain battered Portugal's Sao Miguel Island, triggering flash floods. Rushing floodwaters swept cars through streets and damaged local towns.",
+   "scene_prompt": "Dramatic photojournalism of brown floodwaters coursing through a steep European village street in the Azores, with abandoned vehicles partially submerged by debris-laden water.",
+   "badge": "FLASH FLOODS",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+  },
+  {
+   "region": "Technology & Defense",
+   "headline": "BRITAIN'S SPY CHIEF HAS **WARNED OF CATASTROPHIC RISKS** FROM AI-DEVELOPED CHEMICAL WEAPONS",
+   "caption": "The head of MI6 warned that advancing AI could help create chemical weapons. He urged global leaders to prepare for broad, complex cyber disruption ahead.",
+   "scene_prompt": "Cinematic, moody editorial photo of a British intelligence official speaking at a dimly lit security summit lectern in Doha, with high-tech digital data graphics softly blurred on backdrop screens.",
+   "badge": "SECURITY ALERT",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
   }
  ],
- "date": "2026-12-05",
- "caption": "Today's Global News: A 24-Hour Brief\n\nA US F-16 fighter jet went down near the Strait of Hormuz on Friday. Rescuers pulled the unharmed pilot to safety as investigators probe the cause.\n\nThe US Supreme Court rejected a final plea to halt the firing squad execution of Nidal Hasan. He was convicted of killing 13 soldiers at Fort Hood in 2009.\n\nJohn Bolton was sentenced to six months in prison for mishandling classified material. He admitted sharing high-level White House diary notes with his family.\n\nNvidia CEO Jensen Huang told senators he believes advanced AI chips were smuggled into China. The tense Capitol Hill testimony capped a grueling three-hour hearing.\n\nArizona firefighters extended a ladder over rushing floodwaters to reach a stranded car. Two occupants and their dog escaped safely through the vehicle's sunroof.\n\nPresident Donald Trump pardoned jazz legend Billie Holiday on Friday. The symbolic action clears a 1947 drug conviction nearly 70 years after her death at age 44.\n\nPhysicists successfully made a beam of light travel backwards for the first time ever. The discovery could revolutionize optical computing and quantum research.\n\nSmall aircraft dropped leaflets demanding political freedom and free press across Havana. Cuban officials condemned the incident as a severe airspace violation.\n\nA contractor pleaded guilty after listing a stolen NASA moon rover wheel on Facebook for $2,000. Authorities recovered the hardware, which is valued at over $40,000.\n\nMeta banned 1.8 million accounts tied to West African sextortion rings. The scam networks targeted thousands of people, including teenagers in the US and Europe.\n\nWhich of today's global stories impacts you the most?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
+ "date": "2026-12-06",
+ "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nThe US military executed Fort Hood shooter Nidal Hasan by firing squad. The action marked the first execution carried out by the military since 1961.\n\nMilitants stormed a mining project in Balochistan and seized dozens of workers. Eight hostages and seven attackers died during the deadly standoff.\n\nA lorry caught fire inside a southern China highway tunnel, causing a massive blaze. Twenty-six people died in the deadliest recorded tunnel fire since 1999.\n\nBritish businessman Richard Cornelius was freed from a UAE prison after 18 years. The 72-year-old had been detained in a tiny cell shared with six other inmates.\n\nThousands marched across the Brooklyn Bridge to honor Chinese chef Jacky Liang Jiecai. His fatal beating on the subway prompted widespread calls for public safety.\n\nHormuz shipping disruptions and missile strikes have cost Qatar billions in gas revenue. Energy Minister Saad Al Kaabi called 2026 a very bad year for the nation.\n\nEurope's Gaia telescope mapped two billion stars across the Milky Way. The massive survey revealed thousands of new exoplanets and dormant black holes.\n\nJapanese researchers multiplied blood stem cells 500-fold in laboratory dishes. The breakthrough could transform regenerative medicine and future transplants.\n\nTorrential rain battered Portugal's Sao Miguel Island, triggering flash floods. Rushing floodwaters swept cars through streets and damaged local towns.\n\nThe head of MI6 warned that advancing AI could help create chemical weapons. He urged global leaders to prepare for broad, complex cyber disruption ahead.\n\nWhich of today's developments do you believe will have the most lasting global impact?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
 }
