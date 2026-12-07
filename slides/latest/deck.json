@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage in cinematic vertical 4:5 format: a dramatic glowing Earth horizon under twilight stars behind three expressive chest-up figures—a somber military officer, a determined civilian marcher, and a focused laboratory scientist in scrubs—alongside a floating high-tech astronomical star map projection and an offshore LNG vessel. Cohesive, atmospheric, photorealistic lighting with rich warm and cool tones, without split boxes, text, letters, logos, or watermarks.",
- "comment_question": "Which of today's developments do you believe will have the most lasting global impact?",
+ "cover_scene_prompt": "A bold cinematic global-news collage with a dramatic Earth horizon and deep atmospheric lighting. In the foreground, an expressive determined political leader in a suit, a resilient female motorcyclist wearing a dark helmet and headscarf, and a concerned emergency worker in high-visibility gear stand together. An imposing modern glass skyscraper and a stormy sky frame the cohesive composition. Vertical 4:5 editorial style, hyper-realistic, photorealistic lighting, no text.",
+ "comment_question": "Which of these major global developments do you think will carry the biggest long-term impact?",
  "slides": [
   {
-   "region": "United States",
-   "headline": "THE US MILITARY HAS **EXECUTED THE FORT HOOD ATTACKER** BY FIRING SQUAD",
-   "caption": "The US military executed Fort Hood shooter Nidal Hasan by firing squad. The action marked the first execution carried out by the military since 1961.",
-   "scene_prompt": "Editorial photo of a solemn, austere military judicial complex at dusk under heavy grey clouds, security floodlights illuminating an empty courtyard with military vehicles.",
-   "badge": "FIRST SINCE 1961",
+   "region": "Middle East",
+   "headline": "GADI EISENKOT FORMS A **NEW COALITION GOVERNMENT** READY TO OUST BENJAMIN NETANYAHU",
+   "caption": "Gadi Eisenkot announced he formed an emergency coalition to lead Israel. The historic pact now heads to parliament to potentially unseat Benjamin Netanyahu.",
+   "scene_prompt": "A photorealistic editorial portrait of Israeli political leader Gadi Eisenkot speaking before microphones in a formal government briefing room, wearing a dark suit with a solemn and focused expression. 4:5 vertical framing, dramatic news photography lighting, cinematic depth of field, no text.",
+   "badge": "POLITICAL SHAKEUP",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+   "source_url": ""
   },
   {
-   "region": "South Asia",
-   "headline": "A BRUTAL **MILITANT ATTACK ON A PAKISTAN MINE** HAS LEFT EIGHT HOSTAGES DEAD",
-   "caption": "Militants stormed a mining project in Balochistan and seized dozens of workers. Eight hostages and seven attackers died during the deadly standoff.",
-   "scene_prompt": "Dramatic aerial documentary photo of an isolated industrial open-pit mine in the rugged desert mountains of Balochistan, with emergency vehicles parked along dusty perimeter roads under harsh sunlight.",
-   "badge": "8 CIVILIANS KILLED",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Asia",
-   "headline": "A FIERCE **HIGHWAY TUNNEL FIRE IN SOUTHERN CHINA** HAS KILLED TWENTY-SIX PEOPLE",
-   "caption": "A lorry caught fire inside a southern China highway tunnel, causing a massive blaze. Twenty-six people died in the deadliest recorded tunnel fire since 1999.",
-   "scene_prompt": "Editorial photography showing the exterior entrance of a modern mountain highway tunnel with flashing red and blue lights from fire engines and emergency responders lining the asphalt roadway.",
-   "badge": "26 DEAD",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/"
-  },
-  {
-   "region": "Human Rights",
-   "headline": "A BRITISH BUSINESSMAN HAS **WALKED FREE AFTER SPENDING EIGHTEEN YEARS** IN A UAE PRISON",
-   "caption": "British businessman Richard Cornelius was freed from a UAE prison after 18 years. The 72-year-old had been detained in a tiny cell shared with six other inmates.",
-   "scene_prompt": "Emotional candid portrait of an elderly, grey-haired 72-year-old British man stepping into an airport arrival terminal, tearfully embracing his family after years of separation.",
-   "badge": "FREED AFTER 18",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dailymail.com/news/article-16348021/British-businessman-72-walks-free-28-years-bars-death-sentence-UAE-Ed-Miliband.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-  },
-  {
-   "region": "United States",
-   "headline": "THOUSANDS OF NEW YORKERS **MARCHED ACROSS BROOKLYN BRIDGE** TO DEMAND JUSTICE FOR A SLAIN CHEF",
-   "caption": "Thousands marched across the Brooklyn Bridge to honor Chinese chef Jacky Liang Jiecai. His fatal beating on the subway prompted widespread calls for public safety.",
-   "scene_prompt": "Powerful wide-angle photo of thousands of people carrying banners and floral tributes marching across the pedestrian walkway of the Brooklyn Bridge against the New York City skyline.",
-   "badge": "COMMUNITY MARCH",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
-  },
-  {
-   "region": "Energy & Markets",
-   "headline": "STRAIT OF HORMUZ DISRUPTIONS HAVE **COST QATAR BILLIONS OF DOLLARS** IN VITAL ENERGY REVENUE",
-   "caption": "Hormuz shipping disruptions and missile strikes have cost Qatar billions in gas revenue. Energy Minister Saad Al Kaabi called 2026 a very bad year for the nation.",
-   "scene_prompt": "Dramatic dusk view of an LNG tanker anchored in calm open water near an industrial export terminal with massive gas storage tanks and offshore flares reflecting in the sea.",
-   "badge": "BILLIONS LOST",
+   "region": "Middle East",
+   "headline": "AN OVERNIGHT ISRAELI AIR STRIKE HAS KILLED **HAMAS MILITARY CHIEF** NAFEZ SABIH",
+   "caption": "An overnight Israeli air strike killed Hamas military leader Nafez Sabih in Gaza. He was the fifth military wing commander killed since the war began in 2023.",
+   "scene_prompt": "Photorealistic nighttime scene showing the aftermath of an air strike in an urban setting, with smoke rising against the dark sky, emergency lights flashing in the distance, and damaged concrete structures. Dramatic photojournalistic 4:5 vertical framing, authentic news photography, no text.",
+   "badge": "TARGETED STRIKE",
    "photo": null,
    "source_post": 1,
-   "source_url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+   "source_url": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
   },
   {
-   "region": "Science & Space",
-   "headline": "EUROPE'S GAIA TELESCOPE HAS **UNVEILED A RECORD TWO-BILLION-STAR MAP** OF THE MILKY WAY",
-   "caption": "Europe's Gaia telescope mapped two billion stars across the Milky Way. The massive survey revealed thousands of new exoplanets and dormant black holes.",
-   "scene_prompt": "Breathtaking deep-space rendering of the spiral Milky Way galaxy glowing with billions of pinpoint starlight points and vivid nebulae against the velvet black cosmos.",
-   "badge": "2 BILLION STARS",
+   "region": "Middle East",
+   "headline": "A DRONE STRIKE LAUNCHED BY HOUTHI FORCES REPORTEDLY HIT AN **ICONIC RIYADH SKYSCRAPER**",
+   "caption": "A Houthi drone strike reportedly hit the landmark Faisaliah Tower in central Riyadh. The audacious attack follows recent coalition strikes against targets in Sanaa.",
+   "scene_prompt": "A cinematic twilight shot of the iconic pyramid-topped Faisaliah Tower in Riyadh, with emergency response vehicles assembled on the broad city boulevard below. Subtle smoke in the evening sky, 4:5 vertical composition, editorial architectural news photo, no text.",
+   "badge": "DRONE ATTACK",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+   "source_post": 2,
+   "source_url": ""
   },
   {
-   "region": "Medicine",
-   "headline": "SCIENTISTS DISCOVER A GROUNDBREAKING WAY TO **EXPAND BLOOD STEM CELLS FIVE-HUNDRED-FOLD** FOR TRANSPLANTS",
-   "caption": "Japanese researchers multiplied blood stem cells 500-fold in laboratory dishes. The breakthrough could transform regenerative medicine and future transplants.",
-   "scene_prompt": "Macro photorealistic scientific image of glowing cellular stem cell clusters dividing under a high-precision laboratory microscope with soft blue and turquoise luminescence.",
-   "badge": "500X EXPANSION",
+   "region": "Middle East",
+   "headline": "FREEZING RAIN AND FLOODING BRING DEVASTATING NIGHTTIME CONDITIONS TO **DISPLACED GAZA CHILDREN**",
+   "caption": "Severe winter storms brought freezing rain, wind, and flooding to Gaza overnight. Vulnerable displaced children faced extreme misery inside inundated tent camps.",
+   "scene_prompt": "A poignant, photorealistic 4:5 editorial scene of a rain-soaked tent encampment at dusk, with muddy pathways reflecting dim lantern light and displaced children wrapped tightly in damp blankets navigating puddles. Heartbreaking human-interest photojournalism, no text.",
+   "badge": "HARSH WEATHER",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
+   "source_post": 3,
+   "source_url": ""
   },
   {
-   "region": "Europe",
-   "headline": "RAGING FLASH FLOODS HAVE **SWEPT CARS THROUGH STREETS** ACROSS PORTUGAL'S AZORES ISLANDS",
-   "caption": "Torrential rain battered Portugal's Sao Miguel Island, triggering flash floods. Rushing floodwaters swept cars through streets and damaged local towns.",
-   "scene_prompt": "Dramatic photojournalism of brown floodwaters coursing through a steep European village street in the Azores, with abandoned vehicles partially submerged by debris-laden water.",
-   "badge": "FLASH FLOODS",
+   "region": "Africa",
+   "headline": "BRUTAL ATTACKS ACROSS ELEVEN NIGERIAN VILLAGES LEAVE **AT LEAST EIGHTY PEOPLE DEAD**",
+   "caption": "Armed bandits launched coordinated attacks across eleven villages in central Nigeria. At least eighty residents were killed as families fled their burning homes.",
+   "scene_prompt": "A powerful photojournalistic vertical scene in Plateau State, Nigeria, showing villagers standing amidst charred remains of homes at sunrise, smoke drifting across the red dirt landscape. Expressive grief, somber atmosphere, 4:5 editorial style, no text.",
+   "badge": "DEADLY RAIDS",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+   "source_url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Technology & Defense",
-   "headline": "BRITAIN'S SPY CHIEF HAS **WARNED OF CATASTROPHIC RISKS** FROM AI-DEVELOPED CHEMICAL WEAPONS",
-   "caption": "The head of MI6 warned that advancing AI could help create chemical weapons. He urged global leaders to prepare for broad, complex cyber disruption ahead.",
-   "scene_prompt": "Cinematic, moody editorial photo of a British intelligence official speaking at a dimly lit security summit lectern in Doha, with high-tech digital data graphics softly blurred on backdrop screens.",
-   "badge": "SECURITY ALERT",
+   "region": "Latin America",
+   "headline": "A TRAGIC LANDSLIDE BURIES A FAMILY HOME IN ECUADOR KILLING **FIVE YOUNG SIBLINGS**",
+   "caption": "Heavy rainfall triggered a sudden landslide that buried a family home in Ecuador. Five children were killed in the disaster, leaving their community heartbroken.",
+   "scene_prompt": "A somber, photorealistic documentary photograph of emergency rescue personnel and local volunteers in rain ponchos working with shovels along a steep, mud-covered hillside in Ecuador under heavy drizzle. 4:5 vertical composition, emotional news coverage, no text.",
+   "badge": "FATAL LANDSLIDE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+   "source_url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
+  },
+  {
+   "region": "Middle East",
+   "headline": "IRAN WILL FINALLY ISSUE **MOTORCYCLE LICENSES TO WOMEN** UNDER MANDATORY HIJAB RULES",
+   "caption": "Iran launched a program allowing women to obtain official motorcycle driver licenses. Applicants must wear a mandatory hijab and comply with strict safety rules.",
+   "scene_prompt": "An empowering photorealistic scene of an Iranian woman wearing a dark motorcycle helmet over a neatly tied black hijab, seated confidently on a motorcycle during a driving test course in Tehran. Warm natural light, 4:5 vertical framing, editorial documentary photography, no text.",
+   "badge": "POLICY SHIFT",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Military",
+   "headline": "THE PENTAGON ADMITS AN AMERICAN FIGHTER JET WAS **DOWNED BY FRIENDLY FIRE**",
+   "caption": "The US military confirmed an F-16 fighter jet near Hormuz was downed by another US plane. The pilot ejected safely and was rescued at sea by an unmanned drone boat.",
+   "scene_prompt": "A dramatic vertical 4:5 maritime scene over the Strait of Hormuz at dawn, showing an unmanned navy rescue drone boat speeding across choppy water with searchlights beaming, an ejected parachute visible floating in the distance. Editorial defense photojournalism, no text.",
+   "badge": "FRIENDLY FIRE",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Americas",
+   "headline": "DANGEROUS TORNADOES TEAR ACROSS THE AMERICAN SOUTH LEAVING **DOZENS OF PEOPLE INJURED**",
+   "caption": "Violent tornadoes swept across the South, smashing buildings and downing trees. At least twenty-five people were injured as dangerous storms struck Arkansas.",
+   "scene_prompt": "A photorealistic 4:5 editorial news photograph of tornado destruction in an Arkansas neighborhood, showing splintered trees, sheared roofs, and scattered household debris under heavy overcast skies while emergency crews assist residents. Cinematic realism, no text.",
+   "badge": "SEVERE WEATHER",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB?oc=5"
+  },
+  {
+   "region": "Africa",
+   "headline": "ZIMBABWE LAUNCHES **MOBILE COURTROOMS ON WHEELS** TO EXPAND LEGAL JUSTICE IN REMOTE AREAS",
+   "caption": "Harare deployed mobile courtrooms inside buses to serve remote communities. The rollout brings judicial hearings directly to vulnerable citizens who cannot travel.",
+   "scene_prompt": "A vivid documentary photo of a large converted mobile courtroom bus parked in a dusty rural Zimbabwean village, with open doors revealing a polished wooden judge's bench inside while local villagers gather respectfully outside. Warm daylight, 4:5 vertical framing, no text.",
+   "badge": "JUSTICE ON WHEELS",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss"
   }
  ],
- "date": "2026-12-06",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nThe US military executed Fort Hood shooter Nidal Hasan by firing squad. The action marked the first execution carried out by the military since 1961.\n\nMilitants stormed a mining project in Balochistan and seized dozens of workers. Eight hostages and seven attackers died during the deadly standoff.\n\nA lorry caught fire inside a southern China highway tunnel, causing a massive blaze. Twenty-six people died in the deadliest recorded tunnel fire since 1999.\n\nBritish businessman Richard Cornelius was freed from a UAE prison after 18 years. The 72-year-old had been detained in a tiny cell shared with six other inmates.\n\nThousands marched across the Brooklyn Bridge to honor Chinese chef Jacky Liang Jiecai. His fatal beating on the subway prompted widespread calls for public safety.\n\nHormuz shipping disruptions and missile strikes have cost Qatar billions in gas revenue. Energy Minister Saad Al Kaabi called 2026 a very bad year for the nation.\n\nEurope's Gaia telescope mapped two billion stars across the Milky Way. The massive survey revealed thousands of new exoplanets and dormant black holes.\n\nJapanese researchers multiplied blood stem cells 500-fold in laboratory dishes. The breakthrough could transform regenerative medicine and future transplants.\n\nTorrential rain battered Portugal's Sao Miguel Island, triggering flash floods. Rushing floodwaters swept cars through streets and damaged local towns.\n\nThe head of MI6 warned that advancing AI could help create chemical weapons. He urged global leaders to prepare for broad, complex cyber disruption ahead.\n\nWhich of today's developments do you believe will have the most lasting global impact?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-07",
+ "caption": "Your 24-Hour World News Brief:\n\nGadi Eisenkot announced he formed an emergency coalition to lead Israel. The historic pact now heads to parliament to potentially unseat Benjamin Netanyahu.\n\nAn overnight Israeli air strike killed Hamas military leader Nafez Sabih in Gaza. He was the fifth military wing commander killed since the war began in 2023.\n\nA Houthi drone strike reportedly hit the landmark Faisaliah Tower in central Riyadh. The audacious attack follows recent coalition strikes against targets in Sanaa.\n\nSevere winter storms brought freezing rain, wind, and flooding to Gaza overnight. Vulnerable displaced children faced extreme misery inside inundated tent camps.\n\nArmed bandits launched coordinated attacks across eleven villages in central Nigeria. At least eighty residents were killed as families fled their burning homes.\n\nHeavy rainfall triggered a sudden landslide that buried a family home in Ecuador. Five children were killed in the disaster, leaving their community heartbroken.\n\nIran launched a program allowing women to obtain official motorcycle driver licenses. Applicants must wear a mandatory hijab and comply with strict safety rules.\n\nThe US military confirmed an F-16 fighter jet near Hormuz was downed by another US plane. The pilot ejected safely and was rescued at sea by an unmanned drone boat.\n\nViolent tornadoes swept across the South, smashing buildings and downing trees. At least twenty-five people were injured as dangerous storms struck Arkansas.\n\nHarare deployed mobile courtrooms inside buses to serve remote communities. The rollout brings judicial hearings directly to vulnerable citizens who cannot travel.\n\nWhich of these major global developments do you think will carry the biggest long-term impact?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
 }
