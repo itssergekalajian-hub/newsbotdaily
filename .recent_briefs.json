@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "stories": [
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Deadly Kyiv Strikes Expose Deep NATO Rifts",
-    "tease": "Missiles hit diplomatic quarters in Kyiv while NATO divides over intervention."
-   },
-   {
-    "topic": "United States",
-    "headline": "Huang Grilled in Marathon House National Security Hearing",
-    "tease": "Nvidia chief Jensen Huang faces marathon congressional grilling over espionage risks."
-   },
-   {
-    "topic": "Markets",
-    "headline": "Binance Scrambles After Historic Cyber Heist",
-    "tease": "Binance CEO apologizes after North Korean hackers steal billions."
-   },
-   {
-    "topic": "Latin America",
-    "headline": "Caracas Trades Political Pardons for Debt Relief",
-    "tease": "Venezuela announces prisoner pardons while seeking massive debt restructuring."
-   },
-   {
-    "topic": "Technology",
-    "headline": "Instagram Suppresses Unlabeled Synthetic Media",
-    "tease": "Instagram begins penalizing realistic artificial intelligence posts hidden without labels."
-   },
-   {
-    "topic": "Football",
-    "headline": "Lionesses Dominate Play-off Leg Towards World Cup",
-    "tease": "England women put one foot in the World Cup finals."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Congressional Showdowns and Wembley Qualification Decider",
-    "tease": "Crucial Senate testimonies and qualification finals arrive later this week."
-   }
-  ]
- },
- {
   "date": "2026-12-03",
   "stories": [
    {
@@ -156,6 +116,31 @@
     "topic": "What to Watch",
     "headline": "Coalition Deadlines and High Stakes Nuclear Talks",
     "tease": "Decisive political deadlines and nuclear talks dominate the week"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Israel Strikes Hamas Military Chief in Gaza",
+    "tease": "Israel eliminates Hamas military commander in overnight airstrike"
+   },
+   {
+    "topic": "Yemen Conflict",
+    "headline": "Houthi Drone Hits Riyadh Landmark Tower",
+    "tease": "Houthi drone strikes iconic commercial tower in Riyadh"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global News Roundup Across the Map",
+    "tease": "Global developments span elections, defense, and maritime incidents"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Critical Nuclear Talks and Israeli Coalition Vote",
+    "tease": "High-stakes coalition tests and deterrence summits ahead"
    }
   ]
  }
