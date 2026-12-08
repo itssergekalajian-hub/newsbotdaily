@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "stories": [
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Russian Daylight Strikes Kill Civilians in Central Kyiv",
-    "tease": "Russian daytime strikes tear through central Kyiv killing civilians"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Syrian Naval Chief Killed at Saudi Base",
-    "tease": "Syrian naval chief dies during joint Saudi military mission"
-   },
-   {
-    "topic": "United States",
-    "headline": "Nvidia Chief Pressed Over Diverted Chips",
-    "tease": "Nvidia chief admits chip supply leakages to China"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Tesla Restructures Service Centers for Autonomous Fleet",
-    "tease": "Tesla revamps service facilities for dedicated autonomous cybercabs"
-   },
-   {
-    "topic": "Europe",
-    "headline": "Immigrants Anxious Over Spanish Rightist Coalition",
-    "tease": "Spanish election results ignite immigrant unease across nation"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "UK Energy Departure and Scottish Tax Bands",
-    "tease": "Leadership changes and distinct tax brackets shape Britain"
-   },
-   {
-    "topic": "China and Asia",
-    "headline": "Beijing Targets Emotional Attachment to Humanoid Robots",
-    "tease": "China introduces strict rules against falling for robots"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Jobs Report and Wembley Play-off Headline Agenda",
-    "tease": "Critical economic prints and championship clashes approach this week"
-   }
-  ]
- },
- {
   "date": "2026-12-04",
   "stories": [
    {
@@ -141,6 +96,26 @@
     "topic": "What to Watch",
     "headline": "Critical Nuclear Talks and Israeli Coalition Vote",
     "tease": "High-stakes coalition tests and deterrence summits ahead"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Eisenkot Moves to Oust Benjamin Netanyahu",
+    "tease": "Israel's opposition leader moves to oust Benjamin Netanyahu."
+   },
+   {
+    "topic": "Gaza Strip",
+    "headline": "Severe Storms Flood Displaced Gaza Camps",
+    "tease": "Freezing winter floods worsen misery in Gaza."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Upcoming Knesset Confidence Vote Decides Government",
+    "tease": "A crucial parliamentary vote tests Israel's coalition."
    }
   ]
  }
