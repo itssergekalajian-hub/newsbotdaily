@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold cinematic global-news collage with a dramatic Earth horizon and deep atmospheric lighting. In the foreground, an expressive determined political leader in a suit, a resilient female motorcyclist wearing a dark helmet and headscarf, and a concerned emergency worker in high-visibility gear stand together. An imposing modern glass skyscraper and a stormy sky frame the cohesive composition. Vertical 4:5 editorial style, hyper-realistic, photorealistic lighting, no text.",
- "comment_question": "Which of these major global developments do you think will carry the biggest long-term impact?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon behind an astronomer gazing upward, a legal counsel at a microphone, and an ocean diver, layered with a glowing deep-space nebula and ocean kelp into one cohesive, cinematic vertical 4:5 composition. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's stories surprised or impacted you the most?",
  "slides": [
   {
-   "region": "Middle East",
-   "headline": "GADI EISENKOT FORMS A **NEW COALITION GOVERNMENT** READY TO OUST BENJAMIN NETANYAHU",
-   "caption": "Gadi Eisenkot announced he formed an emergency coalition to lead Israel. The historic pact now heads to parliament to potentially unseat Benjamin Netanyahu.",
-   "scene_prompt": "A photorealistic editorial portrait of Israeli political leader Gadi Eisenkot speaking before microphones in a formal government briefing room, wearing a dark suit with a solemn and focused expression. 4:5 vertical framing, dramatic news photography lighting, cinematic depth of field, no text.",
-   "badge": "POLITICAL SHAKEUP",
+   "region": "Science & Space",
+   "headline": "NASA HAS UNVEILED **BREATHTAKING FIRST IMAGES** FROM ITS POWERFUL ROMAN SPACE TELESCOPE",
+   "caption": "NASA has released the first stunning deep-space images captured by the Roman Space Telescope. The views reveal distant galaxies and cosmic nebulae in detail.",
+   "scene_prompt": "A photorealistic 4:5 vertical shot of an astronomer at an observatory looking in awe at high-resolution glowing cosmic images of distant nebulae and star clusters on large illuminated monitors.",
+   "badge": "COSMIC BREAKTHROUGH",
    "photo": null,
    "source_post": null,
-   "source_url": ""
+   "source_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Middle East",
-   "headline": "AN OVERNIGHT ISRAELI AIR STRIKE HAS KILLED **HAMAS MILITARY CHIEF** NAFEZ SABIH",
-   "caption": "An overnight Israeli air strike killed Hamas military leader Nafez Sabih in Gaza. He was the fifth military wing commander killed since the war began in 2023.",
-   "scene_prompt": "Photorealistic nighttime scene showing the aftermath of an air strike in an urban setting, with smoke rising against the dark sky, emergency lights flashing in the distance, and damaged concrete structures. Dramatic photojournalistic 4:5 vertical framing, authentic news photography, no text.",
-   "badge": "TARGETED STRIKE",
+   "region": "World",
+   "headline": "A BELGIAN CONVICT ESCAPED PRISON AFTER **SWAPPING CLOTHES** WITH HER TEENAGE DAUGHTER",
+   "caption": "Belgian convict Jessica Lancini escaped prison by switching clothes with her teenage daughter. Police placed her on a most-wanted list as the girl was questioned.",
+   "scene_prompt": "A dramatic photorealistic 4:5 view of a European correctional facility visiting hall with heavy security doors, muted lighting, and a tense atmosphere.",
+   "badge": "PRISON BREAK",
    "photo": null,
-   "source_post": 1,
-   "source_url": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Middle East",
-   "headline": "A DRONE STRIKE LAUNCHED BY HOUTHI FORCES REPORTEDLY HIT AN **ICONIC RIYADH SKYSCRAPER**",
-   "caption": "A Houthi drone strike reportedly hit the landmark Faisaliah Tower in central Riyadh. The audacious attack follows recent coalition strikes against targets in Sanaa.",
-   "scene_prompt": "A cinematic twilight shot of the iconic pyramid-topped Faisaliah Tower in Riyadh, with emergency response vehicles assembled on the broad city boulevard below. Subtle smoke in the evening sky, 4:5 vertical composition, editorial architectural news photo, no text.",
-   "badge": "DRONE ATTACK",
+   "region": "Global Health",
+   "headline": "HEALTH OFFICIALS DECLARE NIGERIA **COMPLETELY FREE OF EBOLA** AFTER A STRICT MONITORING PERIOD",
+   "caption": "Nigeria was declared free of Ebola following a 42-day monitoring period. The only confirmed patient was an infected traveler arriving from abroad.",
+   "scene_prompt": "A photorealistic 4:5 editorial scene of smiling Nigerian healthcare workers and public health specialists celebrating outside a modern clinic in Abuja.",
+   "badge": "EBOLA FREE",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Law & Justice",
+   "headline": "A CALIFORNIA JUDGE SENTENCES A **PARK FIRE ARSONIST** TO THIRTY-FOUR YEARS IN PRISON",
+   "caption": "A California judge sentenced a Park Fire arsonist to 34 years to life under three-strikes laws. The ruling marks one of the state's harshest wildfire sentences.",
+   "scene_prompt": "A solemn California courtroom with a wooden bench, gavel, and an attorney listening attentively to a judge delivering a major sentencing decision.",
+   "badge": "34 YEARS TO",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+  },
+  {
+   "region": "Business & Tech",
+   "headline": "NVIDIA'S TOP LAWYER CONTRADICTS CEO JENSEN HUANG DURING **CONGRESSIONAL TESTIMONY** ABOUT BLOCKED SALES",
+   "caption": "Nvidia legal chief Tim Teter contradicted CEO Jensen Huang in Congress over blocked chip sales. Transcripts revealed conflicting timelines about the export ban.",
+   "scene_prompt": "A photorealistic 4:5 editorial scene of a serious corporate counsel in a formal suit seated before microphones during a Capitol Hill committee hearing.",
+   "badge": "CAPITOL HILL",
    "photo": null,
    "source_post": 2,
-   "source_url": ""
+   "source_url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
   },
   {
-   "region": "Middle East",
-   "headline": "FREEZING RAIN AND FLOODING BRING DEVASTATING NIGHTTIME CONDITIONS TO **DISPLACED GAZA CHILDREN**",
-   "caption": "Severe winter storms brought freezing rain, wind, and flooding to Gaza overnight. Vulnerable displaced children faced extreme misery inside inundated tent camps.",
-   "scene_prompt": "A poignant, photorealistic 4:5 editorial scene of a rain-soaked tent encampment at dusk, with muddy pathways reflecting dim lantern light and displaced children wrapped tightly in damp blankets navigating puddles. Heartbreaking human-interest photojournalism, no text.",
-   "badge": "HARSH WEATHER",
-   "photo": null,
-   "source_post": 3,
-   "source_url": ""
-  },
-  {
-   "region": "Africa",
-   "headline": "BRUTAL ATTACKS ACROSS ELEVEN NIGERIAN VILLAGES LEAVE **AT LEAST EIGHTY PEOPLE DEAD**",
-   "caption": "Armed bandits launched coordinated attacks across eleven villages in central Nigeria. At least eighty residents were killed as families fled their burning homes.",
-   "scene_prompt": "A powerful photojournalistic vertical scene in Plateau State, Nigeria, showing villagers standing amidst charred remains of homes at sunrise, smoke drifting across the red dirt landscape. Expressive grief, somber atmosphere, 4:5 editorial style, no text.",
-   "badge": "DEADLY RAIDS",
+   "region": "Aviation",
+   "headline": "CREWS RESUME THE SEARCH FOR **FLIGHT MH370** TWELVE YEARS AFTER IT VANISHED",
+   "caption": "Investigators resumed searching for Malaysia Airlines flight MH370 after twelve years. The underwater mission will scour the seabed over a sixty-day period.",
+   "scene_prompt": "A specialized oceanographic search vessel cutting through deep blue Southern Ocean waters with sonar equipment deploying over the stern.",
+   "badge": "SEARCH RESUMED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Latin America",
-   "headline": "A TRAGIC LANDSLIDE BURIES A FAMILY HOME IN ECUADOR KILLING **FIVE YOUNG SIBLINGS**",
-   "caption": "Heavy rainfall triggered a sudden landslide that buried a family home in Ecuador. Five children were killed in the disaster, leaving their community heartbroken.",
-   "scene_prompt": "A somber, photorealistic documentary photograph of emergency rescue personnel and local volunteers in rain ponchos working with shovels along a steep, mud-covered hillside in Ecuador under heavy drizzle. 4:5 vertical composition, emotional news coverage, no text.",
-   "badge": "FATAL LANDSLIDE",
+   "region": "Digital Policy",
+   "headline": "BRITAIN WILL ENFORCE A STRICT **UNDER-SIXTEEN SOCIAL MEDIA BAN** STARTING NEXT YEAR",
+   "caption": "Britain will ban under-16s from social media platforms starting in May 2027. Non-compliant firms face fines reaching up to ten percent of global revenue.",
+   "scene_prompt": "A thoughtful British teenager looking away from a darkened smartphone screen on a quiet London residential street, shot in crisp 4:5 editorial style.",
+   "badge": "MAY 2027",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
   },
   {
-   "region": "Middle East",
-   "headline": "IRAN WILL FINALLY ISSUE **MOTORCYCLE LICENSES TO WOMEN** UNDER MANDATORY HIJAB RULES",
-   "caption": "Iran launched a program allowing women to obtain official motorcycle driver licenses. Applicants must wear a mandatory hijab and comply with strict safety rules.",
-   "scene_prompt": "An empowering photorealistic scene of an Iranian woman wearing a dark motorcycle helmet over a neatly tied black hijab, seated confidently on a motorcycle during a driving test course in Tehran. Warm natural light, 4:5 vertical framing, editorial documentary photography, no text.",
-   "badge": "POLICY SHIFT",
+   "region": "Environment",
+   "headline": "BRAZILIAN SCIENTISTS DISCOVER THE **LARGEST TROPICAL MARINE FOREST** EVER MAPPED ON EARTH",
+   "caption": "Brazilian researchers have mapped the world's largest tropical marine forest along the coast. The lush underwater ecosystem provides vital habitat for marine life.",
+   "scene_prompt": "A breathtaking underwater 4:5 vertical photograph of a vast emerald tropical marine algae forest teeming with schools of vibrant fish off the Brazilian coast.",
+   "badge": "OCEAN DISCOVERY",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
   },
   {
-   "region": "Military",
-   "headline": "THE PENTAGON ADMITS AN AMERICAN FIGHTER JET WAS **DOWNED BY FRIENDLY FIRE**",
-   "caption": "The US military confirmed an F-16 fighter jet near Hormuz was downed by another US plane. The pilot ejected safely and was rescued at sea by an unmanned drone boat.",
-   "scene_prompt": "A dramatic vertical 4:5 maritime scene over the Strait of Hormuz at dawn, showing an unmanned navy rescue drone boat speeding across choppy water with searchlights beaming, an ejected parachute visible floating in the distance. Editorial defense photojournalism, no text.",
-   "badge": "FRIENDLY FIRE",
+   "region": "Labor Rights",
+   "headline": "IN-N-OUT MUST PAY OVER TWENTY-ONE MILLION DOLLARS AFTER LOSING A **DISABILITY DISCRIMINATION LAWSUIT**",
+   "caption": "In-N-Out was ordered to pay over $21 million following a disability discrimination lawsuit. The costly ruling penalizes the fast-food chain for unlawful treatment.",
+   "scene_prompt": "A dramatic architectural exterior view of a modern civil courthouse with steps leading up to tall glass and stone columns, under bright daylight.",
+   "badge": "$21M VERDICT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WQTBGZ1VyYVlvbnFlbGctVmpOVkxueElUdzhlRkZKZ2pjMC0tVnRuNUptMzItdnNXNjF6ZzdraDdXN3FFZ0JvM3RKU2xkem4zeTZubmxiemtfd3J1YVdmQ2xrQXhndjludTFGZnEzZkVhbXRrTEo3MGI2ajJRdUpuLUVVdWxmN2NZSnJB?oc=5"
   },
   {
-   "region": "Americas",
-   "headline": "DANGEROUS TORNADOES TEAR ACROSS THE AMERICAN SOUTH LEAVING **DOZENS OF PEOPLE INJURED**",
-   "caption": "Violent tornadoes swept across the South, smashing buildings and downing trees. At least twenty-five people were injured as dangerous storms struck Arkansas.",
-   "scene_prompt": "A photorealistic 4:5 editorial news photograph of tornado destruction in an Arkansas neighborhood, showing splintered trees, sheared roofs, and scattered household debris under heavy overcast skies while emergency crews assist residents. Cinematic realism, no text.",
-   "badge": "SEVERE WEATHER",
+   "region": "Wildlife",
+   "headline": "WILD OTTERS MAKE A **REMARKABLE RETURN** TO WELSH RIVERS AFTER FIFTY YEARS",
+   "caption": "Otters have returned to Welsh waterways fifty years after vanishing from severe pollution. Environmental bodies credit strong legal protections for their recovery.",
+   "scene_prompt": "A close-up photorealistic 4:5 shot of a sleek wild river otter surfacing in clear, pebble-strewn Welsh river water framed by lush green riverbanks.",
+   "badge": "50-YEAR RETURN",
    "photo": null,
    "source_post": null,
-   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB?oc=5"
-  },
-  {
-   "region": "Africa",
-   "headline": "ZIMBABWE LAUNCHES **MOBILE COURTROOMS ON WHEELS** TO EXPAND LEGAL JUSTICE IN REMOTE AREAS",
-   "caption": "Harare deployed mobile courtrooms inside buses to serve remote communities. The rollout brings judicial hearings directly to vulnerable citizens who cannot travel.",
-   "scene_prompt": "A vivid documentary photo of a large converted mobile courtroom bus parked in a dusty rural Zimbabwean village, with open doors revealing a polished wooden judge's bench inside while local villagers gather respectfully outside. Warm daylight, 4:5 vertical framing, no text.",
-   "badge": "JUSTICE ON WHEELS",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss"
   }
  ],
- "date": "2026-12-07",
- "caption": "Your 24-Hour World News Brief:\n\nGadi Eisenkot announced he formed an emergency coalition to lead Israel. The historic pact now heads to parliament to potentially unseat Benjamin Netanyahu.\n\nAn overnight Israeli air strike killed Hamas military leader Nafez Sabih in Gaza. He was the fifth military wing commander killed since the war began in 2023.\n\nA Houthi drone strike reportedly hit the landmark Faisaliah Tower in central Riyadh. The audacious attack follows recent coalition strikes against targets in Sanaa.\n\nSevere winter storms brought freezing rain, wind, and flooding to Gaza overnight. Vulnerable displaced children faced extreme misery inside inundated tent camps.\n\nArmed bandits launched coordinated attacks across eleven villages in central Nigeria. At least eighty residents were killed as families fled their burning homes.\n\nHeavy rainfall triggered a sudden landslide that buried a family home in Ecuador. Five children were killed in the disaster, leaving their community heartbroken.\n\nIran launched a program allowing women to obtain official motorcycle driver licenses. Applicants must wear a mandatory hijab and comply with strict safety rules.\n\nThe US military confirmed an F-16 fighter jet near Hormuz was downed by another US plane. The pilot ejected safely and was rescued at sea by an unmanned drone boat.\n\nViolent tornadoes swept across the South, smashing buildings and downing trees. At least twenty-five people were injured as dangerous storms struck Arkansas.\n\nHarare deployed mobile courtrooms inside buses to serve remote communities. The rollout brings judicial hearings directly to vulnerable citizens who cannot travel.\n\nWhich of these major global developments do you think will carry the biggest long-term impact?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-08",
+ "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nNASA has released the first stunning deep-space images captured by the Roman Space Telescope. The views reveal distant galaxies and cosmic nebulae in detail.\n\nBelgian convict Jessica Lancini escaped prison by switching clothes with her teenage daughter. Police placed her on a most-wanted list as the girl was questioned.\n\nNigeria was declared free of Ebola following a 42-day monitoring period. The only confirmed patient was an infected traveler arriving from abroad.\n\nA California judge sentenced a Park Fire arsonist to 34 years to life under three-strikes laws. The ruling marks one of the state's harshest wildfire sentences.\n\nNvidia legal chief Tim Teter contradicted CEO Jensen Huang in Congress over blocked chip sales. Transcripts revealed conflicting timelines about the export ban.\n\nInvestigators resumed searching for Malaysia Airlines flight MH370 after twelve years. The underwater mission will scour the seabed over a sixty-day period.\n\nBritain will ban under-16s from social media platforms starting in May 2027. Non-compliant firms face fines reaching up to ten percent of global revenue.\n\nBrazilian researchers have mapped the world's largest tropical marine forest along the coast. The lush underwater ecosystem provides vital habitat for marine life.\n\nIn-N-Out was ordered to pay over $21 million following a disability discrimination lawsuit. The costly ruling penalizes the fast-food chain for unlawful treatment.\n\nOtters have returned to Welsh waterways fifty years after vanishing from severe pollution. Environmental bodies credit strong legal protections for their recovery.\n\nWhich of today's stories surprised or impacted you the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
 }
