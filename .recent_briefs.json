@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "stories": [
-   {
-    "topic": "Technology",
-    "headline": "Nvidia Chief Admits Smuggling Chips to China",
-    "tease": "Nvidia's chief executive concedes artificial intelligence chips slipped into China"
-   },
-   {
-    "topic": "Markets",
-    "headline": "AI Doubts Drag Global Equities Lower",
-    "tease": "Tech stocks slide worldwide on slowing artificial intelligence revenue"
-   },
-   {
-    "topic": "Southeast Asia",
-    "headline": "Deadly Papua Rioting Leaves Dozens Dead",
-    "tease": "Deadly riots across Indonesia's Papua region kill dozens"
-   },
-   {
-    "topic": "Diplomacy",
-    "headline": "Turkic Nations Bolster Eurasian Trade Corridors",
-    "tease": "Turkic nations meet in Baku to expand trade routes"
-   },
-   {
-    "topic": "United Nations",
-    "headline": "Emirati Diplomat Mounts United Nations Bid",
-    "tease": "An Emirati envoy emerges as frontrunner for United Nations chief"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Capital Punishment Moves and Nuclear Deterrence Talks",
-    "tease": "California ends death penalty defenses as deterrence talks near"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Washington Nuclear Talks and Wembley Play-off Headline Com",
-    "tease": "All eyes turn to Washington nuclear deterrence talks and Wembley"
-   }
-  ]
- },
- {
   "date": "2026-12-05",
   "stories": [
    {
@@ -116,6 +76,31 @@
     "topic": "What to Watch",
     "headline": "Upcoming Knesset Confidence Vote Decides Government",
     "tease": "A crucial parliamentary vote tests Israel's coalition."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "stories": [
+   {
+    "topic": "Technology",
+    "headline": "Justice Department Indicts Executives Over Nvidia Smugglin",
+    "tease": "Federal prosecutors indict executives for smuggling advanced chips to China."
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Tanker Catches Fire After Striking Naval Mine",
+    "tease": "A tanker catches fire after hitting a mine near Hormuz."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Developments Across Germany and Space Exploration",
+    "tease": "Saxony-Anhalt elects Germany's first far-right premier since World War Two."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Key Deadlines Approach for Defense and Government Funding",
+    "tease": "Critical funding deadlines loom across Washington and European defense talks."
    }
   ]
  }
