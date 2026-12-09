@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon behind an astronomer gazing upward, a legal counsel at a microphone, and an ocean diver, layered with a glowing deep-space nebula and ocean kelp into one cohesive, cinematic vertical 4:5 composition. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's stories surprised or impacted you the most?",
+ "cover_scene_prompt": "A cinematic vertical 4:5 global news centerpiece collage featuring a dramatic curved Earth horizon beneath moody atmospheric lighting, framing three expressive chest-up individuals—a German voter looking back with solemn intensity, an aerospace engineer in clean-room attire, and a marine biologist gazing forward—layered alongside a sleek matte-black unmanned aerial vehicle poised in flight. The composition is unified, editorial, and richly textured without split screens, text, or logos.",
+ "comment_question": "Which of today's developments do you think will carry the longest-lasting global impact?",
  "slides": [
   {
-   "region": "Science & Space",
-   "headline": "NASA HAS UNVEILED **BREATHTAKING FIRST IMAGES** FROM ITS POWERFUL ROMAN SPACE TELESCOPE",
-   "caption": "NASA has released the first stunning deep-space images captured by the Roman Space Telescope. The views reveal distant galaxies and cosmic nebulae in detail.",
-   "scene_prompt": "A photorealistic 4:5 vertical shot of an astronomer at an observatory looking in awe at high-resolution glowing cosmic images of distant nebulae and star clusters on large illuminated monitors.",
-   "badge": "COSMIC BREAKTHROUGH",
+   "region": "Europe",
+   "headline": "GERMANY FACES A HISTORIC TURNING POINT AS A **FAR-RIGHT PARTY** TAKES STATE POWER",
+   "caption": "Ulrich Siegmund became premier of Saxony-Anhalt in an unprecedented state victory. The chancellor called the win a profound shift for German democracy.",
+   "scene_prompt": "An emotional editorial 4:5 portrait of a crowd gathered outside a historic state parliament building in eastern Germany during twilight, captured with dramatic documentary lighting, displaying solemn and stunned faces. Photorealistic, no text.",
+   "badge": "HISTORIC SHIFT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "World",
-   "headline": "A BELGIAN CONVICT ESCAPED PRISON AFTER **SWAPPING CLOTHES** WITH HER TEENAGE DAUGHTER",
-   "caption": "Belgian convict Jessica Lancini escaped prison by switching clothes with her teenage daughter. Police placed her on a most-wanted list as the girl was questioned.",
-   "scene_prompt": "A dramatic photorealistic 4:5 view of a European correctional facility visiting hall with heavy security doors, muted lighting, and a tense atmosphere.",
-   "badge": "PRISON BREAK",
+   "region": "Defense",
+   "headline": "CHINA UNVEILS LOW-COST ATTACK DRONES DESIGNED FOR **RAPID MASS PRODUCTION**",
+   "caption": "China unveiled new low-cost attack drones engineered for high-volume manufacturing. Factories can reportedly produce one combat aircraft every fifteen minutes.",
+   "scene_prompt": "A crisp, photorealistic eye-level shot of modern matte-grey military attack drones lined up systematically on an airfield tarmac under an overcast sky, showcasing industrial mass assembly. No text.",
+   "badge": "15-MIN ASSEMBLY",
+   "photo": 3,
+   "source_post": 3,
+   "source_url": ""
+  },
+  {
+   "region": "Culture",
+   "headline": "LEGENDARY COMIC CREATOR FRANK MILLER DIES AT SIXTY-NINE LEAVING **FANS IN MOURNING**",
+   "caption": "Comic writer Frank Miller has died at age sixty-nine from heart issues. Millions of fans worldwide are mourning the visionary behind 300 and Sin City.",
+   "scene_prompt": "A poignant, high-contrast black-and-white editorial portrait of an aged illustrator's drawing table bathed in warm lamplight, scattered with drafting pens, inkwells, and shadowed sketch paper. No text.",
+   "badge": "REST IN PEACE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Global Health",
-   "headline": "HEALTH OFFICIALS DECLARE NIGERIA **COMPLETELY FREE OF EBOLA** AFTER A STRICT MONITORING PERIOD",
-   "caption": "Nigeria was declared free of Ebola following a 42-day monitoring period. The only confirmed patient was an infected traveler arriving from abroad.",
-   "scene_prompt": "A photorealistic 4:5 editorial scene of smiling Nigerian healthcare workers and public health specialists celebrating outside a modern clinic in Abuja.",
-   "badge": "EBOLA FREE",
+   "region": "Middle East",
+   "headline": "AN OIL TANKER CATCHES FIRE AFTER **STRIKING A NAVAL MINE** NEAR HORMUZ",
+   "caption": "An oil tanker caught fire after striking a naval mine east of the Hormuz Strait. The maritime blast occurred inside a prohibited zone, sparking naval alarms.",
+   "scene_prompt": "A dramatic wide-angle shot across turbulent ocean waves showing a distant commercial commercial oil tanker with dark smoke billowing from its stern into a hazy sky near rocky coastal waters. No text.",
+   "badge": "NAVAL BLAST",
+   "photo": null,
+   "source_post": 1,
+   "source_url": ""
+  },
+  {
+   "region": "Nature",
+   "headline": "RESEARCHERS TAG A RECORD-BREAKING **GIANT WHITE SHARK** OFF THE NORTH CAROLINA COAST",
+   "caption": "Scientists tagged a 2,200-pound male great white shark off North Carolina. The ocean predator measured two feet longer than the previous record holder.",
+   "scene_prompt": "An awe-inspiring underwater photograph of an enormous great white shark gliding effortlessly through sunlit Atlantic waters alongside a research vessel hull. Photorealistic, crisp detail, no text.",
+   "badge": "2,200 LBS",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://nypost.com/2026/12/09/us-news/great-white-shark-magnus-breaks-record-as-largest-tagged-male-off-north-carolina-beating-out-contender/"
   },
   {
-   "region": "Law & Justice",
-   "headline": "A CALIFORNIA JUDGE SENTENCES A **PARK FIRE ARSONIST** TO THIRTY-FOUR YEARS IN PRISON",
-   "caption": "A California judge sentenced a Park Fire arsonist to 34 years to life under three-strikes laws. The ruling marks one of the state's harshest wildfire sentences.",
-   "scene_prompt": "A solemn California courtroom with a wooden bench, gavel, and an attorney listening attentively to a judge delivering a major sentencing decision.",
-   "badge": "34 YEARS TO",
+   "region": "Africa",
+   "headline": "A KENYAN HIGH COURT STRIKES DOWN A **MASSIVE HEALTH DEAL** TO DEFEND CITIZEN RIGHTS",
+   "caption": "Kenya's court declared a 2.5-billion-dollar health deal unconstitutional. Judges halted the pact over severe privacy and public participation violations.",
+   "scene_prompt": "A dignified, photorealistic scene inside a high-ceilinged Nairobi courtroom, showing judges seated on the mahogany bench delivering a verdict before listening citizens. Natural lighting, no text.",
+   "badge": "DEAL BLOCKED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Business & Tech",
-   "headline": "NVIDIA'S TOP LAWYER CONTRADICTS CEO JENSEN HUANG DURING **CONGRESSIONAL TESTIMONY** ABOUT BLOCKED SALES",
-   "caption": "Nvidia legal chief Tim Teter contradicted CEO Jensen Huang in Congress over blocked chip sales. Transcripts revealed conflicting timelines about the export ban.",
-   "scene_prompt": "A photorealistic 4:5 editorial scene of a serious corporate counsel in a formal suit seated before microphones during a Capitol Hill committee hearing.",
-   "badge": "CAPITOL HILL",
+   "region": "Innovation",
+   "headline": "SCIENTISTS INVENT A REVOLUTIONARY **PLASTIC-FREE PAPER BOTTLE** THAT CAN STORE WATER FOR WEEKS",
+   "caption": "Researchers developed a paper bottle capable of holding water for twenty-eight days. The plastic-free container offers an eco-friendly leap to cut global waste.",
+   "scene_prompt": "A close-up aesthetic shot of an elegant molded-paper water bottle resting on a sleek laboratory workbench surrounded by clear water droplets and raw plant fiber pulp. Beautiful lighting, no text.",
+   "badge": "28-DAY SEAL",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://phys.org/news/2026-12-paper-based-bottle-days-plastic.html"
+  },
+  {
+   "region": "Technology",
+   "headline": "US PROSECUTORS CHARGE THREE EXECUTIVES WITH ILLEGALLY **DIVERTING TECH CHIPS** TO CHINA",
+   "caption": "Federal prosecutors charged three executives for routing Nvidia servers to China. The defendants used a Singapore firm to evade strict computer export bans.",
+   "scene_prompt": "A dramatic editorial view down the cold aisle of a secure high-tech data server farm, with glowing blue and amber indicator lights reflecting on metallic chassis racks. Photorealistic, cinematic, no text.",
+   "badge": "DOJ INDICTMENT",
    "photo": null,
    "source_post": 2,
-   "source_url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+   "source_url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
   },
   {
-   "region": "Aviation",
-   "headline": "CREWS RESUME THE SEARCH FOR **FLIGHT MH370** TWELVE YEARS AFTER IT VANISHED",
-   "caption": "Investigators resumed searching for Malaysia Airlines flight MH370 after twelve years. The underwater mission will scour the seabed over a sixty-day period.",
-   "scene_prompt": "A specialized oceanographic search vessel cutting through deep blue Southern Ocean waters with sonar equipment deploying over the stern.",
-   "badge": "SEARCH RESUMED",
+   "region": "Space",
+   "headline": "EARTH LOSES ITS MINI-MOON COMPANION AS A **TINY VISITING ASTEROID** FLOATS INTO DEEP SPACE",
+   "caption": "A tiny asteroid called 2026 QQ8 has drifted away after orbiting Earth for months. The eight-foot rock slipped gravity after a 225-day visit as a temporary moon.",
+   "scene_prompt": "A breathtaking cosmic view showing a small, rugged rocky asteroid drifting into deep space, with the glowing blue curve of Earth receding gracefully into the starry black void behind it. No text.",
+   "badge": "225-DAY ORBIT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
   },
   {
-   "region": "Digital Policy",
-   "headline": "BRITAIN WILL ENFORCE A STRICT **UNDER-SIXTEEN SOCIAL MEDIA BAN** STARTING NEXT YEAR",
-   "caption": "Britain will ban under-16s from social media platforms starting in May 2027. Non-compliant firms face fines reaching up to ten percent of global revenue.",
-   "scene_prompt": "A thoughtful British teenager looking away from a darkened smartphone screen on a quiet London residential street, shot in crisp 4:5 editorial style.",
-   "badge": "MAY 2027",
+   "region": "Heritage",
+   "headline": "ZIMBABWE REPATRIATES THE REMAINS OF **TWELVE ANCESTORS** TAKEN DURING BRITISH COLONIAL RULE",
+   "caption": "Zimbabwe brought home the ancestral remains of twelve people held in Britain. Officials are consulting traditional leaders to honor the returned ancestors.",
+   "scene_prompt": "A solemn and reverent ceremony on an airport tarmac in Harare, where ceremonial attendants draped in traditional Zimbabwean cloth receive draped wooden caskets under a setting sun. Photorealistic, no text.",
+   "badge": "REMAINS RETURNED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
-  },
-  {
-   "region": "Environment",
-   "headline": "BRAZILIAN SCIENTISTS DISCOVER THE **LARGEST TROPICAL MARINE FOREST** EVER MAPPED ON EARTH",
-   "caption": "Brazilian researchers have mapped the world's largest tropical marine forest along the coast. The lush underwater ecosystem provides vital habitat for marine life.",
-   "scene_prompt": "A breathtaking underwater 4:5 vertical photograph of a vast emerald tropical marine algae forest teeming with schools of vibrant fish off the Brazilian coast.",
-   "badge": "OCEAN DISCOVERY",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
-  },
-  {
-   "region": "Labor Rights",
-   "headline": "IN-N-OUT MUST PAY OVER TWENTY-ONE MILLION DOLLARS AFTER LOSING A **DISABILITY DISCRIMINATION LAWSUIT**",
-   "caption": "In-N-Out was ordered to pay over $21 million following a disability discrimination lawsuit. The costly ruling penalizes the fast-food chain for unlawful treatment.",
-   "scene_prompt": "A dramatic architectural exterior view of a modern civil courthouse with steps leading up to tall glass and stone columns, under bright daylight.",
-   "badge": "$21M VERDICT",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WQTBGZ1VyYVlvbnFlbGctVmpOVkxueElUdzhlRkZKZ2pjMC0tVnRuNUptMzItdnNXNjF6ZzdraDdXN3FFZ0JvM3RKU2xkem4zeTZubmxiemtfd3J1YVdmQ2xrQXhndjludTFGZnEzZkVhbXRrTEo3MGI2ajJRdUpuLUVVdWxmN2NZSnJB?oc=5"
-  },
-  {
-   "region": "Wildlife",
-   "headline": "WILD OTTERS MAKE A **REMARKABLE RETURN** TO WELSH RIVERS AFTER FIFTY YEARS",
-   "caption": "Otters have returned to Welsh waterways fifty years after vanishing from severe pollution. Environmental bodies credit strong legal protections for their recovery.",
-   "scene_prompt": "A close-up photorealistic 4:5 shot of a sleek wild river otter surfacing in clear, pebble-strewn Welsh river water framed by lush green riverbanks.",
-   "badge": "50-YEAR RETURN",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss"
   }
  ],
- "date": "2026-12-08",
- "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nNASA has released the first stunning deep-space images captured by the Roman Space Telescope. The views reveal distant galaxies and cosmic nebulae in detail.\n\nBelgian convict Jessica Lancini escaped prison by switching clothes with her teenage daughter. Police placed her on a most-wanted list as the girl was questioned.\n\nNigeria was declared free of Ebola following a 42-day monitoring period. The only confirmed patient was an infected traveler arriving from abroad.\n\nA California judge sentenced a Park Fire arsonist to 34 years to life under three-strikes laws. The ruling marks one of the state's harshest wildfire sentences.\n\nNvidia legal chief Tim Teter contradicted CEO Jensen Huang in Congress over blocked chip sales. Transcripts revealed conflicting timelines about the export ban.\n\nInvestigators resumed searching for Malaysia Airlines flight MH370 after twelve years. The underwater mission will scour the seabed over a sixty-day period.\n\nBritain will ban under-16s from social media platforms starting in May 2027. Non-compliant firms face fines reaching up to ten percent of global revenue.\n\nBrazilian researchers have mapped the world's largest tropical marine forest along the coast. The lush underwater ecosystem provides vital habitat for marine life.\n\nIn-N-Out was ordered to pay over $21 million following a disability discrimination lawsuit. The costly ruling penalizes the fast-food chain for unlawful treatment.\n\nOtters have returned to Welsh waterways fifty years after vanishing from severe pollution. Environmental bodies credit strong legal protections for their recovery.\n\nWhich of today's stories surprised or impacted you the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
+ "date": "2026-12-09",
+ "caption": "Today's Global News: A 24-Hour Brief\n\nUlrich Siegmund became premier of Saxony-Anhalt in an unprecedented state victory. The chancellor called the win a profound shift for German democracy.\n\nChina unveiled new low-cost attack drones engineered for high-volume manufacturing. Factories can reportedly produce one combat aircraft every fifteen minutes.\n\nComic writer Frank Miller has died at age sixty-nine from heart issues. Millions of fans worldwide are mourning the visionary behind 300 and Sin City.\n\nAn oil tanker caught fire after striking a naval mine east of the Hormuz Strait. The maritime blast occurred inside a prohibited zone, sparking naval alarms.\n\nScientists tagged a 2,200-pound male great white shark off North Carolina. The ocean predator measured two feet longer than the previous record holder.\n\nKenya's court declared a 2.5-billion-dollar health deal unconstitutional. Judges halted the pact over severe privacy and public participation violations.\n\nResearchers developed a paper bottle capable of holding water for twenty-eight days. The plastic-free container offers an eco-friendly leap to cut global waste.\n\nFederal prosecutors charged three executives for routing Nvidia servers to China. The defendants used a Singapore firm to evade strict computer export bans.\n\nA tiny asteroid called 2026 QQ8 has drifted away after orbiting Earth for months. The eight-foot rock slipped gravity after a 225-day visit as a temporary moon.\n\nZimbabwe brought home the ancestral remains of twelve people held in Britain. Officials are consulting traditional leaders to honor the returned ancestors.\n\nWhich of today's developments do you think will carry the longest-lasting global impact?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
 }
