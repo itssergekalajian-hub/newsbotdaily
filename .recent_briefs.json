@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "stories": [
-   {
-    "topic": "Energy",
-    "headline": "Hormuz Shipping Disruptions Cost Qatar Billions",
-    "tease": "Strait of Hormuz disruptions inflict multi-billion-dollar losses on Qatari gas"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Nvidia Slides on Delayed Quarterly Filing",
-    "tease": "Nvidia shares sink over delayed quarterly financial filing"
-   },
-   {
-    "topic": "Europe",
-    "headline": "Stockholm Protesters Rally Over Gaza Campaign",
-    "tease": "Demonstrators in Stockholm demand immediate arms embargo against Israel"
-   },
-   {
-    "topic": "United States",
-    "headline": "Trump Issues Posthumous Billie Holiday Pardon",
-    "tease": "Trump grants posthumous pardon to jazz icon Billie Holiday"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "World News Roundup Across the Map",
-    "tease": "Military executions and fatal transport disasters lead quick headlines"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Coalition Deadlines and High Stakes Nuclear Talks",
-    "tease": "Decisive political deadlines and nuclear talks dominate the week"
-   }
-  ]
- },
- {
   "date": "2026-12-06",
   "stories": [
    {
@@ -101,6 +66,31 @@
     "topic": "What to Watch",
     "headline": "Key Deadlines Approach for Defense and Government Funding",
     "tease": "Critical funding deadlines loom across Washington and European defense talks."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "stories": [
+   {
+    "topic": "Military Drone Race",
+    "headline": "China Unveils Rapid Mass Production Drones",
+    "tease": "China introduces new mass production attack drones rolling out every fifteen minutes."
+   },
+   {
+    "topic": "United States",
+    "headline": "Justices Skeptical Over Third-Country Deportations",
+    "tease": "Supreme Court justices question Trump administration policy on deportations to third countries."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Federal Reserve Hikes and Middle East Turmoil",
+    "tease": "Central bank rate hikes, Israeli coalition deals, and Gulf missile strikes."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Upcoming Inflation Data and Federal Spending Deadlines",
+    "tease": "Inflation data and spending package votes headline the week ahead."
    }
   ]
  }
