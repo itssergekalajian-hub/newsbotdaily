@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold cinematic 4:5 editorial global news collage featuring the curved blue horizon of Earth glowing in dark space. In the foreground, three expressive chest-up individuals—a concerned female educator, a resolute rescuer, and an astronomer—look forward with intense focus. Beside them stands a museum-lit glass pedestal displaying an iconic black cocktail gown. Dramatic lighting, atmospheric volumetric mist, highly detailed photorealistic magazine style, no text, no logos.",
- "comment_question": "Which of these major global developments will have the biggest lasting impact?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon curves below a dark starry sky, framing three expressive chest-up figures including a dignified Middle Eastern statesman at a podium, an exhausted archaeologist brushing sand from ancient stone, and an Indian forest ranger holding binoculars. Floating between them are a massive swirling cyclone cloud formation and a weathered stone cathedral pillar, layered seamlessly into a unified, cinematic vertical 4:5 composition. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's developments surprised you the most?",
  "slides": [
   {
-   "region": "Africa",
-   "headline": "GUNMEN **KILL A TEACHER** AND **ABDUCT TWENTY-FIVE STUDENTS** IN NIGERIAN SCHOOL RAID",
-   "caption": "Gunmen stormed an academy in Nigeria, shooting an instructor and abducting twenty-five pupils. The violent assault deepened nationwide panic over child safety.",
-   "scene_prompt": "A solemn 4:5 editorial photograph of an empty rural classroom in Nigeria with a solitary chalkboard, scattered notebooks, and sunlight cutting across dusty desks. No text.",
-   "badge": "25 ABDUCTED",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "United Kingdom",
-   "headline": "A WOUNDED BRITISH CHILD RECEIVES A **TOP BRAVERY HONOR** AFTER **SHIELDING YOUNG CHILDREN**",
-   "caption": "A girl severely injured while shielding children from an attacker received the George Cross. Her rare courage drew widespread public praise across Britain.",
-   "scene_prompt": "A dignified, heartwarming 4:5 close-up photograph of a polished silver civilian bravery medal resting inside a velvet ceremonial presentation case. No text.",
-   "badge": "HIGHEST HONOR",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/uk-southport-stabbing-attack-wounded-girl-george-cross-award-bravery/"
-  },
-  {
    "region": "Middle East",
-   "headline": "GADI EISENKOT GATHERS PARLIAMENTARY SUPPORT TO **OUST BENJAMIN NETANYAHU** AS **PRIME MINISTER**",
-   "caption": "Israeli lawmakers prepare to vote on a coalition led by Gadi Eisenkot to replace Benjamin Netanyahu. The historic shift aims to end decades of hardline rule.",
-   "scene_prompt": "A wide dramatic 4:5 photo of the Knesset chamber with lawmakers gathered beneath warm architectural lighting during an intense legislative debate. No text.",
-   "badge": "HISTORIC VOTE",
+   "headline": "GADI EISENKOT IS OFFICIALLY SWORN IN AS **ISRAEL'S NEW PRIME MINISTER** OUSTING NETANYAHU",
+   "caption": "Gadi Eisenkot has taken office as Israel's prime minister after a narrow vote. The result ousts Benjamin Netanyahu after his long, divisive grip on power.",
+   "scene_prompt": "A dramatic editorial photo of newly sworn-in Israeli Prime Minister Gadi Eisenkot standing at a wooden parliament podium, solemn and resolute, surrounded by bustling lawmakers under warm hall lighting, cinematic 4:5 vertical portrait framing, photojournalistic style. No text.",
+   "badge": "HISTORIC SHIFT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Americas",
-   "headline": "A FATAL DRONE STRIKE **TARGETS COLOMBIA'S PRESIDENT** AND **KILLS A CIVILIAN WOMAN**",
-   "caption": "A drone aimed at Abelardo de la Espriella's helicopter crashed into a home, killing a woman. The deadly strike prompted emergency military deployments in Pasto.",
-   "scene_prompt": "An intense 4:5 photo of emergency responders and Colombian security forces cordoning off a damaged residential building beneath overcast mountain skies. No text.",
-   "badge": "TERROR ATTACK",
+   "region": "Health & Tech",
+   "headline": "CHATGPT SPOTS A TECH USER'S **LIFE-THREATENING STROKE** AND URGES IMMEDIATE HOSPITAL CARE",
+   "caption": "ChatGPT detected that a user was having a stroke during a tech support chat. The AI noticed his jumbled typing and urged him to get urgent medical care.",
+   "scene_prompt": "A photorealistic, emotional 4:5 scene of a man in his living room looking startled at a glowing smartphone screen on his desk, emergency lights softly reflecting through a window into the dimly lit room, tense and relief-filled atmosphere. No text.",
+   "badge": "AI MEDICAL ALERT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Science",
-   "headline": "THE WEBB TELESCOPE DETECTS **POSSIBLE FIRST EXOMOONS** ORBITING A **GIANT ALIEN PLANET**",
-   "caption": "Astronomers spotted three potential newborn moons orbiting a Jupiter-sized world in Orion. The historic find opens a fresh frontier in studying planetary origins.",
-   "scene_prompt": "A breathtaking 4:5 deep-space visualization showing a massive gas planet surrounded by faint glowing dust rings and three tiny orbiting baby moons. No text.",
-   "badge": "SPACE DISCOVERY",
+   "region": "Animals",
+   "headline": "JAPAN MOURNS AS VIRAL ORPHANED MACAQUE PUNCH DIES AFTER **CAPTURING HEARTS WORLDWIDE**",
+   "caption": "Punch, a viral baby monkey who clutched a soft toy after being abandoned, has died in Japan. Zoo officials said his condition deteriorated rapidly this week.",
+   "scene_prompt": "A touching, tender close-up photo of a tiny baby macaque monkey curled up asleep while clinging tightly to a plush orange stuffed toy on soft straw bedding, warm diffused zoo enclosure lighting, poignant and heartfelt vertical 4:5 composition. No text.",
+   "badge": "BELOVED ICON",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system"
+   "source_url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
+  },
+  {
+   "region": "Global Health",
+   "headline": "CONGO FACES ITS WORST EBOLA OUTBREAK AS CASES **SURPASS THIRTEEN THOUSAND**",
+   "caption": "The Democratic Republic of Congo has recorded more than 13,000 cases of deadly Ebola. Nearly 6,500 people have died as escalating violence hampers aid efforts.",
+   "scene_prompt": "A somber, documentary-style photograph of healthcare workers wearing protective white biohazard suits walking outside a rural medical treatment clinic in DR Congo under overcast skies, high emotional stakes, vertical 4:5 editorial framing. No text.",
+   "badge": "6,500 DEAD",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Science & Space",
+   "headline": "CLAUDE AI DISCOVERS A **MASSIVE DWARF PLANET** HIDING BEYOND PLUTO IN FIVE HOURS",
+   "caption": "Researchers using Claude AI identified a possible dwarf planet hiding in NASA satellite data. The distant frozen world spans up to 560 miles across beyond Pluto.",
+   "scene_prompt": "A photorealistic deep-space illustration of a solitary, cratered icy dwarf planet floating in the vast outer reaches of the solar system, faintly illuminated by a tiny distant sun against deep starfields, cinematic vertical 4:5 composition. No text.",
+   "badge": "SOLAR SYSTEM FIND",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours"
+  },
+  {
+   "region": "Nature",
+   "headline": "MAN-EATING BENGAL TIGER ELUDES DRONES AND **COMMANDOS ON ELEPHANTS** ACROSS SOUTHERN INDIA",
+   "caption": "A Bengal tiger linked to two deaths escaped an Indian sanctuary and has evaded 300 trackers. Armed commandos are using elephants, drones, and live bait in the hunt.",
+   "scene_prompt": "A suspenseful editorial photograph in a dense, misty southern Indian jungle where forest rangers and armed commandos ride atop large working elephants while a search drone hovers overhead among tall trees, 4:5 vertical framing. No text.",
+   "badge": "DAYS ON LOOSE",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.cbsnews.com/news/tiger-escapes-zoo-india-linked-human-deaths/"
   },
   {
    "region": "Culture",
-   "headline": "PRINCESS DIANA'S **ICONIC REVENGE DRESS** SHATTERS RECORDS BY **SELLING FOR MILLIONS**",
-   "caption": "Princess Diana's famous black cocktail gown sold for over five million dollars at a New York auction. The staggering total broke previous royal fashion records.",
-   "scene_prompt": "An elegant 4:5 photograph of an iconic black silk off-the-shoulder evening dress displayed on a mannequin inside a bustling New York auction gallery. No text.",
-   "badge": "$5.8M RECORD",
+   "headline": "LEGENDARY AMERICAN PIE SINGER **DON MCLEAN DIES** AT EIGHTY-ONE FROM HEART DISEASE",
+   "caption": "Folk music legend Don McLean died at age 81 after suffering from heart disease complications. His iconic 1971 hit American Pie inspired generations around the world.",
+   "scene_prompt": "An elegant, timeless black-and-white editorial portrait of folk singer Don McLean holding an acoustic guitar on a softly lit stage, warm spotlighting, intimate and nostalgic atmosphere, vertical 4:5 composition. No text.",
+   "badge": "FOLK LEGEND",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Health",
-   "headline": "INDIAN OFFICIALS QUARANTINE HUNDREDS AS **DEADLY NIPAH VIRUS** CLAIMS **FIVE LIVES**",
-   "caption": "Telangana state raced to contain a fatal Nipah virus outbreak that killed five residents. Medical teams quarantined nearly 700 people to prevent wider spread.",
-   "scene_prompt": "A poignant 4:5 editorial image showing healthcare workers in protective hazard gear preparing medical screening tents outside a hospital in Telangana. No text.",
-   "badge": "700 QUARANTINED",
+   "region": "Archaeology",
+   "headline": "ARCHAEOLOGISTS UNEARTH A **VAST MEDIEVAL CATHEDRAL** BURIED BENEATH THE DESERT IN SUDAN",
+   "caption": "Archaeologists in Sudan uncovered parts of a vast medieval church after a war-forced hiatus. The desert discovery sheds new light on the ancient Kingdom of Makuria.",
+   "scene_prompt": "A magnificent archaeological excavation site in northern Sudan showing intricately carved stone pillars and arches of a huge medieval cathedral emerging from golden desert sands under bright sunlight, vertical 4:5 editorial framing. No text.",
+   "badge": "ANCIENT WONDER",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia"
   },
   {
-   "region": "Crime",
-   "headline": "A CANADIAN IMPOSTER GETS PRISON AFTER **POSING AS A PILOT** FOR **HUNDREDS OF TRIPS**",
-   "caption": "A former flight attendant was jailed for taking 245 free trips disguised as an airline pilot. The brazen con ended with a six-month sentence for massive fraud.",
-   "scene_prompt": "A crisp 4:5 editorial photo showing a commercial airline pilot hat and jacket resting on a wooden courthouse bench next to legal documents. No text.",
-   "badge": "245 FLIGHTS",
+   "region": "Environment",
+   "headline": "MALDIVES DECLARES A **NATIONAL DISASTER** AS CYCLONE KAANI UNLEASHES DESTRUCTIVE FLOODS",
+   "caption": "The Maldives declared a state of national disaster as Cyclone Kaani struck its islands. The fierce storm triggered heavy floods after first battering Sri Lanka.",
+   "scene_prompt": "A dramatic scene of surging turquoise ocean waves crashing violently over island sea walls and flooding coastal village roads in the Maldives under dark churning cyclone clouds, palm trees bending in fierce gale winds, 4:5 vertical composition. No text.",
+   "badge": "STATE OF DISASTER",
    "photo": null,
    "source_post": null,
-   "source_url": "https://nypost.com/2026/12/10/us-news/canadian-ex-flight-attendant-dallas-pokornik-sentenced-for-fraud/"
+   "source_url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Middle East",
-   "headline": "A HOUTHI PROJECTILE STRIKES A **RIYADH SKYSCRAPER** AND **INJURES THIRTEEN PEOPLE**",
-   "caption": "A strike claimed by Houthi rebels hit the Kingdom Tower in Saudi Arabia on Tuesday night. The blast injured 13 people, including six foreign nationals inside.",
-   "scene_prompt": "A nighttime 4:5 urban shot of Riyadh's skyline with emergency vehicle beacons reflecting against modern glass towers following an impact incident. No text.",
-   "badge": "13 INJURED",
+   "region": "Consumer Safety",
+   "headline": "OVER THIRTY-ONE MILLION NUTRIBULLET BLENDERS ARE RECALLED OVER **SERIOUS INJURY RISKS**",
+   "caption": "Over 31 million Nutribullet blenders have been recalled nationwide across America. The company warned that blending cups can detach and cause severe cuts or burns.",
+   "scene_prompt": "A clear, crisp studio editorial photo of a modern countertop kitchen blender with its clear blending cup slightly detached from the motor base, dramatic warm side-lighting on a dark marble kitchen island, vertical 4:5 framing. No text.",
+   "badge": "31M RECALLED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Climate",
-   "headline": "GLOBAL TEMPERATURES **BREACH CRITICAL THRESHOLD** FOR **FIFTEEN DAYS IN HISTORIC FIRST**",
-   "caption": "Satellite data showed world temperatures passed two degrees above preindustrial levels in November. Experts warned humanity has entered a dangerous climate era.",
-   "scene_prompt": "A striking 4:5 environmental landscape showing dried cracked earth in the foreground contrasting against an intensely blazing, haze-filled sunset horizon. No text.",
-   "badge": "+2C RECORD",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss"
+   "source_url": "https://www.dailymail.com/health/article-16360743/nutribullet-blender-recall-injury.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
   }
  ],
- "date": "2026-12-10",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nGunmen stormed an academy in Nigeria, shooting an instructor and abducting twenty-five pupils. The violent assault deepened nationwide panic over child safety.\n\nA girl severely injured while shielding children from an attacker received the George Cross. Her rare courage drew widespread public praise across Britain.\n\nIsraeli lawmakers prepare to vote on a coalition led by Gadi Eisenkot to replace Benjamin Netanyahu. The historic shift aims to end decades of hardline rule.\n\nA drone aimed at Abelardo de la Espriella's helicopter crashed into a home, killing a woman. The deadly strike prompted emergency military deployments in Pasto.\n\nAstronomers spotted three potential newborn moons orbiting a Jupiter-sized world in Orion. The historic find opens a fresh frontier in studying planetary origins.\n\nPrincess Diana's famous black cocktail gown sold for over five million dollars at a New York auction. The staggering total broke previous royal fashion records.\n\nTelangana state raced to contain a fatal Nipah virus outbreak that killed five residents. Medical teams quarantined nearly 700 people to prevent wider spread.\n\nA former flight attendant was jailed for taking 245 free trips disguised as an airline pilot. The brazen con ended with a six-month sentence for massive fraud.\n\nA strike claimed by Houthi rebels hit the Kingdom Tower in Saudi Arabia on Tuesday night. The blast injured 13 people, including six foreign nationals inside.\n\nSatellite data showed world temperatures passed two degrees above preindustrial levels in November. Experts warned humanity has entered a dangerous climate era.\n\nWhich of these major global developments will have the biggest lasting impact?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-11",
+ "caption": "Your 24-Hour World News Brief:\n\nGadi Eisenkot has taken office as Israel's prime minister after a narrow vote. The result ousts Benjamin Netanyahu after his long, divisive grip on power.\n\nChatGPT detected that a user was having a stroke during a tech support chat. The AI noticed his jumbled typing and urged him to get urgent medical care.\n\nPunch, a viral baby monkey who clutched a soft toy after being abandoned, has died in Japan. Zoo officials said his condition deteriorated rapidly this week.\n\nThe Democratic Republic of Congo has recorded more than 13,000 cases of deadly Ebola. Nearly 6,500 people have died as escalating violence hampers aid efforts.\n\nResearchers using Claude AI identified a possible dwarf planet hiding in NASA satellite data. The distant frozen world spans up to 560 miles across beyond Pluto.\n\nA Bengal tiger linked to two deaths escaped an Indian sanctuary and has evaded 300 trackers. Armed commandos are using elephants, drones, and live bait in the hunt.\n\nFolk music legend Don McLean died at age 81 after suffering from heart disease complications. His iconic 1971 hit American Pie inspired generations around the world.\n\nArchaeologists in Sudan uncovered parts of a vast medieval church after a war-forced hiatus. The desert discovery sheds new light on the ancient Kingdom of Makuria.\n\nThe Maldives declared a state of national disaster as Cyclone Kaani struck its islands. The fierce storm triggered heavy floods after first battering Sri Lanka.\n\nOver 31 million Nutribullet blenders have been recalled nationwide across America. The company warned that blending cups can detach and cause severe cuts or burns.\n\nWhich of today's developments surprised you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
 }
