@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon curves below a dark starry sky, framing three expressive chest-up figures including a dignified Middle Eastern statesman at a podium, an exhausted archaeologist brushing sand from ancient stone, and an Indian forest ranger holding binoculars. Floating between them are a massive swirling cyclone cloud formation and a weathered stone cathedral pillar, layered seamlessly into a unified, cinematic vertical 4:5 composition. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's developments surprised you the most?",
+ "cover_scene_prompt": "A cinematic, high-impact vertical 4:5 global news centerpiece: an illuminated Earth horizon curving in deep space behind three expressive chest-up figures including a focused doctor in surgical scrubs, a determined emergency responder, and an astonished community member. Beside them, a vibrant cluster of hundreds of multicolored helium balloons lifts a miniature wooden house into the air. Layered, dramatic editorial lighting blends all elements seamlessly into one cohesive composition with no text, letters, logos, or watermarks.",
+ "comment_question": "Which of these unexpected stories impacted you the most today?",
  "slides": [
   {
+   "region": "Europe",
+   "headline": "A CATASTROPHIC FACTORY EXPLOSION IN SERBIA **INJURES HUNDREDS** AND FORCES WIDESPREAD EVACUATIONS",
+   "caption": "A series of massive blasts ripped through an explosives factory near Belgrade. Officials confirmed several deaths and over seven hundred injuries among locals.",
+   "scene_prompt": "A dramatic wide-angle editorial photograph of emergency rescue teams working amidst rising smoke and damaged industrial structures near Belgrade at dusk.",
+   "badge": "700+ INJURED",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "United States",
+   "headline": "AN ARMED GUNMAN ATTACKED A MILWAUKEE ISLAMIC CENTER **LEAVING ONE GUARD DEAD**",
+   "caption": "A 19-year-old wearing swastika body armor opened fire at an Islamic center. Security guard David Alston was killed while defending worshippers during prayer.",
+   "scene_prompt": "A solemn editorial exterior shot of the Milwaukee Islamic Dawah Center behind red police tape, with patrol vehicles parked under a cool overcast sky.",
+   "badge": "TARGETED ATTACK",
+   "photo": 1,
+   "source_post": 1,
+   "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "region": "Middle East",
-   "headline": "GADI EISENKOT IS OFFICIALLY SWORN IN AS **ISRAEL'S NEW PRIME MINISTER** OUSTING NETANYAHU",
-   "caption": "Gadi Eisenkot has taken office as Israel's prime minister after a narrow vote. The result ousts Benjamin Netanyahu after his long, divisive grip on power.",
-   "scene_prompt": "A dramatic editorial photo of newly sworn-in Israeli Prime Minister Gadi Eisenkot standing at a wooden parliament podium, solemn and resolute, surrounded by bustling lawmakers under warm hall lighting, cinematic 4:5 vertical portrait framing, photojournalistic style. No text.",
-   "badge": "HISTORIC SHIFT",
+   "headline": "DOCTORS IN GAZA **MIRACULOUSLY SAVE A NEWBORN** DELIVERED FROM A MOTHER KILLED IN STRIKES",
+   "caption": "Surgeons delivered a living baby after an airstrike killed her pregnant mother in Gaza. Medics worked frantically under difficult conditions to save the newborn.",
+   "scene_prompt": "A poignant hospital nursery setting showing a newborn baby resting safely inside an illuminated incubator cared for by weary medical staff.",
+   "badge": "MIRACLE BIRTH",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Health & Tech",
-   "headline": "CHATGPT SPOTS A TECH USER'S **LIFE-THREATENING STROKE** AND URGES IMMEDIATE HOSPITAL CARE",
-   "caption": "ChatGPT detected that a user was having a stroke during a tech support chat. The AI noticed his jumbled typing and urged him to get urgent medical care.",
-   "scene_prompt": "A photorealistic, emotional 4:5 scene of a man in his living room looking startled at a glowing smartphone screen on his desk, emergency lights softly reflecting through a window into the dimly lit room, tense and relief-filled atmosphere. No text.",
-   "badge": "AI MEDICAL ALERT",
+   "region": "Geopolitics",
+   "headline": "UKRAINE AND RUSSIA SIGNAL BACKING FOR **TRUMP MEDIATED HOLIDAY CEASEFIRES** ACROSS FRONTLINES",
+   "caption": "Ukraine and Russia backed holiday ceasefires following talks with Donald Trump. The proposed truce includes planned prisoner swaps across the front lines.",
+   "scene_prompt": "A quiet, snow-covered military trench along a quiet winter front line at dawn, viewed through soft atmospheric light.",
+   "badge": "HOLIDAY TRUCE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Animals",
-   "headline": "JAPAN MOURNS AS VIRAL ORPHANED MACAQUE PUNCH DIES AFTER **CAPTURING HEARTS WORLDWIDE**",
-   "caption": "Punch, a viral baby monkey who clutched a soft toy after being abandoned, has died in Japan. Zoo officials said his condition deteriorated rapidly this week.",
-   "scene_prompt": "A touching, tender close-up photo of a tiny baby macaque monkey curled up asleep while clinging tightly to a plush orange stuffed toy on soft straw bedding, warm diffused zoo enclosure lighting, poignant and heartfelt vertical 4:5 composition. No text.",
-   "badge": "BELOVED ICON",
+   "region": "Energy",
+   "headline": "AN ARTIFICIAL SUN REACTOR SETS A **HISTORIC THREE HOUR RECORD** FOR SUSTAINING FUSION PLASMA",
+   "caption": "The HH70 reactor sustained a continuous loop of plasma for three full hours. The world record marks a major leap toward unlocking limitless clean energy.",
+   "scene_prompt": "A high-tech tokamak nuclear fusion reactor core glowing with a vivid violet-blue magnetic plasma ring inside a sleek laboratory.",
+   "badge": "3-HOUR RECORD",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
+   "source_url": "https://www.dailymail.com/sciencetech/article-16362267/Nuclear-fusion-breakthrough-world-record.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
   },
   {
-   "region": "Global Health",
-   "headline": "CONGO FACES ITS WORST EBOLA OUTBREAK AS CASES **SURPASS THIRTEEN THOUSAND**",
-   "caption": "The Democratic Republic of Congo has recorded more than 13,000 cases of deadly Ebola. Nearly 6,500 people have died as escalating violence hampers aid efforts.",
-   "scene_prompt": "A somber, documentary-style photograph of healthcare workers wearing protective white biohazard suits walking outside a rural medical treatment clinic in DR Congo under overcast skies, high emotional stakes, vertical 4:5 editorial framing. No text.",
-   "badge": "6,500 DEAD",
+   "region": "Technology",
+   "headline": "A MAJOR AIRLINE DATA BREACH **EXPOSES PRIVATE RECORDS** OF OVER FIVE HUNDRED THOUSAND PASSENGERS",
+   "caption": "A hack on a payment provider exposed records for 575,000 Ryanair and Jet2 passengers. Both carriers notified customers as authorities began inquiries.",
+   "scene_prompt": "An editorial perspective of passengers checking flight boards at an airport terminal, overlaid subtly with glowing digital data streams.",
+   "badge": "575K AFFECTED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Science & Space",
-   "headline": "CLAUDE AI DISCOVERS A **MASSIVE DWARF PLANET** HIDING BEYOND PLUTO IN FIVE HOURS",
-   "caption": "Researchers using Claude AI identified a possible dwarf planet hiding in NASA satellite data. The distant frozen world spans up to 560 miles across beyond Pluto.",
-   "scene_prompt": "A photorealistic deep-space illustration of a solitary, cratered icy dwarf planet floating in the vast outer reaches of the solar system, faintly illuminated by a tiny distant sun against deep starfields, cinematic vertical 4:5 composition. No text.",
-   "badge": "SOLAR SYSTEM FIND",
+   "region": "Human Interest",
+   "headline": "CHILDREN IN GERMANY **ARE OFFICIALLY ALLOWED TO KEEP** VALUABLE GOLD JEWELRY FOUND IN WOODS",
+   "caption": "Children found a hidden jar containing €28,000 in gold jewelry buried in German woods. Officials granted them full ownership after no rightful claimant came forward.",
+   "scene_prompt": "A clear glass jar filled with glittering antique gold necklaces and bracelets nestled among moss and fallen autumn leaves on a forest floor.",
+   "badge": "€28K TREASURE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours"
-  },
-  {
-   "region": "Nature",
-   "headline": "MAN-EATING BENGAL TIGER ELUDES DRONES AND **COMMANDOS ON ELEPHANTS** ACROSS SOUTHERN INDIA",
-   "caption": "A Bengal tiger linked to two deaths escaped an Indian sanctuary and has evaded 300 trackers. Armed commandos are using elephants, drones, and live bait in the hunt.",
-   "scene_prompt": "A suspenseful editorial photograph in a dense, misty southern Indian jungle where forest rangers and armed commandos ride atop large working elephants while a search drone hovers overhead among tall trees, 4:5 vertical framing. No text.",
-   "badge": "DAYS ON LOOSE",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/tiger-escapes-zoo-india-linked-human-deaths/"
+   "source_url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
   },
   {
    "region": "Culture",
-   "headline": "LEGENDARY AMERICAN PIE SINGER **DON MCLEAN DIES** AT EIGHTY-ONE FROM HEART DISEASE",
-   "caption": "Folk music legend Don McLean died at age 81 after suffering from heart disease complications. His iconic 1971 hit American Pie inspired generations around the world.",
-   "scene_prompt": "An elegant, timeless black-and-white editorial portrait of folk singer Don McLean holding an acoustic guitar on a softly lit stage, warm spotlighting, intimate and nostalgic atmosphere, vertical 4:5 composition. No text.",
-   "badge": "FOLK LEGEND",
+   "headline": "AN ADVENTURER SOARS OVER CALIFORNIA AFTER **LAUNCHING A HOUSE WITH HUNDREDS OF HELIUM BALLOONS**",
+   "caption": "Pilot Jonathan Trappe lifted a house into the sky using over 600 helium balloons. The whimsical stunt amazed spectators across California as it drifted overhead.",
+   "scene_prompt": "A small colorful house suspended in midair beneath a massive cluster of hundreds of vibrant helium balloons against a bright blue California sky.",
+   "badge": "600+ BALLOONS",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss"
   },
   {
-   "region": "Archaeology",
-   "headline": "ARCHAEOLOGISTS UNEARTH A **VAST MEDIEVAL CATHEDRAL** BURIED BENEATH THE DESERT IN SUDAN",
-   "caption": "Archaeologists in Sudan uncovered parts of a vast medieval church after a war-forced hiatus. The desert discovery sheds new light on the ancient Kingdom of Makuria.",
-   "scene_prompt": "A magnificent archaeological excavation site in northern Sudan showing intricately carved stone pillars and arches of a huge medieval cathedral emerging from golden desert sands under bright sunlight, vertical 4:5 editorial framing. No text.",
-   "badge": "ANCIENT WONDER",
+   "region": "Health",
+   "headline": "BRITAIN'S HEALTH SERVICE **SCRAPS PRE SURGERY FASTING RULES** TO ACCELERATE PATIENT RECOVERY TIMES",
+   "caption": "The NHS scrapped its strict pre-surgery fasting ban on water for surgical patients. The new carb-loading guidance is expected to cut hospital stays by two days.",
+   "scene_prompt": "A brightly lit modern hospital recovery ward with medical charts and a glass of clean water resting on a bedside table.",
+   "badge": "NHS REFORM",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia"
+   "source_url": "https://www.dailymail.com/news/article-16362491/Patients-told-carb-load-surgery-NHS-plans.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
   },
   {
-   "region": "Environment",
-   "headline": "MALDIVES DECLARES A **NATIONAL DISASTER** AS CYCLONE KAANI UNLEASHES DESTRUCTIVE FLOODS",
-   "caption": "The Maldives declared a state of national disaster as Cyclone Kaani struck its islands. The fierce storm triggered heavy floods after first battering Sri Lanka.",
-   "scene_prompt": "A dramatic scene of surging turquoise ocean waves crashing violently over island sea walls and flooding coastal village roads in the Maldives under dark churning cyclone clouds, palm trees bending in fierce gale winds, 4:5 vertical composition. No text.",
-   "badge": "STATE OF DISASTER",
+   "region": "Nature",
+   "headline": "THE WORLD'S OLDEST WILD BIRD **RETURNS SAFELY TO HAWAII** AT OVER SEVENTY YEARS OLD",
+   "caption": "Biologists spotted Wisdom, a famous Laysan albatross, returning to a Hawaiian island. Scientists hope the seventy-something matriarch will lay a new egg.",
+   "scene_prompt": "A majestic Laysan albatross nesting calmly among coastal dunes and native green shrubs beside a turquoise Pacific Ocean.",
+   "badge": "AGE 70+",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Consumer Safety",
-   "headline": "OVER THIRTY-ONE MILLION NUTRIBULLET BLENDERS ARE RECALLED OVER **SERIOUS INJURY RISKS**",
-   "caption": "Over 31 million Nutribullet blenders have been recalled nationwide across America. The company warned that blending cups can detach and cause severe cuts or burns.",
-   "scene_prompt": "A clear, crisp studio editorial photo of a modern countertop kitchen blender with its clear blending cup slightly detached from the motor base, dramatic warm side-lighting on a dark marble kitchen island, vertical 4:5 framing. No text.",
-   "badge": "31M RECALLED",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dailymail.com/health/article-16360743/nutribullet-blender-recall-injury.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   "source_url": "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html"
   }
  ],
- "date": "2026-12-11",
- "caption": "Your 24-Hour World News Brief:\n\nGadi Eisenkot has taken office as Israel's prime minister after a narrow vote. The result ousts Benjamin Netanyahu after his long, divisive grip on power.\n\nChatGPT detected that a user was having a stroke during a tech support chat. The AI noticed his jumbled typing and urged him to get urgent medical care.\n\nPunch, a viral baby monkey who clutched a soft toy after being abandoned, has died in Japan. Zoo officials said his condition deteriorated rapidly this week.\n\nThe Democratic Republic of Congo has recorded more than 13,000 cases of deadly Ebola. Nearly 6,500 people have died as escalating violence hampers aid efforts.\n\nResearchers using Claude AI identified a possible dwarf planet hiding in NASA satellite data. The distant frozen world spans up to 560 miles across beyond Pluto.\n\nA Bengal tiger linked to two deaths escaped an Indian sanctuary and has evaded 300 trackers. Armed commandos are using elephants, drones, and live bait in the hunt.\n\nFolk music legend Don McLean died at age 81 after suffering from heart disease complications. His iconic 1971 hit American Pie inspired generations around the world.\n\nArchaeologists in Sudan uncovered parts of a vast medieval church after a war-forced hiatus. The desert discovery sheds new light on the ancient Kingdom of Makuria.\n\nThe Maldives declared a state of national disaster as Cyclone Kaani struck its islands. The fierce storm triggered heavy floods after first battering Sri Lanka.\n\nOver 31 million Nutribullet blenders have been recalled nationwide across America. The company warned that blending cups can detach and cause severe cuts or burns.\n\nWhich of today's developments surprised you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-12",
+ "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nA series of massive blasts ripped through an explosives factory near Belgrade. Officials confirmed several deaths and over seven hundred injuries among locals.\n\nA 19-year-old wearing swastika body armor opened fire at an Islamic center. Security guard David Alston was killed while defending worshippers during prayer.\n\nSurgeons delivered a living baby after an airstrike killed her pregnant mother in Gaza. Medics worked frantically under difficult conditions to save the newborn.\n\nUkraine and Russia backed holiday ceasefires following talks with Donald Trump. The proposed truce includes planned prisoner swaps across the front lines.\n\nThe HH70 reactor sustained a continuous loop of plasma for three full hours. The world record marks a major leap toward unlocking limitless clean energy.\n\nA hack on a payment provider exposed records for 575,000 Ryanair and Jet2 passengers. Both carriers notified customers as authorities began inquiries.\n\nChildren found a hidden jar containing €28,000 in gold jewelry buried in German woods. Officials granted them full ownership after no rightful claimant came forward.\n\nPilot Jonathan Trappe lifted a house into the sky using over 600 helium balloons. The whimsical stunt amazed spectators across California as it drifted overhead.\n\nThe NHS scrapped its strict pre-surgery fasting ban on water for surgical patients. The new carb-loading guidance is expected to cut hospital stays by two days.\n\nBiologists spotted Wisdom, a famous Laysan albatross, returning to a Hawaiian island. Scientists hope the seventy-something matriarch will lay a new egg.\n\nWhich of these unexpected stories impacted you the most today?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
 }
