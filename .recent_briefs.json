@@ -1,30 +1,5 @@
 [
  {
-  "date": "2026-12-06",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Israel Strikes Hamas Military Chief in Gaza",
-    "tease": "Israel eliminates Hamas military commander in overnight airstrike"
-   },
-   {
-    "topic": "Yemen Conflict",
-    "headline": "Houthi Drone Hits Riyadh Landmark Tower",
-    "tease": "Houthi drone strikes iconic commercial tower in Riyadh"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global News Roundup Across the Map",
-    "tease": "Global developments span elections, defense, and maritime incidents"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Critical Nuclear Talks and Israeli Coalition Vote",
-    "tease": "High-stakes coalition tests and deterrence summits ahead"
-   }
-  ]
- },
- {
   "date": "2026-12-07",
   "stories": [
    {
@@ -91,6 +66,41 @@
     "topic": "What to Watch",
     "headline": "Upcoming Inflation Data and Federal Spending Deadlines",
     "tease": "Inflation data and spending package votes headline the week ahead."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "stories": [
+   {
+    "topic": "Europe",
+    "headline": "Massive Explosions Devastate Serbian Arms Factory",
+    "tease": "Serbian authorities investigate potential sabotage after deadly factory blasts injure hundreds"
+   },
+   {
+    "topic": "United States",
+    "headline": "Gunman Attacks Milwaukee Islamic Center",
+    "tease": "Police confirm a targeted deadly shooting at a Milwaukee Islamic center"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Congress Slipped Copyright Powers Into Funding Package",
+    "tease": "Lawmakers grant the White House sweeping power over copyright policy"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Airline Cyber Breaches Impact Half Million Passengers",
+    "tease": "Major budget airlines suffer large data breaches via payment provider"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Belgian Coalition Collapses Over Deep Budget Impasse",
+    "tease": "Belgium's government falls after months of bitter budget deadlock"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Trump and Xi Prepare for Miami G20 Talks",
+    "tease": "World leaders prepare for critical trade talks in Miami"
    }
   ]
  }
