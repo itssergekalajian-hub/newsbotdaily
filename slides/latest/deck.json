@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage featuring a dramatic curved Earth horizon glowing against the dark expanse of space. In the foreground, an expressive Asian woman demonstrator holding a commemorative candle stands beside a determined wildlife ranger in field uniform. Between them floats an ethereal, intricate ribbon of concentrated bright light tied into a mathematical knot, glowing brilliantly. Cinematic vertical 4:5 composition with atmospheric depth and natural documentary lighting. No text, letters, logos, or watermarks.",
- "comment_question": "Which of these global developments will have the biggest lasting impact on everyday lives?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon illuminated by dawn light behind an emergency winter rescue worker in high-visibility gear, an airline pilot looking forward with quiet pride, and an anxious financial trader, with a lush vegetated model of a wildlife bridge spanning the foreground. Layer the subjects into one cohesive, cinematic vertical 4:5 composition; do not use split landscape boxes. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's stories impacted you the most?",
  "slides": [
   {
-   "region": "Americas",
-   "headline": "DEMONSTRATORS IN OVER EIGHTY CITIES RALLY TO DEMAND **JUSTICE FOR SLAIN CHEF** JACKY LIANG",
-   "caption": "More than one hundred rallies took place across the United States to honor Liang Jie Cai. Demonstrators demanded accountability for his death and stronger safety.",
-   "scene_prompt": "A poignant photorealistic 4:5 editorial shot of a massive crowd of peaceful demonstrators holding memorial signs and candles on an American city boulevard at dusk. Emotional, dignified atmosphere with shallow depth of field. No text.",
-   "badge": "84 CITIES",
+   "region": "Asia",
+   "headline": "RESCUERS SEARCH FREEZING RUBBLE AFTER A **DEVASTATING EARTHQUAKE** KILLS OVER SIXTY PEOPLE IN CHINA",
+   "caption": "A magnitude 5.8 earthquake struck Gansu in freezing weather. At least 61 people were killed as crews dig through snowy rubble for trapped residents.",
+   "scene_prompt": "Photorealistic 4:5 editorial scene of emergency responders in heavy orange winter parkas carefully clearing concrete debris and fallen roof tiles in a snow-covered mountain village at dawn. Breaths condense in the icy air, with snow-dusted mountains rising in the background. No text.",
+   "badge": "61 KILLED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Asia",
-   "headline": "INDIAN RESCUERS SUCCESSFULLY RECAPTURE AN **ESCAPED TIGER ALIVE** AFTER A MASSIVE EIGHT-DAY SEARCH",
-   "caption": "Search teams tracked the loose tiger in southern India using drones and elephants. Rescuers tranquilized the animal with a dart gun and placed it in veterinary care.",
-   "scene_prompt": "A dramatic photorealistic 4:5 editorial scene in dense southern Indian jungle terrain where wildlife veterinarians and forest rangers carefully attend to a sedated Bengal tiger resting safely on a canvas stretcher. No text.",
-   "badge": "CAPTURED ALIVE",
+   "region": "India",
+   "headline": "AN UNDERGROUND COAL MINE EXPLOSION IN EASTERN INDIA LEAVES **DOZENS OF WORKERS TRAPPED**",
+   "caption": "An explosion tore through a coal mine in West Bengal. Rescue operations are racing to save at least 40 miners feared trapped deep underground.",
+   "scene_prompt": "Photorealistic 4:5 editorial scene at an industrial coal mine entrance in West Bengal under dramatic floodlights. Anxious family members and emergency crews wearing hardhats and dust masks gather near the mine shaft elevator as rescue equipment is staged. No text.",
+   "badge": "40 TRAPPED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Middle East",
+   "headline": "ISRAEL ORDERS AN **INDEPENDENT STATE INQUIRY** TO INVESTIGATE THE OCTOBER SEVENTH SECURITY FAILURES",
+   "caption": "Prime Minister Gadi Eisenkot announced a state commission to probe the October 7 attacks. The decision reverses his predecessor's long resistance to an inquiry.",
+   "scene_prompt": "Photorealistic 4:5 editorial portrait of Israeli Prime Minister Gadi Eisenkot in a tailored dark blue suit and open-collar white shirt, seated at a formal government conference table with a serious, resolute expression. Soft directional indoor lighting. No text.",
+   "badge": "STATE PROBE",
+   "photo": 4,
+   "source_post": 4,
+   "source_url": "https://www.upi.com/Top_News/World-News/2026/12/13/israel-trump-eisenkot-netanyahu-gaza/3051797196987/"
+  },
+  {
+   "region": "Africa",
+   "headline": "SOMALIA RESTORES ITS **NATIONAL AIRLINE** AFTER CIVIL WAR GROUNDED FLIGHTS FOR THIRTY-FIVE YEARS",
+   "caption": "Somali Airlines officially returned to service after thirty-five years of suspension. Three planes landed in Mogadishu to reconnect the nation with the world.",
+   "scene_prompt": "Photorealistic 4:5 editorial scene on the sunlit tarmac of Aden Adde Airport in Mogadishu. A newly painted commercial passenger airliner taxiing through a celebratory dual-stream water cannon salute under a brilliant blue coastal sky. Ground staff look on. No text.",
+   "badge": "35 YEARS",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Environment",
+   "headline": "CALIFORNIA UNVEILS THE **WORLD'S LARGEST WILDLIFE CROSSING** OVER A TEN-LANE FREEWAY TO SAVE LIONS",
+   "caption": "California opened the Wallis Annenberg Wildlife Crossing spanning Highway 101. The massive overpass bridges ten highway lanes to let lions migrate safely.",
+   "scene_prompt": "Photorealistic 4:5 aerial editorial view of a massive, heavily vegetated arched wildlife overpass spanning across ten bustling lanes of a California highway. Native coastal sage scrub covers the bridge deck while traffic flows smoothly below in late afternoon golden light. No text.",
+   "badge": "HISTORIC CROSSING",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/"
+  },
+  {
+   "region": "Crime",
+   "headline": "A FLORIDA HOA PRESIDENT IS ACCUSED OF **STEALING COMMUNITY FUNDS** IN A DATING APP SCAM",
+   "caption": "An HOA president allegedly stole $170,000 from local residents to send to an online scammer. Authorities say she falsified bank statements to hide the losses.",
+   "scene_prompt": "Photorealistic 4:5 editorial scene of an upscale Florida suburban clubhouse office. Stacks of audited financial binders and red-flagged bank spreadsheets sit on a polished mahogany desk next to a glowing smartphone, framed by palm trees visible through the window. No text.",
+   "badge": "$170K THEFT",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://nypost.com/2026/12/14/us-news/florida-hoa-president-stole-170k-from-residents-and-lost-it-in-dating-app-scam/"
+  },
+  {
+   "region": "Americas",
+   "headline": "A BOSTON WOMAN WOKE UP TO FIND HER **NEIGHBOR STANDING OVER HER** BED AT NIGHT",
+   "caption": "A Boston resident awoke just before dawn to discover her next-door neighbor in her bedroom. Police found he crawled inside through a secret closet wall panel.",
+   "scene_prompt": "Photorealistic 4:5 cinematic editorial scene inside a dimly lit historic Boston apartment bedroom at night. A closet door stands open, revealing a displaced back wall drywall panel illuminated by a flashlight beam casting deep shadows across the wooden floorboards. No text.",
+   "badge": "SECRET PANEL",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://nypost.com/2026/12/14/us-news/a-boston-woman-was-jolted-awake-in-the-middle-of-the-night-to-find-her-next-door-neighbor-standing-over-her/"
+  },
+  {
+   "region": "Cybersecurity",
+   "headline": "BRITAIN SLAPS SANCTIONS ON RUSSIAN SPIES OVER A **MAJOR ENERGY CYBERATTACK**",
+   "caption": "Britain sanctioned a Russian spy unit for targeting the national energy grid. Officials stated they are almost certain Moscow directed the destructive cyberattack.",
+   "scene_prompt": "Photorealistic 4:5 editorial view inside a secure British cybersecurity operations center. Analysts in business attire observe towering wall-sized displays depicting complex electrical grid networks and digital threat diagnostics in cool blue and amber tones. No text.",
+   "badge": "SPY SANCTIONS",
+   "photo": null,
+   "source_post": null,
+   "source_url": ""
   },
   {
    "region": "Science",
-   "headline": "PHYSICISTS ACHIEVE A SCIENTIFIC BREAKTHROUGH BY TYING **LIGHT BEAMS INTO BRIGHT KNOTS**",
-   "caption": "Scientists succeeded in tying converging light rays into bright looping knots. Unlike older dark versions, these new optical knots can be observed directly.",
-   "scene_prompt": "A striking photorealistic 4:5 macro photography scene inside an advanced optics laboratory where coherent laser beams converge into a visible, luminous tied knot floating within an optical chamber. Cinematic glow. No text.",
-   "badge": "OPTICS BREAKTHROUGH",
+   "headline": "SCIENTISTS SUCCEED IN TRACKING **ULTRAFAST ELECTRON MOTION** INSIDE LIQUIDS FOR THE FIRST TIME",
+   "caption": "Researchers tracked electrons moving through liquids on an attosecond timescale. The feat reveals the earliest stages of chemical and biological transformations.",
+   "scene_prompt": "Photorealistic 4:5 scientific laboratory scene showing an advanced ultrafast laser optics table. Sophisticated mirrors and beam splitters direct intense, focused pulses of sapphire-blue laser light into a precise liquid microjet inside a gleaming vacuum chamber. No text.",
+   "badge": "PHYSICS MILESTONE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://phys.org/news/2026-12-bright-complex.html"
+   "source_url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html"
   },
   {
-   "region": "Americas",
-   "headline": "THOUSANDS OF RESIDENTS FLEE CARREFOUR AS INTERNATIONAL TROOPS BATTLE **GANGS CONTROLLING THE CITY**",
-   "caption": "Thousands fled Carrefour as security forces fought gangs controlling the city. The mass exodus began after Salvadoran troops arrived to help restore order.",
-   "scene_prompt": "A photorealistic 4:5 photojournalistic image of families carrying personal belongings along a sunlit coastal highway in Haiti, moving away from distant smoke rising above urban rooftops. No text.",
-   "badge": "MASS EXODUS",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
-  },
-  {
-   "region": "Trade",
-   "headline": "CANADA AND INDIA REACH A **HISTORIC FREE TRADE DEAL** TO ELIMINATE TARIFFS",
-   "caption": "Canada and India finalized a trade deal eliminating ninety-five percent of tariffs. The agreement mends bilateral ties two years after a bitter diplomatic dispute.",
-   "scene_prompt": "A dignified photorealistic 4:5 editorial portrait of prime ministers Mark Carney and Narendra Modi standing together on an official stage during an international summit, warmly shaking hands in front of formal national flags. No text.",
-   "badge": "95% TARIFF CUT",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
-  },
-  {
-   "region": "Policy",
-   "headline": "CONGRESS GRANTS THE PRESIDENT GREATER CONTROL OVER THE **COPYRIGHT OFFICE TO RESHAPE AI** POLICY",
-   "caption": "Congress gave the president greater authority over the federal copyright office. The policy shift could significantly alter infringement protections for AI firms.",
-   "scene_prompt": "A photorealistic 4:5 editorial view of the United States Capitol dome at twilight, framed by glowing glass office windows displaying subtle abstract code and legal books on wooden desks. No text.",
-   "badge": "AI COPYRIGHT",
-   "photo": null,
-   "source_post": 4,
-   "source_url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/"
-  },
-  {
-   "region": "Asia",
-   "headline": "DEMONSTRATORS RALLY IN JAPAN AFTER A NEW LAW **BANS PRINCESS FROM BECOMING EMPRESS**",
-   "caption": "Crowds rallied in Japan after a new law banned the princess from becoming empress. Frustrated supporters took to the streets to oppose the strict succession limits.",
-   "scene_prompt": "A photorealistic 4:5 street-level editorial photograph of Japanese citizens gathering peacefully outside an imperial Tokyo palace gate, holding banners in chilly December daylight. Dignified protest atmosphere. No text.",
-   "badge": "TOKYO PROTESTS",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5"
-  },
-  {
-   "region": "Security",
-   "headline": "EUROPEAN INTELLIGENCE LINKS PRO-IRANIAN MILITANT GROUP HAYI TO A **SERIES OF VIOLENT TERROR PLOTS**",
-   "caption": "Security experts linked the group HAYI to bomb plots and knifings across Europe. Officials believe the network operates with Iranian ties against Western targets.",
-   "scene_prompt": "A photorealistic 4:5 moody documentary photograph of European police officers and forensic investigators in high-visibility gear cordoning off a historic city square with blue crime scene tape at night. No text.",
-   "badge": "TERROR NETWORK",
-   "photo": null,
-   "source_post": 7,
-   "source_url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "Politics",
-   "headline": "REPUBLICANS WIN TWO CONTESTED RUNOFF ELECTIONS IN LOUISIANA TO **CLAIM FINAL HOUSE SEATS**",
-   "caption": "Blake Miguez and Gabe Firment won two contested runoff elections in Louisiana. The victories secured key House seats following major federal redistricting disputes.",
-   "scene_prompt": "A photorealistic 4:5 candid news portrait of newly elected Representative Blake Miguez in a dark suit and blue necktie walking confidently across a plaza outside a government building. Natural outdoor daylight. No text.",
-   "badge": "HOUSE RUNOFFS",
-   "photo": 5,
-   "source_post": 5,
-   "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWl4bm9CWnFSZGpxbHJfMnN3UnpRLUhnRExLV2tUc0dWaC1La2FFbjNka3hEVi1mVGRNVUFJWTFoc0pMVUxRVFQyc1Q1LWhRV2tkSHRNOFl2d3dNUV84SmhSd2lBNEJYVVc1RkdlbEhLN2hFSzhucGZtbFl1WllMcDMwMlZNN3R4Xy1FcVpCUmc?oc=5"
-  },
-  {
-   "region": "Geopolitics",
-   "headline": "DONALD TRUMP STATES THAT THE UNITED STATES IS NOT PLANNING **MILITARY ACTION AGAINST CUBA**",
-   "caption": "Donald Trump confirmed the United States is not planning military action in Cuba. The statement calms immediate tensions as Cuban leaders reinforce island defenses.",
-   "scene_prompt": "A photorealistic 4:5 editorial photograph of Donald Trump speaking from a wooden presidential podium, flanked by American flags inside a grandiose ceremonial hall. No text.",
-   "badge": "FOREIGN POLICY",
-   "photo": 8,
-   "source_post": 8,
-   "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wai04SVBoY29lZXBwWkE0R01XbW9tbkZWNlQ2MElod2JhYmdrakhoNWRYZzc0R3VaMF93Y1J6WDhPOEVxVlNPTE04UGozRzBaUENDaW12WmlhQTB4MWtCS2hud0NiQ0ZRLW1yelBHTXFrQVhM?oc=5"
+   "region": "Markets",
+   "headline": "THE FEDERAL RESERVE ADOPTS A TOUGH STANCE AND SIGNALS **POTENTIAL INTEREST RATE HIKES**",
+   "caption": "Federal Reserve officials shifted their tone to confront lingering inflation. The central bank warned interest rates could rise again if price spikes continue.",
+   "scene_prompt": "Photorealistic 4:5 editorial view over the shoulder of a focused financial trader at a multi-monitor trading desk. Dense candlestick charts and fluctuating percentage data glow brightly across stacked displays in a moody financial exchange trading floor. No text.",
+   "badge": "RATE SHIFT",
+   "photo": 1,
+   "source_post": 1,
+   "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
   }
  ],
- "date": "2026-12-13",
- "caption": "Today's Global News: A 24-Hour Brief\n\nMore than one hundred rallies took place across the United States to honor Liang Jie Cai. Demonstrators demanded accountability for his death and stronger safety.\n\nSearch teams tracked the loose tiger in southern India using drones and elephants. Rescuers tranquilized the animal with a dart gun and placed it in veterinary care.\n\nScientists succeeded in tying converging light rays into bright looping knots. Unlike older dark versions, these new optical knots can be observed directly.\n\nThousands fled Carrefour as security forces fought gangs controlling the city. The mass exodus began after Salvadoran troops arrived to help restore order.\n\nCanada and India finalized a trade deal eliminating ninety-five percent of tariffs. The agreement mends bilateral ties two years after a bitter diplomatic dispute.\n\nCongress gave the president greater authority over the federal copyright office. The policy shift could significantly alter infringement protections for AI firms.\n\nCrowds rallied in Japan after a new law banned the princess from becoming empress. Frustrated supporters took to the streets to oppose the strict succession limits.\n\nSecurity experts linked the group HAYI to bomb plots and knifings across Europe. Officials believe the network operates with Iranian ties against Western targets.\n\nBlake Miguez and Gabe Firment won two contested runoff elections in Louisiana. The victories secured key House seats following major federal redistricting disputes.\n\nDonald Trump confirmed the United States is not planning military action in Cuba. The statement calms immediate tensions as Cuban leaders reinforce island defenses.\n\nWhich of these global developments will have the biggest lasting impact on everyday lives?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
+ "date": "2026-12-14",
+ "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nA magnitude 5.8 earthquake struck Gansu in freezing weather. At least 61 people were killed as crews dig through snowy rubble for trapped residents.\n\nAn explosion tore through a coal mine in West Bengal. Rescue operations are racing to save at least 40 miners feared trapped deep underground.\n\nPrime Minister Gadi Eisenkot announced a state commission to probe the October 7 attacks. The decision reverses his predecessor's long resistance to an inquiry.\n\nSomali Airlines officially returned to service after thirty-five years of suspension. Three planes landed in Mogadishu to reconnect the nation with the world.\n\nCalifornia opened the Wallis Annenberg Wildlife Crossing spanning Highway 101. The massive overpass bridges ten highway lanes to let lions migrate safely.\n\nAn HOA president allegedly stole $170,000 from local residents to send to an online scammer. Authorities say she falsified bank statements to hide the losses.\n\nA Boston resident awoke just before dawn to discover her next-door neighbor in her bedroom. Police found he crawled inside through a secret closet wall panel.\n\nBritain sanctioned a Russian spy unit for targeting the national energy grid. Officials stated they are almost certain Moscow directed the destructive cyberattack.\n\nResearchers tracked electrons moving through liquids on an attosecond timescale. The feat reveals the earliest stages of chemical and biological transformations.\n\nFederal Reserve officials shifted their tone to confront lingering inflation. The central bank warned interest rates could rise again if price spikes continue.\n\nWhich of today's stories impacted you the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
 }
