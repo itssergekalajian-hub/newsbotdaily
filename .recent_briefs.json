@@ -1,25 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Eisenkot Moves to Oust Benjamin Netanyahu",
-    "tease": "Israel's opposition leader moves to oust Benjamin Netanyahu."
-   },
-   {
-    "topic": "Gaza Strip",
-    "headline": "Severe Storms Flood Displaced Gaza Camps",
-    "tease": "Freezing winter floods worsen misery in Gaza."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Upcoming Knesset Confidence Vote Decides Government",
-    "tease": "A crucial parliamentary vote tests Israel's coalition."
-   }
-  ]
- },
- {
   "date": "2026-12-08",
   "stories": [
    {
@@ -101,6 +81,41 @@
     "topic": "What to Watch",
     "headline": "Trump and Xi Prepare for Miami G20 Talks",
     "tease": "World leaders prepare for critical trade talks in Miami"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "stories": [
+   {
+    "topic": "United States",
+    "headline": "Trump Rules Out Military Strike on Cuba",
+    "tease": "Donald Trump dismisses immediate military intervention against Cuba."
+   },
+   {
+    "topic": "Europe",
+    "headline": "Iran Linked Group Tied to Attacks Across Europe",
+    "tease": "European investigators trace rising sabotage campaigns to Iranian proxies."
+   },
+   {
+    "topic": "Markets",
+    "headline": "BP Prepares Strategy Reveal Following Windfall",
+    "tease": "BP faces intense pressure to outline massive cash deployment."
+   },
+   {
+    "topic": "US Politics",
+    "headline": "Republicans Sweep Decisive Louisiana Runoff Elections",
+    "tease": "Republicans secure both contested seats in Louisiana runoff."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Updates on Factory Blast Inquiry and Aviation",
+    "tease": "A rapid look at developments around the globe."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "G20 Summit Opens and BP Details Strategy",
+    "tease": "World leaders gather as major economic plans loom."
    }
   ]
  }
