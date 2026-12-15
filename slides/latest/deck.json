@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon illuminated by dawn light behind an emergency winter rescue worker in high-visibility gear, an airline pilot looking forward with quiet pride, and an anxious financial trader, with a lush vegetated model of a wildlife bridge spanning the foreground. Layer the subjects into one cohesive, cinematic vertical 4:5 composition; do not use split landscape boxes. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's stories impacted you the most?",
+ "cover_scene_prompt": "A dramatic, high-impact vertical 4:5 editorial centerpiece collage featuring a glowing Earth horizon in deep space. Layered in the foreground are expressive chest-up portraits of a resilient elderly man, an Indigenous Amazonian leader wearing a traditional lip plate, and an anxious medical doctor. Floating softly above them is a glowing astronomical render of two orbiting black holes alongside a commercial jet liner, creating a cinematic, unified global news visual with no split panels. No text, logos, or watermarks.",
+ "comment_question": "Which of today's major headlines surprised or impacted you the most?",
  "slides": [
   {
-   "region": "Asia",
-   "headline": "RESCUERS SEARCH FREEZING RUBBLE AFTER A **DEVASTATING EARTHQUAKE** KILLS OVER SIXTY PEOPLE IN CHINA",
-   "caption": "A magnitude 5.8 earthquake struck Gansu in freezing weather. At least 61 people were killed as crews dig through snowy rubble for trapped residents.",
-   "scene_prompt": "Photorealistic 4:5 editorial scene of emergency responders in heavy orange winter parkas carefully clearing concrete debris and fallen roof tiles in a snow-covered mountain village at dawn. Breaths condense in the icy air, with snow-dusted mountains rising in the background. No text.",
-   "badge": "61 KILLED",
+   "region": "United States",
+   "headline": "A **FLORIDA INFANT DIED** AFTER AN UNCAGED PET RACCOON ATTACKED HER AT AN **UNLICENSED DAYCARE**",
+   "caption": "A four-month-old baby girl was mauled to death by a free-roaming pet raccoon at a Florida daycare. Authorities arrested a sheriff deputy and his wife.",
+   "scene_prompt": "A detailed photorealistic 4:5 editorial scene showing an abandoned residential home daycare, with yellow police tape stretched across a wooden front porch in quiet suburban Florida.",
+   "badge": "TRAGIC LOSS",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://nypost.com/2026/12/15/us-news/baby-mauled-to-death-by-pet-raccoon-at-florida-daycare-with-sheriffs-deputy-among-two-arrested/"
   },
   {
-   "region": "India",
-   "headline": "AN UNDERGROUND COAL MINE EXPLOSION IN EASTERN INDIA LEAVES **DOZENS OF WORKERS TRAPPED**",
-   "caption": "An explosion tore through a coal mine in West Bengal. Rescue operations are racing to save at least 40 miners feared trapped deep underground.",
-   "scene_prompt": "Photorealistic 4:5 editorial scene at an industrial coal mine entrance in West Bengal under dramatic floodlights. Anxious family members and emergency crews wearing hardhats and dust masks gather near the mine shaft elevator as rescue equipment is staged. No text.",
-   "badge": "40 TRAPPED",
+   "region": "Eastern Europe",
+   "headline": "RUSSIA AND UKRAINE LAUNCH THEIR **LARGEST PRISONER SWAP** SINCE THE WAR BEGAN",
+   "caption": "Russia and Ukraine began exchanging one thousand captured soldiers across the Belarus border on Tuesday. The massive swap brings 500 troops home to each nation.",
+   "scene_prompt": "A high-contrast photorealistic 4:5 photograph of military transport buses lined up at a snow-dusted border crossing in Belarus, as soldiers step off into the cold misty air.",
+   "badge": "1,000 SOLDIERS",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "South Africa",
+   "headline": "SOUTH AFRICA'S TOP COURT **CLOSES LEGAL LOOPHOLE** TO PROTECT SURVIVORS OF **SEXUAL VIOLENCE**",
+   "caption": "South Africa's apex court struck down a flawed rape law concerning consent in a landmark ruling. The decision ensures sexual assault survivors receive justice.",
+   "scene_prompt": "A striking photorealistic 4:5 photograph of the exterior of South Africa's Constitutional Court building in Johannesburg under a clear blue sky, capturing architectural detail.",
+   "badge": "LANDMARK RULING",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "United Kingdom",
+   "headline": "A **NINETY-EIGHT-YEAR-OLD BRITISH MAN** SETS A WORLD RECORD FOR **PERFORMING PRESS-UPS**",
+   "caption": "Ninety-eight-year-old Bill Kober claimed an inaugural Guinness World Record by completing push-ups. Cheering fans made it difficult for him to hear the count.",
+   "scene_prompt": "A warm photorealistic 4:5 image of an elderly 98-year-old British man smiling proudly in a gym while performing press-ups surrounded by encouraging supporters.",
+   "badge": "WORLD RECORD",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dailymail.com/news/article-16370251/Briton-sets-world-record-press-ups-age-98.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+  },
+  {
+   "region": "New Jersey",
+   "headline": "HACKERS STOLE THREE MILLION DOLLARS AND **FORCED A NEW JERSEY TOWN** TO **RAISE TAXES**",
+   "caption": "Cyber-thieves intercepted a three-million-dollar municipal funds transfer in Spotswood, New Jersey. Residents now face extra annual property taxes for seven years.",
+   "scene_prompt": "A crisp photorealistic 4:5 shot of a quiet New Jersey suburban town hall building with a small American flag out front under an overcast winter sky.",
+   "badge": "$3M CYBER THEFT",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.independent.co.uk/news/world/americas/crime/cyber-crime-spotswood-new-jersey-tax-b3102453.html"
   },
   {
    "region": "Middle East",
-   "headline": "ISRAEL ORDERS AN **INDEPENDENT STATE INQUIRY** TO INVESTIGATE THE OCTOBER SEVENTH SECURITY FAILURES",
-   "caption": "Prime Minister Gadi Eisenkot announced a state commission to probe the October 7 attacks. The decision reverses his predecessor's long resistance to an inquiry.",
-   "scene_prompt": "Photorealistic 4:5 editorial portrait of Israeli Prime Minister Gadi Eisenkot in a tailored dark blue suit and open-collar white shirt, seated at a formal government conference table with a serious, resolute expression. Soft directional indoor lighting. No text.",
-   "badge": "STATE PROBE",
-   "photo": 4,
-   "source_post": 4,
-   "source_url": "https://www.upi.com/Top_News/World-News/2026/12/13/israel-trump-eisenkot-netanyahu-gaza/3051797196987/"
-  },
-  {
-   "region": "Africa",
-   "headline": "SOMALIA RESTORES ITS **NATIONAL AIRLINE** AFTER CIVIL WAR GROUNDED FLIGHTS FOR THIRTY-FIVE YEARS",
-   "caption": "Somali Airlines officially returned to service after thirty-five years of suspension. Three planes landed in Mogadishu to reconnect the nation with the world.",
-   "scene_prompt": "Photorealistic 4:5 editorial scene on the sunlit tarmac of Aden Adde Airport in Mogadishu. A newly painted commercial passenger airliner taxiing through a celebratory dual-stream water cannon salute under a brilliant blue coastal sky. Ground staff look on. No text.",
-   "badge": "35 YEARS",
+   "headline": "GAZA'S NEWBORN **CONJOINED TWINS NEED URGENT EVACUATION** TO UNDERGO **LIFE-SAVING SURGERY**",
+   "caption": "Newborn conjoined twins in Gaza need urgent medical evacuation for complex separation surgery. Local hospitals lack the vital equipment required to save them.",
+   "scene_prompt": "A poignant photorealistic 4:5 medical editorial photo inside a hospital neonatal ward, focusing softly on an incubator under monitoring equipment in low warm lighting.",
+   "badge": "MEDICAL CRISIS",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss"
   },
   {
-   "region": "Environment",
-   "headline": "CALIFORNIA UNVEILS THE **WORLD'S LARGEST WILDLIFE CROSSING** OVER A TEN-LANE FREEWAY TO SAVE LIONS",
-   "caption": "California opened the Wallis Annenberg Wildlife Crossing spanning Highway 101. The massive overpass bridges ten highway lanes to let lions migrate safely.",
-   "scene_prompt": "Photorealistic 4:5 aerial editorial view of a massive, heavily vegetated arched wildlife overpass spanning across ten bustling lanes of a California highway. Native coastal sage scrub covers the bridge deck while traffic flows smoothly below in late afternoon golden light. No text.",
-   "badge": "HISTORIC CROSSING",
+   "region": "Brazil",
+   "headline": "LEGENDARY INDIGENOUS AMAZON CHIEF **RAONI METUKTIRE DIES** AT THE AGE OF **NINETY-FOUR**",
+   "caption": "Chief Raoni Metuktire, the iconic Brazilian Indigenous leader and rainforest defender, passed away at age 94. He championed Amazon conservation across the world.",
+   "scene_prompt": "A powerful photorealistic 4:5 portrait angle of lush Amazonian rainforest canopy with sunlight piercing through dense green trees into a calm river below.",
+   "badge": "LEGACY PAID",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/"
+   "source_url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Crime",
-   "headline": "A FLORIDA HOA PRESIDENT IS ACCUSED OF **STEALING COMMUNITY FUNDS** IN A DATING APP SCAM",
-   "caption": "An HOA president allegedly stole $170,000 from local residents to send to an online scammer. Authorities say she falsified bank statements to hide the losses.",
-   "scene_prompt": "Photorealistic 4:5 editorial scene of an upscale Florida suburban clubhouse office. Stacks of audited financial binders and red-flagged bank spreadsheets sit on a polished mahogany desk next to a glowing smartphone, framed by palm trees visible through the window. No text.",
-   "badge": "$170K THEFT",
+   "region": "Astronomy",
+   "headline": "ASTRONOMERS DISCOVER TWO **SUPERMASSIVE BLACK HOLES** LOCKED IN A **RECORD-BREAKING EMBRACE**",
+   "caption": "NASA's Chandra space telescope detected two supermassive black holes separated by 570 light-years. The record cosmic pair sits 12 billion light-years from Earth.",
+   "scene_prompt": "A stunning photorealistic 4:5 astronomical illustration depicting two supermassive black holes swirling close together with intense accretion disks in deep space.",
+   "badge": "COSMIC DISCOVERY",
    "photo": null,
    "source_post": null,
-   "source_url": "https://nypost.com/2026/12/14/us-news/florida-hoa-president-stole-170k-from-residents-and-lost-it-in-dating-app-scam/"
+   "source_url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace"
   },
   {
-   "region": "Americas",
-   "headline": "A BOSTON WOMAN WOKE UP TO FIND HER **NEIGHBOR STANDING OVER HER** BED AT NIGHT",
-   "caption": "A Boston resident awoke just before dawn to discover her next-door neighbor in her bedroom. Police found he crawled inside through a secret closet wall panel.",
-   "scene_prompt": "Photorealistic 4:5 cinematic editorial scene inside a dimly lit historic Boston apartment bedroom at night. A closet door stands open, revealing a displaced back wall drywall panel illuminated by a flashlight beam casting deep shadows across the wooden floorboards. No text.",
-   "badge": "SECRET PANEL",
+   "region": "New York",
+   "headline": "TWO PLANES **COLLIDE ON A NEW YORK RUNWAY** AND FORCE **HUNDREDS OF PASSENGERS** OFF",
+   "caption": "A Boeing Dreamliner clipped the tail of a Delta jet on the tarmac at JFK Airport. Three people suffered minor injuries while 310 passengers were evacuated safely.",
+   "scene_prompt": "A cinematic photorealistic 4:5 night scene at an airport tarmac, showing emergency vehicle lights casting blue and red reflections near commercial airliner tails.",
+   "badge": "AIRPORT MISHAP",
    "photo": null,
    "source_post": null,
-   "source_url": "https://nypost.com/2026/12/14/us-news/a-boston-woman-was-jolted-awake-in-the-middle-of-the-night-to-find-her-next-door-neighbor-standing-over-her/"
+   "source_url": "https://nypost.com/2026/12/15/us-news/hear-jfk-plane-collision-audio-moments-after-787-dreamliner-clips-tail-of-smaller-delta-jet/"
   },
   {
-   "region": "Cybersecurity",
-   "headline": "BRITAIN SLAPS SANCTIONS ON RUSSIAN SPIES OVER A **MAJOR ENERGY CYBERATTACK**",
-   "caption": "Britain sanctioned a Russian spy unit for targeting the national energy grid. Officials stated they are almost certain Moscow directed the destructive cyberattack.",
-   "scene_prompt": "Photorealistic 4:5 editorial view inside a secure British cybersecurity operations center. Analysts in business attire observe towering wall-sized displays depicting complex electrical grid networks and digital threat diagnostics in cool blue and amber tones. No text.",
-   "badge": "SPY SANCTIONS",
+   "region": "Global Economy",
+   "headline": "THE UNITED STATES AND INDIA **SEAL A FIVE HUNDRED BILLION DOLLAR TRADE DEAL**",
+   "caption": "Donald Trump announced an interim trade deal with India during the Miami G20 summit. The landmark deal targets 500 billion dollars in trade and Boeing aircraft buys.",
+   "scene_prompt": "A sleek photorealistic 4:5 editorial photo showing international trade flags waving outside a modern glass convention center bathed in warm Miami evening light.",
+   "badge": "$500B DEAL",
    "photo": null,
-   "source_post": null,
-   "source_url": ""
-  },
-  {
-   "region": "Science",
-   "headline": "SCIENTISTS SUCCEED IN TRACKING **ULTRAFAST ELECTRON MOTION** INSIDE LIQUIDS FOR THE FIRST TIME",
-   "caption": "Researchers tracked electrons moving through liquids on an attosecond timescale. The feat reveals the earliest stages of chemical and biological transformations.",
-   "scene_prompt": "Photorealistic 4:5 scientific laboratory scene showing an advanced ultrafast laser optics table. Sophisticated mirrors and beam splitters direct intense, focused pulses of sapphire-blue laser light into a precise liquid microjet inside a gleaming vacuum chamber. No text.",
-   "badge": "PHYSICS MILESTONE",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html"
-  },
-  {
-   "region": "Markets",
-   "headline": "THE FEDERAL RESERVE ADOPTS A TOUGH STANCE AND SIGNALS **POTENTIAL INTEREST RATE HIKES**",
-   "caption": "Federal Reserve officials shifted their tone to confront lingering inflation. The central bank warned interest rates could rise again if price spikes continue.",
-   "scene_prompt": "Photorealistic 4:5 editorial view over the shoulder of a focused financial trader at a multi-monitor trading desk. Dense candlestick charts and fluctuating percentage data glow brightly across stacked displays in a moody financial exchange trading floor. No text.",
-   "badge": "RATE SHIFT",
-   "photo": 1,
    "source_post": 1,
-   "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+   "source_url": ""
   }
  ],
- "date": "2026-12-14",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nA magnitude 5.8 earthquake struck Gansu in freezing weather. At least 61 people were killed as crews dig through snowy rubble for trapped residents.\n\nAn explosion tore through a coal mine in West Bengal. Rescue operations are racing to save at least 40 miners feared trapped deep underground.\n\nPrime Minister Gadi Eisenkot announced a state commission to probe the October 7 attacks. The decision reverses his predecessor's long resistance to an inquiry.\n\nSomali Airlines officially returned to service after thirty-five years of suspension. Three planes landed in Mogadishu to reconnect the nation with the world.\n\nCalifornia opened the Wallis Annenberg Wildlife Crossing spanning Highway 101. The massive overpass bridges ten highway lanes to let lions migrate safely.\n\nAn HOA president allegedly stole $170,000 from local residents to send to an online scammer. Authorities say she falsified bank statements to hide the losses.\n\nA Boston resident awoke just before dawn to discover her next-door neighbor in her bedroom. Police found he crawled inside through a secret closet wall panel.\n\nBritain sanctioned a Russian spy unit for targeting the national energy grid. Officials stated they are almost certain Moscow directed the destructive cyberattack.\n\nResearchers tracked electrons moving through liquids on an attosecond timescale. The feat reveals the earliest stages of chemical and biological transformations.\n\nFederal Reserve officials shifted their tone to confront lingering inflation. The central bank warned interest rates could rise again if price spikes continue.\n\nWhich of today's stories impacted you the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-15",
+ "caption": "Your 24-Hour World News Brief:\n\nA four-month-old baby girl was mauled to death by a free-roaming pet raccoon at a Florida daycare. Authorities arrested a sheriff deputy and his wife.\n\nRussia and Ukraine began exchanging one thousand captured soldiers across the Belarus border on Tuesday. The massive swap brings 500 troops home to each nation.\n\nSouth Africa's apex court struck down a flawed rape law concerning consent in a landmark ruling. The decision ensures sexual assault survivors receive justice.\n\nNinety-eight-year-old Bill Kober claimed an inaugural Guinness World Record by completing push-ups. Cheering fans made it difficult for him to hear the count.\n\nCyber-thieves intercepted a three-million-dollar municipal funds transfer in Spotswood, New Jersey. Residents now face extra annual property taxes for seven years.\n\nNewborn conjoined twins in Gaza need urgent medical evacuation for complex separation surgery. Local hospitals lack the vital equipment required to save them.\n\nChief Raoni Metuktire, the iconic Brazilian Indigenous leader and rainforest defender, passed away at age 94. He championed Amazon conservation across the world.\n\nNASA's Chandra space telescope detected two supermassive black holes separated by 570 light-years. The record cosmic pair sits 12 billion light-years from Earth.\n\nA Boeing Dreamliner clipped the tail of a Delta jet on the tarmac at JFK Airport. Three people suffered minor injuries while 310 passengers were evacuated safely.\n\nDonald Trump announced an interim trade deal with India during the Miami G20 summit. The landmark deal targets 500 billion dollars in trade and Boeing aircraft buys.\n\nWhich of today's major headlines surprised or impacted you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
 }
