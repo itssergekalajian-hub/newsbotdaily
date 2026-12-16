@@ -99,28 +99,23 @@
   "stories": [
    {
     "topic": "Global Trade",
-    "headline": "Trump Signs Sweeping Trade Pacts with India and Vietnam",
-    "tease": "Trump secures multibillion-dollar Asian trade deals at Florida summit"
-   },
-   {
-    "topic": "Diplomacy",
-    "headline": "Trump Remarks Highlight Strained Atmosphere at G20 Banquet",
-    "tease": "Frank banquet remarks expose personal friction among summit leaders"
+    "headline": "Trump Signs Sweeping Bilateral Trade Deals",
+    "tease": "Trump locks down landmark trade pacts on the G20 sidelines"
    },
    {
     "topic": "Artificial Intelligence",
-    "headline": "Researchers Identify Bottlenecks in Physical Robotics AI E",
-    "tease": "Robotics researchers warn smart software cannot replace physical practice"
+    "headline": "Research Exposes Critical Limits in Robot AI",
+    "tease": "Robotic hardware stumbles behind advanced artificial intelligence planning"
    },
    {
     "topic": "Football",
-    "headline": "Atletico Madrid Stalls on New Simeone Contract Deal",
-    "tease": "Atletico Madrid shows no urgency over manager Simeone's expiring contract"
+    "headline": "Atletico Madrid Delays Simeone Contract Talks",
+    "tease": "Atletico Madrid shows no urgency over Simeone contract"
    },
    {
     "topic": "What to Watch",
-    "headline": "High-Stakes Bilateral Talks and Rate Decisions Loom",
-    "tease": "Crucial diplomatic meetings and economic decisions ahead this week"
+    "headline": "Zelensky Talks and G20 Fallouts Loom",
+    "tease": "High stakes bilateral negotiations and contracts face deadlines"
    }
   ]
  }
