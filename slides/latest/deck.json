@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A dramatic, high-impact vertical 4:5 editorial centerpiece collage featuring a glowing Earth horizon in deep space. Layered in the foreground are expressive chest-up portraits of a resilient elderly man, an Indigenous Amazonian leader wearing a traditional lip plate, and an anxious medical doctor. Floating softly above them is a glowing astronomical render of two orbiting black holes alongside a commercial jet liner, creating a cinematic, unified global news visual with no split panels. No text, logos, or watermarks.",
- "comment_question": "Which of today's major headlines surprised or impacted you the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage featuring a dramatic Earth horizon background in dark space. Layered in front are three chest-up figures: a concerned protestor carrying a poster portrait, a tired young Ukrainian paramedic in gear, and a smiling teenage boy holding a care package. A sleek space probe observing a dual asteroid in orbit floats above them in a cohesive, cinematic vertical 4:5 composition. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's ten stories impacted you the most?",
  "slides": [
   {
-   "region": "United States",
-   "headline": "A **FLORIDA INFANT DIED** AFTER AN UNCAGED PET RACCOON ATTACKED HER AT AN **UNLICENSED DAYCARE**",
-   "caption": "A four-month-old baby girl was mauled to death by a free-roaming pet raccoon at a Florida daycare. Authorities arrested a sheriff deputy and his wife.",
-   "scene_prompt": "A detailed photorealistic 4:5 editorial scene showing an abandoned residential home daycare, with yellow police tape stretched across a wooden front porch in quiet suburban Florida.",
-   "badge": "TRAGIC LOSS",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://nypost.com/2026/12/15/us-news/baby-mauled-to-death-by-pet-raccoon-at-florida-daycare-with-sheriffs-deputy-among-two-arrested/"
+   "region": "US Policy",
+   "headline": "A BORDER PATROL AGENT FACES **SECOND DEGREE MURDER** CHARGES FOR SHOOTING ALEX PRETTI",
+   "caption": "A prosecutor charged agent Jesus Ochoa with murder after the fatal shooting of Alex Pretti. The charges carry up to forty years in prison.",
+   "scene_prompt": "A dramatic photorealistic 4:5 editorial photo of protesters holding portraits outside a courthouse during a chilly winter morning demonstration.",
+   "badge": "MURDER CHARGES",
+   "photo": 5,
+   "source_post": 5,
+   "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGhKN0paWGhWOUR1Y0dkdW9QT3h3SUpwMVdfbENTVmF2SzNYWm5GckhJQk5FeW5HekN0RklqN3hNR1FjdUVQeHlnN084WTc3OWhkb2tnZ0Y2cXlCYVVfUlNPc1ZBMndTREtSTXRSOTJydjlwSGJNVWJCajl4OTdtVW9idzA2NzE2X2UwdENud3dWcm9LdktiY0xVN1BrdUJ3ZFpWNS1uT2dmWU9vRHc5SHRDLUdadll4MnBDbm10WDB6T0ZybUpMYg?oc=5"
   },
   {
-   "region": "Eastern Europe",
-   "headline": "RUSSIA AND UKRAINE LAUNCH THEIR **LARGEST PRISONER SWAP** SINCE THE WAR BEGAN",
-   "caption": "Russia and Ukraine began exchanging one thousand captured soldiers across the Belarus border on Tuesday. The massive swap brings 500 troops home to each nation.",
-   "scene_prompt": "A high-contrast photorealistic 4:5 photograph of military transport buses lined up at a snow-dusted border crossing in Belarus, as soldiers step off into the cold misty air.",
-   "badge": "1,000 SOLDIERS",
+   "region": "Inspiration",
+   "headline": "TEEN CANCER SURVIVOR GIVES AWAY HIS **MAKE A WISH** TO FEED THE UNHOUSED",
+   "caption": "Fourteen year old cancer survivor Jude Baker donated his wish to provide essential items for unhoused people. His selfless act helped over three hundred people.",
+   "scene_prompt": "A heartwarming 4:5 editorial photograph of a teenage boy smiling alongside volunteers handing out warm clothes and meals to unhoused community members.",
+   "badge": "300 PEOPLE HELPED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/"
   },
   {
-   "region": "South Africa",
-   "headline": "SOUTH AFRICA'S TOP COURT **CLOSES LEGAL LOOPHOLE** TO PROTECT SURVIVORS OF **SEXUAL VIOLENCE**",
-   "caption": "South Africa's apex court struck down a flawed rape law concerning consent in a landmark ruling. The decision ensures sexual assault survivors receive justice.",
-   "scene_prompt": "A striking photorealistic 4:5 photograph of the exterior of South Africa's Constitutional Court building in Johannesburg under a clear blue sky, capturing architectural detail.",
-   "badge": "LANDMARK RULING",
+   "region": "Conflict",
+   "headline": "RUSSIAN MISSILE STRIKES KILL SEVEN IN KYIV DURING A **MASSIVE PRISONER EXCHANGE**",
+   "caption": "A missile attack struck Kyiv on Tuesday evening as hundreds of wartime prisoners were swapped. Seven people were killed and ten others suffered injuries.",
+   "scene_prompt": "A photorealistic 4:5 night editorial visual showing emergency responders wheeling a covered stretcher past damaged buildings in Kyiv.",
+   "badge": "KYIV STRIKES",
+   "photo": 7,
+   "source_post": 7,
+   "source_url": "https://www.nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830"
+  },
+  {
+   "region": "Animal Rescue",
+   "headline": "A MOTHER DINGO FLAGS DOWN A DRIVER TO SAVE HER **PUP BURIED ALIVE**",
+   "caption": "An Australian motorist stopped after a mother dingo frantically flagged down his vehicle in the desert. He followed the animal and dug out her trapped pup.",
+   "scene_prompt": "A striking 4:5 realistic wildlife photography scene in the sunlit Australian outback showing a mother dingo standing beside her tiny rescued pup.",
+   "badge": "DESERT RESCUE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/"
   },
   {
-   "region": "United Kingdom",
-   "headline": "A **NINETY-EIGHT-YEAR-OLD BRITISH MAN** SETS A WORLD RECORD FOR **PERFORMING PRESS-UPS**",
-   "caption": "Ninety-eight-year-old Bill Kober claimed an inaugural Guinness World Record by completing push-ups. Cheering fans made it difficult for him to hear the count.",
-   "scene_prompt": "A warm photorealistic 4:5 image of an elderly 98-year-old British man smiling proudly in a gym while performing press-ups surrounded by encouraging supporters.",
-   "badge": "WORLD RECORD",
+   "region": "UK Tax & Economy",
+   "headline": "BRITAIN PLANS A NEW **UNIVERSAL HOUSEHOLD TAX** TO FUND THE BBC NETWORK",
+   "caption": "The government confirmed it will replace the BBC licence fee with a universal flat rate charge. Every UK household must pay one hundred fifty pounds annually.",
+   "scene_prompt": "An editorial 4:5 photograph showing a cozy British living room television displaying broadcasting equipment set against London skyline imagery.",
+   "badge": "£150 FEE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dailymail.com/news/article-16370251/Briton-sets-world-record-press-ups-age-98.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   "source_url": "https://www.dailymail.com/news/article-16372829/BBC-tax-household-Burnham-confirms-150-charge.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
   },
   {
-   "region": "New Jersey",
-   "headline": "HACKERS STOLE THREE MILLION DOLLARS AND **FORCED A NEW JERSEY TOWN** TO **RAISE TAXES**",
-   "caption": "Cyber-thieves intercepted a three-million-dollar municipal funds transfer in Spotswood, New Jersey. Residents now face extra annual property taxes for seven years.",
-   "scene_prompt": "A crisp photorealistic 4:5 shot of a quiet New Jersey suburban town hall building with a small American flag out front under an overcast winter sky.",
-   "badge": "$3M CYBER THEFT",
+   "region": "Medical Science",
+   "headline": "SCIENTISTS REENGINEER TOBACCO PLANTS TO PRODUCE A **CRITICAL CHEMOTHERAPY DRUG**",
+   "caption": "Researchers engineered a tobacco plant to produce the vital cancer drug paclitaxel. The breakthrough could expand global access to life saving treatments.",
+   "scene_prompt": "A crisp 4:5 laboratory photography shot of glowing green plant leaves under sterile scientific lights inside a modern biotechnology facility.",
+   "badge": "CHEMO INNOVATION",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.independent.co.uk/news/world/americas/crime/cyber-crime-spotswood-new-jersey-tax-b3102453.html"
+   "source_url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/"
   },
   {
-   "region": "Middle East",
-   "headline": "GAZA'S NEWBORN **CONJOINED TWINS NEED URGENT EVACUATION** TO UNDERGO **LIFE-SAVING SURGERY**",
-   "caption": "Newborn conjoined twins in Gaza need urgent medical evacuation for complex separation surgery. Local hospitals lack the vital equipment required to save them.",
-   "scene_prompt": "A poignant photorealistic 4:5 medical editorial photo inside a hospital neonatal ward, focusing softly on an incubator under monitoring equipment in low warm lighting.",
-   "badge": "MEDICAL CRISIS",
+   "region": "Cybersecurity",
+   "headline": "NEW ZEALAND URGES CITIZENS TO **STOCK UP ON CASH** AMID SEVERE CYBERATTACKS",
+   "caption": "Officials warned digital banking networks could crash during major cyberattacks. Citizens were urged to keep cash and emergency supplies for three days.",
+   "scene_prompt": "A high-contrast 4:5 photo showing an automated teller machine screen with a service disruption notice as a person holds paper banknotes.",
+   "badge": "CYBER WARNING",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss"
+   "source_url": "https://www.independent.co.uk/news/world/australasia/new-zealand-cyberattacks-essentials-nema-emergency-b3103528.html"
   },
   {
-   "region": "Brazil",
-   "headline": "LEGENDARY INDIGENOUS AMAZON CHIEF **RAONI METUKTIRE DIES** AT THE AGE OF **NINETY-FOUR**",
-   "caption": "Chief Raoni Metuktire, the iconic Brazilian Indigenous leader and rainforest defender, passed away at age 94. He championed Amazon conservation across the world.",
-   "scene_prompt": "A powerful photorealistic 4:5 portrait angle of lush Amazonian rainforest canopy with sunlight piercing through dense green trees into a calm river below.",
-   "badge": "LEGACY PAID",
+   "region": "Space Science",
+   "headline": "EUROPE'S HERA SPACECRAFT CAPTURES CLOSE-UP PHOTOS OF **TWIN ASTEROIDS** IN SPACE",
+   "caption": "The Hera spacecraft captured images of the Didymos asteroid and its moonlet Dimorphos. The photos show the two space rocks orbiting less than one mile apart.",
+   "scene_prompt": "A detailed photorealistic 4:5 space photography rendering of two rocky asteroids floating close together against the pitch-black backdrop of deep space.",
+   "badge": "HERA FLYBY",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026"
   },
   {
-   "region": "Astronomy",
-   "headline": "ASTRONOMERS DISCOVER TWO **SUPERMASSIVE BLACK HOLES** LOCKED IN A **RECORD-BREAKING EMBRACE**",
-   "caption": "NASA's Chandra space telescope detected two supermassive black holes separated by 570 light-years. The record cosmic pair sits 12 billion light-years from Earth.",
-   "scene_prompt": "A stunning photorealistic 4:5 astronomical illustration depicting two supermassive black holes swirling close together with intense accretion disks in deep space.",
-   "badge": "COSMIC DISCOVERY",
+   "region": "Human Interest",
+   "headline": "A VIRAL CONTENT CREATOR GIFTS A STRUGGLING MOTHER A **NEW CAR AND RENT**",
+   "caption": "A viral creator surprised a struggling Tennessee mother after she passed a kindness test. He gifted her a new vehicle, cash, and a full year of paid rent.",
+   "scene_prompt": "An emotional 4:5 outdoor portrait of a mother holding car keys with tears of joy beside a new vehicle on a suburban street.",
+   "badge": "KINDNESS GIFT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace"
+   "source_url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/"
   },
   {
-   "region": "New York",
-   "headline": "TWO PLANES **COLLIDE ON A NEW YORK RUNWAY** AND FORCE **HUNDREDS OF PASSENGERS** OFF",
-   "caption": "A Boeing Dreamliner clipped the tail of a Delta jet on the tarmac at JFK Airport. Three people suffered minor injuries while 310 passengers were evacuated safely.",
-   "scene_prompt": "A cinematic photorealistic 4:5 night scene at an airport tarmac, showing emergency vehicle lights casting blue and red reflections near commercial airliner tails.",
-   "badge": "AIRPORT MISHAP",
+   "region": "Wildlife Discovery",
+   "headline": "SCIENTISTS DISCOVER THE FIRST NEW **US LAND MAMMAL** SPECIES IN EIGHT DECADES",
+   "caption": "Researchers identified a novel shrew species living in the Colorado mountains. The discovery marks the first new US land mammal species found in eighty years.",
+   "scene_prompt": "A detailed 4:5 macro photograph of a tiny, rare shrew scurrying across mossy alpine rocks in the Rocky Mountains.",
+   "badge": "SPECIES DISCOVERY",
    "photo": null,
    "source_post": null,
-   "source_url": "https://nypost.com/2026/12/15/us-news/hear-jfk-plane-collision-audio-moments-after-787-dreamliner-clips-tail-of-smaller-delta-jet/"
-  },
-  {
-   "region": "Global Economy",
-   "headline": "THE UNITED STATES AND INDIA **SEAL A FIVE HUNDRED BILLION DOLLAR TRADE DEAL**",
-   "caption": "Donald Trump announced an interim trade deal with India during the Miami G20 summit. The landmark deal targets 500 billion dollars in trade and Boeing aircraft buys.",
-   "scene_prompt": "A sleek photorealistic 4:5 editorial photo showing international trade flags waving outside a modern glass convention center bathed in warm Miami evening light.",
-   "badge": "$500B DEAL",
-   "photo": null,
-   "source_post": 1,
-   "source_url": ""
+   "source_url": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html"
   }
  ],
- "date": "2026-12-15",
- "caption": "Your 24-Hour World News Brief:\n\nA four-month-old baby girl was mauled to death by a free-roaming pet raccoon at a Florida daycare. Authorities arrested a sheriff deputy and his wife.\n\nRussia and Ukraine began exchanging one thousand captured soldiers across the Belarus border on Tuesday. The massive swap brings 500 troops home to each nation.\n\nSouth Africa's apex court struck down a flawed rape law concerning consent in a landmark ruling. The decision ensures sexual assault survivors receive justice.\n\nNinety-eight-year-old Bill Kober claimed an inaugural Guinness World Record by completing push-ups. Cheering fans made it difficult for him to hear the count.\n\nCyber-thieves intercepted a three-million-dollar municipal funds transfer in Spotswood, New Jersey. Residents now face extra annual property taxes for seven years.\n\nNewborn conjoined twins in Gaza need urgent medical evacuation for complex separation surgery. Local hospitals lack the vital equipment required to save them.\n\nChief Raoni Metuktire, the iconic Brazilian Indigenous leader and rainforest defender, passed away at age 94. He championed Amazon conservation across the world.\n\nNASA's Chandra space telescope detected two supermassive black holes separated by 570 light-years. The record cosmic pair sits 12 billion light-years from Earth.\n\nA Boeing Dreamliner clipped the tail of a Delta jet on the tarmac at JFK Airport. Three people suffered minor injuries while 310 passengers were evacuated safely.\n\nDonald Trump announced an interim trade deal with India during the Miami G20 summit. The landmark deal targets 500 billion dollars in trade and Boeing aircraft buys.\n\nWhich of today's major headlines surprised or impacted you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-16",
+ "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nA prosecutor charged agent Jesus Ochoa with murder after the fatal shooting of Alex Pretti. The charges carry up to forty years in prison.\n\nFourteen year old cancer survivor Jude Baker donated his wish to provide essential items for unhoused people. His selfless act helped over three hundred people.\n\nA missile attack struck Kyiv on Tuesday evening as hundreds of wartime prisoners were swapped. Seven people were killed and ten others suffered injuries.\n\nAn Australian motorist stopped after a mother dingo frantically flagged down his vehicle in the desert. He followed the animal and dug out her trapped pup.\n\nThe government confirmed it will replace the BBC licence fee with a universal flat rate charge. Every UK household must pay one hundred fifty pounds annually.\n\nResearchers engineered a tobacco plant to produce the vital cancer drug paclitaxel. The breakthrough could expand global access to life saving treatments.\n\nOfficials warned digital banking networks could crash during major cyberattacks. Citizens were urged to keep cash and emergency supplies for three days.\n\nThe Hera spacecraft captured images of the Didymos asteroid and its moonlet Dimorphos. The photos show the two space rocks orbiting less than one mile apart.\n\nA viral creator surprised a struggling Tennessee mother after she passed a kindness test. He gifted her a new vehicle, cash, and a full year of paid rent.\n\nResearchers identified a novel shrew species living in the Colorado mountains. The discovery marks the first new US land mammal species found in eighty years.\n\nWhich of today's ten stories impacted you the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
 }
