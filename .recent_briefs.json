@@ -1,30 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "stories": [
-   {
-    "topic": "Technology",
-    "headline": "Justice Department Indicts Executives Over Nvidia Smugglin",
-    "tease": "Federal prosecutors indict executives for smuggling advanced chips to China."
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Tanker Catches Fire After Striking Naval Mine",
-    "tease": "A tanker catches fire after hitting a mine near Hormuz."
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Developments Across Germany and Space Exploration",
-    "tease": "Saxony-Anhalt elects Germany's first far-right premier since World War Two."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Key Deadlines Approach for Defense and Government Funding",
-    "tease": "Critical funding deadlines loom across Washington and European defense talks."
-   }
-  ]
- },
- {
   "date": "2026-12-09",
   "stories": [
    {
@@ -116,6 +91,36 @@
     "topic": "What to Watch",
     "headline": "G20 Summit Opens and BP Details Strategy",
     "tease": "World leaders gather as major economic plans loom."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "stories": [
+   {
+    "topic": "Global Trade",
+    "headline": "Trump Signs Sweeping Trade Pacts with India and Vietnam",
+    "tease": "Trump secures multibillion-dollar Asian trade deals at Florida summit"
+   },
+   {
+    "topic": "Diplomacy",
+    "headline": "Trump Remarks Highlight Strained Atmosphere at G20 Banquet",
+    "tease": "Frank banquet remarks expose personal friction among summit leaders"
+   },
+   {
+    "topic": "Artificial Intelligence",
+    "headline": "Researchers Identify Bottlenecks in Physical Robotics AI E",
+    "tease": "Robotics researchers warn smart software cannot replace physical practice"
+   },
+   {
+    "topic": "Football",
+    "headline": "Atletico Madrid Stalls on New Simeone Contract Deal",
+    "tease": "Atletico Madrid shows no urgency over manager Simeone's expiring contract"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "High-Stakes Bilateral Talks and Rate Decisions Loom",
+    "tease": "Crucial diplomatic meetings and economic decisions ahead this week"
    }
   ]
  }
