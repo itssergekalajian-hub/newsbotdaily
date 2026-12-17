@@ -1,30 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "stories": [
-   {
-    "topic": "Military Drone Race",
-    "headline": "China Unveils Rapid Mass Production Drones",
-    "tease": "China introduces new mass production attack drones rolling out every fifteen minutes."
-   },
-   {
-    "topic": "United States",
-    "headline": "Justices Skeptical Over Third-Country Deportations",
-    "tease": "Supreme Court justices question Trump administration policy on deportations to third countries."
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Federal Reserve Hikes and Middle East Turmoil",
-    "tease": "Central bank rate hikes, Israeli coalition deals, and Gulf missile strikes."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Upcoming Inflation Data and Federal Spending Deadlines",
-    "tease": "Inflation data and spending package votes headline the week ahead."
-   }
-  ]
- },
- {
   "date": "2026-12-12",
   "stories": [
    {
@@ -116,6 +91,46 @@
     "topic": "What to Watch",
     "headline": "Zelensky Talks and G20 Fallouts Loom",
     "tease": "High stakes bilateral negotiations and contracts face deadlines"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "stories": [
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Deadly Kyiv Strikes Shadow Landmark Prisoner Exchange",
+    "tease": "Deadly Russian missile strikes hit Kyiv during a historic prisoner swap"
+   },
+   {
+    "topic": "United States",
+    "headline": "Supreme Court Agrees to Hear Trump Defamation Appeal",
+    "tease": "The Supreme Court agrees to hear Donald Trump's defamation appeal"
+   },
+   {
+    "topic": "Markets",
+    "headline": "British Inflation Holds Steady as Oil Prices Rebound",
+    "tease": "British inflation pauses as global oil prices rebound on shipping tensions"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Four States Sue Tech Giants Over Frontier AI Risks",
+    "tease": "Four American states sue leading tech firms over advanced artificial intelligence"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Trade Deals and Diplomatic Moves Across the Globe",
+    "tease": "Key global developments from European trade to regional diplomacy"
+   },
+   {
+    "topic": "Wildlife",
+    "headline": "Millions of Monarch Butterflies Complete Journey to Mexico",
+    "tease": "Millions of migrating monarch butterflies complete their epic journey to Mexico"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Upcoming Central Bank Rulings and High Profile Hearings",
+    "tease": "Crucial central bank decisions and high stakes testimony arrive tomorrow"
    }
   ]
  }
