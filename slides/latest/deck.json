@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage featuring a dramatic Earth horizon background in dark space. Layered in front are three chest-up figures: a concerned protestor carrying a poster portrait, a tired young Ukrainian paramedic in gear, and a smiling teenage boy holding a care package. A sleek space probe observing a dual asteroid in orbit floats above them in a cohesive, cinematic vertical 4:5 composition. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's ten stories impacted you the most?",
+ "cover_scene_prompt": "A cinematic vertical 4:5 editorial collage featuring a dramatic Earth horizon background in deep space glow. In the foreground, three expressive chest-up people—a brave firefighter in protective gear, a scientist looking up with awe, and a relief worker—stand united, alongside a metallic asteroid containment capsule glowing with blue light. Clean photorealistic lighting with rich atmospheric contrast, no text, logos, or watermarks.",
+ "comment_question": "Which of these major global developments hit closest to home for you today?",
  "slides": [
   {
-   "region": "US Policy",
-   "headline": "A BORDER PATROL AGENT FACES **SECOND DEGREE MURDER** CHARGES FOR SHOOTING ALEX PRETTI",
-   "caption": "A prosecutor charged agent Jesus Ochoa with murder after the fatal shooting of Alex Pretti. The charges carry up to forty years in prison.",
-   "scene_prompt": "A dramatic photorealistic 4:5 editorial photo of protesters holding portraits outside a courthouse during a chilly winter morning demonstration.",
-   "badge": "MURDER CHARGES",
-   "photo": 5,
-   "source_post": 5,
-   "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGhKN0paWGhWOUR1Y0dkdW9QT3h3SUpwMVdfbENTVmF2SzNYWm5GckhJQk5FeW5HekN0RklqN3hNR1FjdUVQeHlnN084WTc3OWhkb2tnZ0Y2cXlCYVVfUlNPc1ZBMndTREtSTXRSOTJydjlwSGJNVWJCajl4OTdtVW9idzA2NzE2X2UwdENud3dWcm9LdktiY0xVN1BrdUJ3ZFpWNS1uT2dmWU9vRHc5SHRDLUdadll4MnBDbm10WDB6T0ZybUpMYg?oc=5"
-  },
-  {
-   "region": "Inspiration",
-   "headline": "TEEN CANCER SURVIVOR GIVES AWAY HIS **MAKE A WISH** TO FEED THE UNHOUSED",
-   "caption": "Fourteen year old cancer survivor Jude Baker donated his wish to provide essential items for unhoused people. His selfless act helped over three hundred people.",
-   "scene_prompt": "A heartwarming 4:5 editorial photograph of a teenage boy smiling alongside volunteers handing out warm clothes and meals to unhoused community members.",
-   "badge": "300 PEOPLE HELPED",
+   "region": "Rescue Miracles",
+   "headline": "FIRST RESPONDERS **RESCUE DRIVERS FROM A TUNNEL PILEUP** SECONDS BEFORE A MASSIVE FIREBALL",
+   "caption": "Rescuers led drivers out of a fifteen car pileup inside a Nevada tunnel. Nine people escaped with minor injuries moments before a fireball destroyed it.",
+   "scene_prompt": "A photorealistic 4:5 editorial scene inside a smoky highway road tunnel, showing emergency responders bravely guiding shocked drivers away from crashed vehicles just before flames erupt.",
+   "badge": "15 CARS SAVED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/"
+   "source_url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/"
   },
   {
-   "region": "Conflict",
-   "headline": "RUSSIAN MISSILE STRIKES KILL SEVEN IN KYIV DURING A **MASSIVE PRISONER EXCHANGE**",
-   "caption": "A missile attack struck Kyiv on Tuesday evening as hundreds of wartime prisoners were swapped. Seven people were killed and ten others suffered injuries.",
-   "scene_prompt": "A photorealistic 4:5 night editorial visual showing emergency responders wheeling a covered stretcher past damaged buildings in Kyiv.",
-   "badge": "KYIV STRIKES",
-   "photo": 7,
-   "source_post": 7,
-   "source_url": "https://www.nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830"
-  },
-  {
-   "region": "Animal Rescue",
-   "headline": "A MOTHER DINGO FLAGS DOWN A DRIVER TO SAVE HER **PUP BURIED ALIVE**",
-   "caption": "An Australian motorist stopped after a mother dingo frantically flagged down his vehicle in the desert. He followed the animal and dug out her trapped pup.",
-   "scene_prompt": "A striking 4:5 realistic wildlife photography scene in the sunlit Australian outback showing a mother dingo standing beside her tiny rescued pup.",
-   "badge": "DESERT RESCUE",
+   "region": "Global Conflict",
+   "headline": "AN ISRAELI ARTILLERY STRIKE **KILLS FOUR NEPALESE PEACEKEEPERS** AT A UNITED NATIONS POST",
+   "caption": "Israeli artillery hit a United Nations facility in southern Syria on Wednesday. Four Nepalese peacekeepers died in the blast, raising international alarm.",
+   "scene_prompt": "A photorealistic 4:5 emergency editorial shot of damaged United Nations peacekeeping headquarters in the Golan Heights with blue helmets resting near concrete debris under a heavy sky.",
+   "badge": "4 CASUALTIES",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/"
+   "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "UK Tax & Economy",
-   "headline": "BRITAIN PLANS A NEW **UNIVERSAL HOUSEHOLD TAX** TO FUND THE BBC NETWORK",
-   "caption": "The government confirmed it will replace the BBC licence fee with a universal flat rate charge. Every UK household must pay one hundred fifty pounds annually.",
-   "scene_prompt": "An editorial 4:5 photograph showing a cozy British living room television displaying broadcasting equipment set against London skyline imagery.",
-   "badge": "£150 FEE",
+   "region": "Space Breakthroughs",
+   "headline": "NASA DISCOVERS CRITICAL **BUILDING BLOCKS OF LIFE** INSIDE ASTEROID SAMPLES RETURNED TO EARTH",
+   "caption": "NASA scientists found organic phosphoesters in dust returned from asteroid Bennu. The discovery proves key DNA building blocks can form naturally in space.",
+   "scene_prompt": "A photorealistic 4:5 laboratory scene showing a scientist in cleanroom gear examining glowing microscopic asteroid dust samples returned by NASA inside a pristine glass chamber.",
+   "badge": "DNA DISCOVERY",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dailymail.com/news/article-16372829/BBC-tax-household-Burnham-confirms-150-charge.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   "source_url": ""
   },
   {
-   "region": "Medical Science",
-   "headline": "SCIENTISTS REENGINEER TOBACCO PLANTS TO PRODUCE A **CRITICAL CHEMOTHERAPY DRUG**",
-   "caption": "Researchers engineered a tobacco plant to produce the vital cancer drug paclitaxel. The breakthrough could expand global access to life saving treatments.",
-   "scene_prompt": "A crisp 4:5 laboratory photography shot of glowing green plant leaves under sterile scientific lights inside a modern biotechnology facility.",
-   "badge": "CHEMO INNOVATION",
+   "region": "Tech & Privacy",
+   "headline": "GOOGLE AGREES TO **PAY ONE BILLION DOLLARS** OVER UNSANCTIONED AI USE IN SCHOOLS",
+   "caption": "Google agreed to a one billion dollar settlement over AI usage in classrooms. The FTC deal lets schools opt out of AI features to protect student data.",
+   "scene_prompt": "A photorealistic 4:5 portrait of a modern empty classroom with tablet devices on wooden desks showing glowing opt-out privacy icons, bathed in warm afternoon sunlight.",
+   "badge": "$1B SETTLEMENT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/"
+   "source_url": ""
   },
   {
-   "region": "Cybersecurity",
-   "headline": "NEW ZEALAND URGES CITIZENS TO **STOCK UP ON CASH** AMID SEVERE CYBERATTACKS",
-   "caption": "Officials warned digital banking networks could crash during major cyberattacks. Citizens were urged to keep cash and emergency supplies for three days.",
-   "scene_prompt": "A high-contrast 4:5 photo showing an automated teller machine screen with a service disruption notice as a person holds paper banknotes.",
-   "badge": "CYBER WARNING",
+   "region": "AI & Law",
+   "headline": "FOUR STATES SUE MAJOR TECH COMPANIES TO **HALT HIGH RISK AI** DEVELOPMENT",
+   "caption": "Four states filed a lawsuit targeting OpenAI and Anthropic over safety risks. Prosecutors demand a complete halt on advanced AI models lacking safeguards.",
+   "scene_prompt": "A photorealistic 4:5 shot of attorney generals standing outside a high-rise technology headquarters building holding legal filings, with high-tech reflective glass behind them.",
+   "badge": "LEGAL HALT",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.independent.co.uk/news/world/australasia/new-zealand-cyberattacks-essentials-nema-emergency-b3103528.html"
+   "source_post": 8,
+   "source_url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/"
   },
   {
-   "region": "Space Science",
-   "headline": "EUROPE'S HERA SPACECRAFT CAPTURES CLOSE-UP PHOTOS OF **TWIN ASTEROIDS** IN SPACE",
-   "caption": "The Hera spacecraft captured images of the Didymos asteroid and its moonlet Dimorphos. The photos show the two space rocks orbiting less than one mile apart.",
-   "scene_prompt": "A detailed photorealistic 4:5 space photography rendering of two rocky asteroids floating close together against the pitch-black backdrop of deep space.",
-   "badge": "HERA FLYBY",
+   "region": "Hostage Rescues",
+   "headline": "MALIAN SOLDIERS **RESCUE EIGHTEEN CHINESE WORKERS** ABDUCTED FROM MINES BY ARMED GROUPS",
+   "caption": "Malian armed forces freed eighteen Chinese nationals kidnapped from mining sites. All victims were safely recovered following a targeted military raid in Mali.",
+   "scene_prompt": "A photorealistic 4:5 editorial scene in a dry African landscape where uniformed rescue soldiers safely escort relieved civilian mining workers into military vehicles.",
+   "badge": "18 FREED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026"
+   "source_url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss"
   },
   {
-   "region": "Human Interest",
-   "headline": "A VIRAL CONTENT CREATOR GIFTS A STRUGGLING MOTHER A **NEW CAR AND RENT**",
-   "caption": "A viral creator surprised a struggling Tennessee mother after she passed a kindness test. He gifted her a new vehicle, cash, and a full year of paid rent.",
-   "scene_prompt": "An emotional 4:5 outdoor portrait of a mother holding car keys with tears of joy beside a new vehicle on a suburban street.",
-   "badge": "KINDNESS GIFT",
+   "region": "Health Warnings",
+   "headline": "FIVE PEOPLE DIE IN KENYA AFTER **EATING HIPPO MEAT** CONTAMINATED WITH ANTHRAX",
+   "caption": "Five people died and dozens were hospitalized after consuming tainted hippo meat. Health officials warned that up to one thousand residents face potential exposure.",
+   "scene_prompt": "A photorealistic 4:5 medical response image showing Kenyan health officials in protective hazmat suits establishing a quarantine perimeter near a riverbank.",
+   "badge": "HEALTH ALERT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/"
+   "source_url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/"
   },
   {
-   "region": "Wildlife Discovery",
-   "headline": "SCIENTISTS DISCOVER THE FIRST NEW **US LAND MAMMAL** SPECIES IN EIGHT DECADES",
-   "caption": "Researchers identified a novel shrew species living in the Colorado mountains. The discovery marks the first new US land mammal species found in eighty years.",
-   "scene_prompt": "A detailed 4:5 macro photograph of a tiny, rare shrew scurrying across mossy alpine rocks in the Rocky Mountains.",
-   "badge": "SPECIES DISCOVERY",
+   "region": "Medical Progress",
+   "headline": "CHILDHOOD FOOD ALLERGIES DROP BY ONE THIRD FOLLOWING **NEW INFANT FEEDING GUIDELINES**",
+   "caption": "Australian childhood food allergy rates fell by one third over a decade. Health authorities credit early introduction of peanuts and eggs to infants.",
+   "scene_prompt": "A heartwarming photorealistic 4:5 portrait of a smiling mother feeding a happy baby girl in a bright kitchen, with fresh natural food items on the counter.",
+   "badge": "33% DROP",
    "photo": null,
    "source_post": null,
-   "source_url": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html"
+   "source_url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/"
+  },
+  {
+   "region": "Global Policy",
+   "headline": "UKRAINE TIGHTENS MILITARY DEFERMENTS AS **TENS OF THOUSANDS LOSE EXEMPTIONS**",
+   "caption": "Ukraine narrowed exemption rules for workers at designated critical companies. Tens of thousands of employees will lose deferments as mobilization expands.",
+   "scene_prompt": "A photorealistic 4:5 editorial photo showing industrial plant workers looking over updated official government mobilization documents inside a factory setting.",
+   "badge": "POLICY SHIFT",
+   "photo": null,
+   "source_post": 12,
+   "source_url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Wild Incidents",
+   "headline": "A PASSENGER FLIGHT DIVERTS TO ALASKA AFTER **A COUPLE LOCKS THEMSELVES IN** THE BATHROOM",
+   "caption": "A Seoul-bound Delta flight diverted to Anchorage during a transpacific trip. Crew members took action after a couple locked themselves inside a lavatory.",
+   "scene_prompt": "A photorealistic 4:5 exterior view of a commercial passenger jet parked on an icy tarmac in Anchorage, Alaska, framed against snowy mountains at dusk.",
+   "badge": "FLIGHT DIVERTED",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://nypost.com/2026/12/16/us-news/delta-flight-bound-for-seoul-diverted-to-anchorage-after-couple-locked-themselves-in-bathroom-reports/"
   }
  ],
- "date": "2026-12-16",
- "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nA prosecutor charged agent Jesus Ochoa with murder after the fatal shooting of Alex Pretti. The charges carry up to forty years in prison.\n\nFourteen year old cancer survivor Jude Baker donated his wish to provide essential items for unhoused people. His selfless act helped over three hundred people.\n\nA missile attack struck Kyiv on Tuesday evening as hundreds of wartime prisoners were swapped. Seven people were killed and ten others suffered injuries.\n\nAn Australian motorist stopped after a mother dingo frantically flagged down his vehicle in the desert. He followed the animal and dug out her trapped pup.\n\nThe government confirmed it will replace the BBC licence fee with a universal flat rate charge. Every UK household must pay one hundred fifty pounds annually.\n\nResearchers engineered a tobacco plant to produce the vital cancer drug paclitaxel. The breakthrough could expand global access to life saving treatments.\n\nOfficials warned digital banking networks could crash during major cyberattacks. Citizens were urged to keep cash and emergency supplies for three days.\n\nThe Hera spacecraft captured images of the Didymos asteroid and its moonlet Dimorphos. The photos show the two space rocks orbiting less than one mile apart.\n\nA viral creator surprised a struggling Tennessee mother after she passed a kindness test. He gifted her a new vehicle, cash, and a full year of paid rent.\n\nResearchers identified a novel shrew species living in the Colorado mountains. The discovery marks the first new US land mammal species found in eighty years.\n\nWhich of today's ten stories impacted you the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
+ "date": "2026-12-17",
+ "caption": "Today's Global News: A 24-Hour Brief\n\nRescuers led drivers out of a fifteen car pileup inside a Nevada tunnel. Nine people escaped with minor injuries moments before a fireball destroyed it.\n\nIsraeli artillery hit a United Nations facility in southern Syria on Wednesday. Four Nepalese peacekeepers died in the blast, raising international alarm.\n\nNASA scientists found organic phosphoesters in dust returned from asteroid Bennu. The discovery proves key DNA building blocks can form naturally in space.\n\nGoogle agreed to a one billion dollar settlement over AI usage in classrooms. The FTC deal lets schools opt out of AI features to protect student data.\n\nFour states filed a lawsuit targeting OpenAI and Anthropic over safety risks. Prosecutors demand a complete halt on advanced AI models lacking safeguards.\n\nMalian armed forces freed eighteen Chinese nationals kidnapped from mining sites. All victims were safely recovered following a targeted military raid in Mali.\n\nFive people died and dozens were hospitalized after consuming tainted hippo meat. Health officials warned that up to one thousand residents face potential exposure.\n\nAustralian childhood food allergy rates fell by one third over a decade. Health authorities credit early introduction of peanuts and eggs to infants.\n\nUkraine narrowed exemption rules for workers at designated critical companies. Tens of thousands of employees will lose deferments as mobilization expands.\n\nA Seoul-bound Delta flight diverted to Anchorage during a transpacific trip. Crew members took action after a couple locked themselves inside a lavatory.\n\nWhich of these major global developments hit closest to home for you today?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
 }
