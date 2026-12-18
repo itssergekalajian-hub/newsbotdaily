@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "stories": [
-   {
-    "topic": "Europe",
-    "headline": "Massive Explosions Devastate Serbian Arms Factory",
-    "tease": "Serbian authorities investigate potential sabotage after deadly factory blasts injure hundreds"
-   },
-   {
-    "topic": "United States",
-    "headline": "Gunman Attacks Milwaukee Islamic Center",
-    "tease": "Police confirm a targeted deadly shooting at a Milwaukee Islamic center"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Congress Slipped Copyright Powers Into Funding Package",
-    "tease": "Lawmakers grant the White House sweeping power over copyright policy"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Airline Cyber Breaches Impact Half Million Passengers",
-    "tease": "Major budget airlines suffer large data breaches via payment provider"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Belgian Coalition Collapses Over Deep Budget Impasse",
-    "tease": "Belgium's government falls after months of bitter budget deadlock"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Trump and Xi Prepare for Miami G20 Talks",
-    "tease": "World leaders prepare for critical trade talks in Miami"
-   }
-  ]
- },
- {
   "date": "2026-12-13",
   "stories": [
    {
@@ -131,6 +96,46 @@
     "topic": "What to Watch",
     "headline": "Upcoming Central Bank Rulings and High Profile Hearings",
     "tease": "Crucial central bank decisions and high stakes testimony arrive tomorrow"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "stories": [
+   {
+    "topic": "United States",
+    "headline": "Congress Overrides Trump Veto on Epstein Files",
+    "tease": "Congress defies Trump by overwhelmingly overriding his Epstein files veto"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Lutnick Grilled Over Smuggled Nvidia Chips",
+    "tease": "Commerce Secretary faces fierce Senate grilling over smuggled microchips"
+   },
+   {
+    "topic": "Global Energy",
+    "headline": "ECB Hikes Rates Amid Iran Conflict",
+    "tease": "European Central Bank raises rates as Middle East turmoil drives inflation"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Sahel Ties Spark US Sanctions Warning",
+    "tease": "Washington threatens sanctions as African nations partner with Tehran"
+   },
+   {
+    "topic": "Europe",
+    "headline": "European Union Fines TikTok Two Billion",
+    "tease": "Regulators hit TikTok with record fine over addictive app features"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs From Ukraine to G20",
+    "tease": "Snapshots of developing stories from around the globe"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Legal Battles and Asian Rate Decisions Loom",
+    "tease": "Upcoming central bank decisions and indictments set to drive next week"
    }
   ]
  }
