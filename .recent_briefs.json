@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "stories": [
-   {
-    "topic": "United States",
-    "headline": "Trump Rules Out Military Strike on Cuba",
-    "tease": "Donald Trump dismisses immediate military intervention against Cuba."
-   },
-   {
-    "topic": "Europe",
-    "headline": "Iran Linked Group Tied to Attacks Across Europe",
-    "tease": "European investigators trace rising sabotage campaigns to Iranian proxies."
-   },
-   {
-    "topic": "Markets",
-    "headline": "BP Prepares Strategy Reveal Following Windfall",
-    "tease": "BP faces intense pressure to outline massive cash deployment."
-   },
-   {
-    "topic": "US Politics",
-    "headline": "Republicans Sweep Decisive Louisiana Runoff Elections",
-    "tease": "Republicans secure both contested seats in Louisiana runoff."
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Updates on Factory Blast Inquiry and Aviation",
-    "tease": "A rapid look at developments around the globe."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "G20 Summit Opens and BP Details Strategy",
-    "tease": "World leaders gather as major economic plans loom."
-   }
-  ]
- },
- {
   "date": "2026-12-15",
   "stories": [
    {
@@ -136,6 +101,56 @@
     "topic": "What to Watch",
     "headline": "Legal Battles and Asian Rate Decisions Loom",
     "tease": "Upcoming central bank decisions and indictments set to drive next week"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "stories": [
+   {
+    "topic": "Europe",
+    "headline": "German States Move Toward Banning AfD",
+    "tease": "German states approve historic commission examining a ban on far-right AfD"
+   },
+   {
+    "topic": "United States",
+    "headline": "Congress Passes Sweeping Trillion-Dollar Farm Bill",
+    "tease": "Senate approves sweeping one point four trillion dollar farm bill"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Lutnick Clashes With Lawmakers Over Nvidia",
+    "tease": "Commerce Secretary Lutnick faces fierce Senate interrogation over Nvidia chips"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Artificial Intelligence Demand Drives Heavy Import Costs",
+    "tease": "Surging AI hardware demand accelerates critical United States import costs"
+   },
+   {
+    "topic": "Cybersecurity",
+    "headline": "Healthcare Outage Paralyzes Medical Practices Nationwide",
+    "tease": "Massive healthcare network outage shuts down sixty-five thousand providers"
+   },
+   {
+    "topic": "Caucasus",
+    "headline": "Azerbaijan Hosts High-Level Moscow Talks",
+    "tease": "Azerbaijani President Aliyev hosts Russian Deputy Prime Minister Overchuk"
+   },
+   {
+    "topic": "Football",
+    "headline": "Endrick Seeks Exit From Real Madrid",
+    "tease": "And finally tonight, Brazilian prodigy Endrick seeks Real Madrid departure"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "California Bans Engineered Stone Over Silicosis",
+    "tease": "California bans engineered stone over deadly lung disease risks"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Presidential Signature on Farm Bill Ahead",
+    "tease": "Key policy votes and file releases to watch next week"
    }
   ]
  }
