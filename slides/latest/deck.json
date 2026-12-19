@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon behind two or three expressive chest-up people, plus a glowing high-tech AI microchip and protective medical headwear as visual props. Layer the subjects into one cohesive, cinematic vertical 4:5 composition; do not use split landscape boxes. No text, letters, logos, or watermarks.",
- "comment_question": "Which of today's global stories impacts your world the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon glowing in deep twilight behind three expressive chest-up figures including a relieved exonerated man looking toward the sky, an earnest Latin American conservation biologist, and a focused courtroom attendee, framed alongside a sleek hydrodynamic underwater drone gliding through sunlit ocean currents. Layered seamlessly into one cinematic vertical 4:5 composition without split boxes, text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's stories impacted you the most?",
  "slides": [
   {
-   "region": "US Governance",
-   "headline": "US CONGRESS **OVERRIDES PRESIDENTIAL VETO** TO FORCE THE RELEASE OF EPSTEIN FILES",
-   "caption": "Lawmakers voted to override the presidential veto on the Epstein files bill. The historic decision forces the government to release secret records.",
-   "scene_prompt": "A dramatic wide shot inside the United States Capitol chamber, showing lawmakers engaged in a pivotal historic vote under warm ambient lighting. Photorealistic 4:5 composition.",
-   "badge": "VETO OVERRIDDEN",
-   "photo": null,
-   "source_post": 19,
-   "source_url": "https://thehill.com/homenews/administration/6289350-shapiro-slams-trump-veto/"
+   "region": "United States",
+   "headline": "**LUIGI MANGIONE IS SENTENCED** TO THIRTY-FIVE YEARS FOR KILLING A **HEALTHCARE EXECUTIVE**",
+   "caption": "Luigi Mangione received over 35 years in prison after pleading guilty to killing Brian Thompson. The 2024 attack sparked national debate over US healthcare.",
+   "scene_prompt": "A tense courtroom interior showing a young man in a dark tailored suit and light open-collar shirt sitting beside his defense team, with an emotional gallery visible in the softly blurred background under warm institutional lighting. Photorealistic 4:5 editorial style without text.",
+   "badge": "35 YEARS",
+   "photo": 13,
+   "source_post": 13,
+   "source_url": "https://timesofindia.indiatimes.com/world/us/luigi-mangione-gets-over-35-years-in-prison-for-killing-unitedhealthcare-ceo-thompson/articleshow/136863620.cms"
   },
   {
-   "region": "Human Interest",
-   "headline": "THREE INMATES **HEROICALLY RESCUE FAMILY** FROM RAGING FIRE ON THEIR WAY TO WORK",
-   "caption": "Three Kentucky inmates rushed into a burning house while traveling to work. Their courageous actions saved an elderly woman and young children from flames.",
-   "scene_prompt": "A heroically lit photorealistic scene of three brave men standing outside a smoke-filled residential home at dawn, wearing work clothes with firefighters in the background. Cinematic 4:5 vertical portrait.",
-   "badge": "HEROIC RESCUE",
+   "region": "United States",
+   "headline": "AN OKLAHOMA JUDGE ORDERS **DEATH ROW INMATE** RICHARD GLOSSIP **FREED AFTER THIRTY YEARS**",
+   "caption": "An Oklahoma judge ruled that Richard Glossip can walk free after decades on death row. Glossip had previously faced nine separate execution dates.",
+   "scene_prompt": "An older man with graying hair embracing his tearful legal advocates inside a courthouse corridor, sunlight streaming through tall windows onto his plain civilian attire. Photorealistic 4:5 editorial style without text.",
+   "badge": "EXONERATED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://nypost.com/2026/12/17/us-news/3-kentucky-inmates-rush-to-save-children-elderly-woman-from-house-fire/"
+   "source_url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Human Rights",
-   "headline": "OCCUPATION COURT SENTENCES **ELDERLY UKRAINIAN WOMAN** TO THIRTEEN YEARS IN PRISON",
-   "caption": "A Russian occupation court sentenced a 74-year-old resident of Berdiansk to prison. She was convicted over allegations that she donated money to Ukraine's military.",
-   "scene_prompt": "A somber, emotional photorealistic 4:5 portrait of a 74-year-old Eastern European woman sitting solemnly in a stark, cold courtroom enclosure with a reflective expression.",
-   "badge": "13-YEAR SENTENCE",
+   "region": "Americas",
+   "headline": "SEVEN CHILEAN WORKERS RECEIVE **LENGTHY PRISON TERMS** FOR IGNITING **DEADLY WILDFIRES**",
+   "caption": "Seven firefighters and forestry workers were sentenced to up to 38 years in prison for arson. Their deliberate blazes killed 138 people in 2024.",
+   "scene_prompt": "A courtroom view in Chile showing security officers flanking several convicted defendants seated in a judicial chamber, with grief-stricken family members looking on from wooden benches. Photorealistic 4:5 editorial style without text.",
+   "badge": "GUILTY VERDICT",
    "photo": null,
-   "source_post": 4,
-   "source_url": ""
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Global Health",
-   "headline": "DEADLY EBOLA OUTBREAK **THREATENS CONGO MEGACITY** AS CONTAINMENT EFFORTS STRUGGLE",
-   "caption": "An Ebola outbreak in Congo is approaching a major metropolitan area. Health officials warn the dense city faces severe risks of rapid transmission.",
-   "scene_prompt": "A powerful editorial photo of medical responders in full protective hazmat suits working along a dusty road in the Democratic Republic of Congo under heavy gray skies. Cinematic 4:5 vertical shot.",
-   "badge": "OUTBREAK ALERT",
+   "region": "California",
+   "headline": "CALIFORNIA ISSUES A **GROUNDBREAKING BAN** ON ENGINEERED STONE TO COMBAT **FATAL LUNG DISEASE**",
+   "caption": "California approved the nation's first emergency ban on engineered stone countertops. The action aims to protect fabrication workers from fatal silicosis.",
+   "scene_prompt": "A stonecutter in a heavy respirator and protective apron inspecting a freshly cut quartz slab inside an industrial fabrication workshop covered in fine mist and water runoff. Photorealistic 4:5 editorial style without text.",
+   "badge": "HISTORIC BAN",
+   "photo": null,
+   "source_post": 5,
+   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdE42ZDVpdTdxZDV6dk1Pc0NSNDYxV3QzQW9McnRTcElFOGV6VVdfNGNDVU0wWG1FQ1ROcDdjSHp1N2hxNXNjeHFUUVdWelJlVmNiZklwOFR3NkVESHY2ZXNkYWdsNUhjaHlrUFE3VHdBWHhCeUJZcU9YLVlYZG9WdVZhMUdqaDJJeExjVUZvUEdmU3RDbjB4WWRrNGc3VlNUTkZlcU9tTmxHYXNrd0FaSkpFa0dPenEwQ1NnTmh3?oc=5"
+  },
+  {
+   "region": "Canada",
+   "headline": "CANADA'S SUPREME COURT STRIKES DOWN **RANDOM TRAFFIC STOPS** CITING UNJUST **RACIAL PROFILING**",
+   "caption": "Canada's Supreme Court outlawed random police traffic stops in Quebec. Justices found the practice causes significant racial profiling against Black drivers.",
+   "scene_prompt": "A solitary vehicle parked along a quiet Canadian city street at dusk, its headlights casting long beams across damp asphalt, symbolizing legal scrutiny and civil rights. Photorealistic 4:5 editorial style without text.",
+   "badge": "CIVIL RIGHTS",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "United States",
+   "headline": "THE UNITED STATES SENATE PASSES A **SWEEPING FARM BILL** TO SAFEGUARD **CRITICAL FOOD AID**",
+   "caption": "The Senate passed a 1.4 trillion dollar farm package in an 88 to 9 vote. The legislation successfully delays scheduled cuts to federal SNAP benefits.",
+   "scene_prompt": "An everyday grocery store checkout counter stocked with fresh produce and dry pantry goods, bathed in bright morning sunlight with shoppers in the background. Photorealistic 4:5 editorial style without text.",
+   "badge": "$1.4 TRILLION",
    "photo": 9,
    "source_post": 9,
-   "source_url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+   "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5"
   },
   {
    "region": "Technology",
-   "headline": "EUROPEAN UNION **FINES TIKTOK TWO BILLION DOLLARS** OVER ADDICTIVE APP DESIGNS",
-   "caption": "European regulators issued a record two-billion-dollar fine against TikTok. The investigation found the platform deliberately used addictive design features.",
-   "scene_prompt": "A crisp, editorial photograph of a smartphone screen reflecting vibrant app interfaces, held against the backdrop of European Union flags in a modern press building. Photorealistic 4:5 ratio.",
-   "badge": "$2B PENALTY",
+   "headline": "A SUDDEN **CYBERSECURITY THREAT** FORCES MAJOR **HEALTHCARE SOFTWARE OFFLINE** FOR THOUSANDS OF PRACTICES",
+   "caption": "AdvancedMD shut down its cloud system for a second day over a security issue. The outage halted patient records and telehealth across 14,000 medical practices.",
+   "scene_prompt": "A medical reception desk in an empty clinic waiting room, displaying darkened monitors and unattended check-in clipboards under quiet fluorescent lighting. Photorealistic 4:5 editorial style without text.",
+   "badge": "SYSTEM OUTAGE",
    "photo": null,
-   "source_post": 15,
-   "source_url": "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/"
+   "source_post": 11,
+   "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
   },
   {
-   "region": "Crime & Tech",
-   "headline": "POLICE RECOVER **TWO HUNDRED MILLION DOLLARS** IN STOLEN NVIDIA AI CHIPS",
-   "caption": "California police arrested two truck drivers suspected of grand theft cargo crimes. Investigators recovered data center equipment worth two hundred million dollars.",
-   "scene_prompt": "An intense law enforcement editorial scene depicting high-tech cargo crates inside a warehouse under dramatic overhead spotlights, surrounded by investigator markings. Photorealistic 4:5 vertical composition.",
-   "badge": "$200M RECOVERY",
+   "region": "Europe",
+   "headline": "EUROPEAN NATIONS ACQUIRE **STEALTH SUBSEA DRONES** THAT MIMIC **DOLPHIN SOUNDS** TO TRACK SUBMARINES",
+   "caption": "Two European nations ordered Greyshark autonomous underwater drones for stealth missions. The craft mimic dolphin acoustics to protect crucial seabed cables.",
+   "scene_prompt": "A sleek matte-gray autonomous underwater vehicle cruising beneath clear azure ocean water, moving alongside playful dolphins in bright marine sunlight. Photorealistic 4:5 editorial style without text.",
+   "badge": "STEALTH TECH",
    "photo": 16,
    "source_post": 16,
-   "source_url": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816"
+   "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
   },
   {
-   "region": "Environment",
-   "headline": "NEW WILDLIFE RESERVE **UNITES GIANT JAGUAR HABITAT** ACROSS BRAZILIAN WETLANDS",
-   "caption": "Conservationists created a new wildlife reserve in Brazil spanning 110,000 acres. The land links an 8.6 million acre corridor protecting over 1,000 jaguars.",
-   "scene_prompt": "A majestic jaguar walking silently through lush green Brazilian wetland foliage, illuminated by golden early morning sunlight breaking through trees. Photorealistic 4:5 vertical wildlife photo.",
-   "badge": "1,000 JAGUARS",
+   "region": "Americas",
+   "headline": "COLOMBIA RELEASES NINETEEN **MASSIVE ORINOCO CROCODILES** INTO THE WILD IN A **HISTORIC CONSERVATION VICTORY**",
+   "caption": "Colombian officials released 19 adult Orinoco crocodiles back into the river. Weighing over 550 pounds each, the creatures give the endangered species new hope.",
+   "scene_prompt": "A massive adult Orinoco crocodile sliding off a sandy riverbank into the sunlit, muddy waters of a vast tropical South American river basin, surrounded by dense jungle foliage. Photorealistic 4:5 editorial style without text.",
+   "badge": "19 RELEASED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/"
+   "source_url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
   },
   {
-   "region": "Disaster",
-   "headline": "DEVASTATING PERUVIAN MUDSLIDE **KILLS THIRTEEN PEOPLE** AFTER HEAVY EL NINO RAINS",
-   "caption": "Torrential rains triggered a massive landslip in the Peruvian Andes mountains. The rushing mud buried residential homes and left at least thirteen people dead.",
-   "scene_prompt": "A heartbreaking, dramatic wide shot of rescue teams in bright rain coats searching through mud and debris in a mountainous Andean village under torrential rainfall. Photorealistic 4:5 ratio.",
-   "badge": "13 FATALITIES",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Markets",
-   "headline": "EUROPEAN CENTRAL BANK **RAISES INTEREST RATES AGAIN** TO COMBAT WAR INFLATION",
-   "caption": "The European Central Bank increased benchmark interest rates by a quarter point. Officials cited persistent inflation driven by energy shocks from the Iran war.",
-   "scene_prompt": "An authoritative executive press conference setting featuring central bank leaders at a sleek wooden podium with blue European Union branding in the background. Photorealistic 4:5 vertical editorial portrait.",
-   "badge": "RATE INCREASE",
-   "photo": 12,
-   "source_post": 12,
-   "source_url": "https://nypost.com/2026/12/17/world-news/european-central-bank-raises-rates-again-amid-crippling-inflation-from-iran-war/"
-  },
-  {
-   "region": "Demographics",
-   "headline": "US POPULATION MIGRATION **DROPS TO LOWEST RATE** IN SEVENTY TWO YEARS",
-   "caption": "Census data shows the United States recorded a historic net migration loss. An aggressive deportation crackdown contributed to the lowest rates since 1954.",
-   "scene_prompt": "A poignant, atmospheric photo showing a quiet international border transit hub with luggage sitting under soft overcast sky lighting. Photorealistic 4:5 vertical editorial scene.",
-   "badge": "72-YEAR LOW",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-top-1022-rdf"
+   "region": "Europe",
+   "headline": "FRANCE FINALLY PASSES ITS **NATIONAL BUDGET** AFTER DEFEATING MULTIPLE **NO-CONFIDENCE VOTES**",
+   "caption": "France passed its 2027 budget after the government defeated all no-confidence motions. The vote marks the first timely budget completion for lawmakers since 2023.",
+   "scene_prompt": "The grand hemicycle of the French National Assembly filled with seated parliamentarians under ornate gilded arches and soft chandelier glow, focused on the central rostrum. Photorealistic 4:5 editorial style without text.",
+   "badge": "BUDGET PASSED",
+   "photo": 15,
+   "source_post": 15,
+   "source_url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
   }
  ],
- "date": "2026-12-18",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nLawmakers voted to override the presidential veto on the Epstein files bill. The historic decision forces the government to release secret records.\n\nThree Kentucky inmates rushed into a burning house while traveling to work. Their courageous actions saved an elderly woman and young children from flames.\n\nA Russian occupation court sentenced a 74-year-old resident of Berdiansk to prison. She was convicted over allegations that she donated money to Ukraine's military.\n\nAn Ebola outbreak in Congo is approaching a major metropolitan area. Health officials warn the dense city faces severe risks of rapid transmission.\n\nEuropean regulators issued a record two-billion-dollar fine against TikTok. The investigation found the platform deliberately used addictive design features.\n\nCalifornia police arrested two truck drivers suspected of grand theft cargo crimes. Investigators recovered data center equipment worth two hundred million dollars.\n\nConservationists created a new wildlife reserve in Brazil spanning 110,000 acres. The land links an 8.6 million acre corridor protecting over 1,000 jaguars.\n\nTorrential rains triggered a massive landslip in the Peruvian Andes mountains. The rushing mud buried residential homes and left at least thirteen people dead.\n\nThe European Central Bank increased benchmark interest rates by a quarter point. Officials cited persistent inflation driven by energy shocks from the Iran war.\n\nCensus data shows the United States recorded a historic net migration loss. An aggressive deportation crackdown contributed to the lowest rates since 1954.\n\nWhich of today's global stories impacts your world the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-19",
+ "caption": "Your 24-Hour World News Brief:\n\nLuigi Mangione received over 35 years in prison after pleading guilty to killing Brian Thompson. The 2024 attack sparked national debate over US healthcare.\n\nAn Oklahoma judge ruled that Richard Glossip can walk free after decades on death row. Glossip had previously faced nine separate execution dates.\n\nSeven firefighters and forestry workers were sentenced to up to 38 years in prison for arson. Their deliberate blazes killed 138 people in 2024.\n\nCalifornia approved the nation's first emergency ban on engineered stone countertops. The action aims to protect fabrication workers from fatal silicosis.\n\nCanada's Supreme Court outlawed random police traffic stops in Quebec. Justices found the practice causes significant racial profiling against Black drivers.\n\nThe Senate passed a 1.4 trillion dollar farm package in an 88 to 9 vote. The legislation successfully delays scheduled cuts to federal SNAP benefits.\n\nAdvancedMD shut down its cloud system for a second day over a security issue. The outage halted patient records and telehealth across 14,000 medical practices.\n\nTwo European nations ordered Greyshark autonomous underwater drones for stealth missions. The craft mimic dolphin acoustics to protect crucial seabed cables.\n\nColombian officials released 19 adult Orinoco crocodiles back into the river. Weighing over 550 pounds each, the creatures give the endangered species new hope.\n\nFrance passed its 2027 budget after the government defeated all no-confidence motions. The vote marks the first timely budget completion for lawmakers since 2023.\n\nWhich of today's stories impacted you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
 }
