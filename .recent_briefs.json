@@ -1,30 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "stories": [
-   {
-    "topic": "Global Trade",
-    "headline": "Trump Signs Sweeping Bilateral Trade Deals",
-    "tease": "Trump locks down landmark trade pacts on the G20 sidelines"
-   },
-   {
-    "topic": "Artificial Intelligence",
-    "headline": "Research Exposes Critical Limits in Robot AI",
-    "tease": "Robotic hardware stumbles behind advanced artificial intelligence planning"
-   },
-   {
-    "topic": "Football",
-    "headline": "Atletico Madrid Delays Simeone Contract Talks",
-    "tease": "Atletico Madrid shows no urgency over Simeone contract"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Zelensky Talks and G20 Fallouts Loom",
-    "tease": "High stakes bilateral negotiations and contracts face deadlines"
-   }
-  ]
- },
- {
   "date": "2026-12-16",
   "stories": [
    {
@@ -151,6 +126,51 @@
     "topic": "What to Watch",
     "headline": "Presidential Signature on Farm Bill Ahead",
     "tease": "Key policy votes and file releases to watch next week"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "stories": [
+   {
+    "topic": "United States",
+    "headline": "Luigi Mangione Sentenced to Thirty-Five Years",
+    "tease": "Luigi Mangione receives thirty-five years in prison for CEO killing."
+   },
+   {
+    "topic": "France",
+    "headline": "Budget Passes as Massive Protests Shake Streets",
+    "tease": "French government forces budget through amid nationwide street unrest."
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Airstrikes Hit Yemen Amid Deepening Gaza Crisis",
+    "tease": "Saudi airstrikes pound Sanaa as Houthi forces target power infrastructure."
+   },
+   {
+    "topic": "Eastern Europe",
+    "headline": "Russian Sabotage and Black Sea Drones Target Shipping",
+    "tease": "Commercial vessels struck off Romania as Russian sabotage operations expand."
+   },
+   {
+    "topic": "Markets",
+    "headline": "Nvidia Stumbles as US Political Pressure Surfaces",
+    "tease": "Nvidia faces executive turmoil and slowing artificial intelligence trading momentum."
+   },
+   {
+    "topic": "Asia Pacific",
+    "headline": "Trump Pressures Seoul Over Defense Costs and Trade",
+    "tease": "President Trump threatens South Korea troop withdrawal over trade disputes."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs From Courtrooms to Undersea Cables",
+    "tease": "Special forces soldier convicted over prediction bets and military drones."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Economic Gauges and Diplomatic Deadlines Ahead",
+    "tease": "Key inflation figures and diplomatic deadlines approach next week."
    }
   ]
  }
