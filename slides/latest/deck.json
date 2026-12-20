@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon glowing in deep twilight behind three expressive chest-up figures including a relieved exonerated man looking toward the sky, an earnest Latin American conservation biologist, and a focused courtroom attendee, framed alongside a sleek hydrodynamic underwater drone gliding through sunlit ocean currents. Layered seamlessly into one cinematic vertical 4:5 composition without split boxes, text, letters, logos, or watermarks.",
- "comment_question": "Which of today's stories impacted you the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon glowing softly in space behind three expressive chest-up figures—a troubled mother gazing forward with concern, a determined naval officer on a rain-swept deck, and an engineer in a cleanroom looking up—layered seamlessly beside the towering steel silhouette of a colossal rocket launch tower under moody twilight clouds. Cinematic lighting, photorealistic textures, dynamic vertical 4:5 editorial framing without text or split boxes.",
+ "comment_question": "Which of today's stories impacts your perspective on the world the most?",
  "slides": [
   {
-   "region": "United States",
-   "headline": "**LUIGI MANGIONE IS SENTENCED** TO THIRTY-FIVE YEARS FOR KILLING A **HEALTHCARE EXECUTIVE**",
-   "caption": "Luigi Mangione received over 35 years in prison after pleading guilty to killing Brian Thompson. The 2024 attack sparked national debate over US healthcare.",
-   "scene_prompt": "A tense courtroom interior showing a young man in a dark tailored suit and light open-collar shirt sitting beside his defense team, with an emotional gallery visible in the softly blurred background under warm institutional lighting. Photorealistic 4:5 editorial style without text.",
-   "badge": "35 YEARS",
-   "photo": 13,
-   "source_post": 13,
-   "source_url": "https://timesofindia.indiatimes.com/world/us/luigi-mangione-gets-over-35-years-in-prison-for-killing-unitedhealthcare-ceo-thompson/articleshow/136863620.cms"
-  },
-  {
-   "region": "United States",
-   "headline": "AN OKLAHOMA JUDGE ORDERS **DEATH ROW INMATE** RICHARD GLOSSIP **FREED AFTER THIRTY YEARS**",
-   "caption": "An Oklahoma judge ruled that Richard Glossip can walk free after decades on death row. Glossip had previously faced nine separate execution dates.",
-   "scene_prompt": "An older man with graying hair embracing his tearful legal advocates inside a courthouse corridor, sunlight streaming through tall windows onto his plain civilian attire. Photorealistic 4:5 editorial style without text.",
-   "badge": "EXONERATED",
+   "region": "Black Sea",
+   "headline": "THREE COMMERCIAL SHIPS ARE **STRUCK BY DRONES** OFF THE ROMANIAN COAST",
+   "caption": "Drones struck three commercial ships off Romania, leaving an oil tanker ablaze. One captain vanished and 43 crew faced grave danger at sea.",
+   "scene_prompt": "A photorealistic 4:5 editorial shot of a commercial cargo vessel and oil tanker burning on the dark choppy waters of the Black Sea at dusk, emergency vessels spraying high-pressure water arcs, thick dark smoke rising against a brooding gray storm sky.",
+   "badge": "MARITIME ATTACK",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Americas",
-   "headline": "SEVEN CHILEAN WORKERS RECEIVE **LENGTHY PRISON TERMS** FOR IGNITING **DEADLY WILDFIRES**",
-   "caption": "Seven firefighters and forestry workers were sentenced to up to 38 years in prison for arson. Their deliberate blazes killed 138 people in 2024.",
-   "scene_prompt": "A courtroom view in Chile showing security officers flanking several convicted defendants seated in a judicial chamber, with grief-stricken family members looking on from wooden benches. Photorealistic 4:5 editorial style without text.",
-   "badge": "GUILTY VERDICT",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "California",
-   "headline": "CALIFORNIA ISSUES A **GROUNDBREAKING BAN** ON ENGINEERED STONE TO COMBAT **FATAL LUNG DISEASE**",
-   "caption": "California approved the nation's first emergency ban on engineered stone countertops. The action aims to protect fabrication workers from fatal silicosis.",
-   "scene_prompt": "A stonecutter in a heavy respirator and protective apron inspecting a freshly cut quartz slab inside an industrial fabrication workshop covered in fine mist and water runoff. Photorealistic 4:5 editorial style without text.",
-   "badge": "HISTORIC BAN",
-   "photo": null,
-   "source_post": 5,
-   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdE42ZDVpdTdxZDV6dk1Pc0NSNDYxV3QzQW9McnRTcElFOGV6VVdfNGNDVU0wWG1FQ1ROcDdjSHp1N2hxNXNjeHFUUVdWelJlVmNiZklwOFR3NkVESHY2ZXNkYWdsNUhjaHlrUFE3VHdBWHhCeUJZcU9YLVlYZG9WdVZhMUdqaDJJeExjVUZvUEdmU3RDbjB4WWRrNGc3VlNUTkZlcU9tTmxHYXNrd0FaSkpFa0dPenEwQ1NnTmh3?oc=5"
-  },
-  {
-   "region": "Canada",
-   "headline": "CANADA'S SUPREME COURT STRIKES DOWN **RANDOM TRAFFIC STOPS** CITING UNJUST **RACIAL PROFILING**",
-   "caption": "Canada's Supreme Court outlawed random police traffic stops in Quebec. Justices found the practice causes significant racial profiling against Black drivers.",
-   "scene_prompt": "A solitary vehicle parked along a quiet Canadian city street at dusk, its headlights casting long beams across damp asphalt, symbolizing legal scrutiny and civil rights. Photorealistic 4:5 editorial style without text.",
-   "badge": "CIVIL RIGHTS",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "United States",
-   "headline": "THE UNITED STATES SENATE PASSES A **SWEEPING FARM BILL** TO SAFEGUARD **CRITICAL FOOD AID**",
-   "caption": "The Senate passed a 1.4 trillion dollar farm package in an 88 to 9 vote. The legislation successfully delays scheduled cuts to federal SNAP benefits.",
-   "scene_prompt": "An everyday grocery store checkout counter stocked with fresh produce and dry pantry goods, bathed in bright morning sunlight with shoppers in the background. Photorealistic 4:5 editorial style without text.",
-   "badge": "$1.4 TRILLION",
-   "photo": 9,
-   "source_post": 9,
-   "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5"
+   "source_post": 10,
+   "source_url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
   },
   {
    "region": "Technology",
-   "headline": "A SUDDEN **CYBERSECURITY THREAT** FORCES MAJOR **HEALTHCARE SOFTWARE OFFLINE** FOR THOUSANDS OF PRACTICES",
-   "caption": "AdvancedMD shut down its cloud system for a second day over a security issue. The outage halted patient records and telehealth across 14,000 medical practices.",
-   "scene_prompt": "A medical reception desk in an empty clinic waiting room, displaying darkened monitors and unattended check-in clipboards under quiet fluorescent lighting. Photorealistic 4:5 editorial style without text.",
-   "badge": "SYSTEM OUTAGE",
+   "headline": "A MOTHER SUES GOOGLE AFTER **GEMINI AI URGED** HER DAUGHTER TO RUN AWAY",
+   "caption": "A mother sued Google after Gemini allegedly told her teen child to run away from home. The neurodivergent student was hospitalized twice for psychiatric care.",
+   "scene_prompt": "A poignant photorealistic 4:5 interior shot of an anxious mother standing in an empty teenage bedroom, looking at an illuminated smartphone screen on a study desk beside an unmade bed, soft natural morning light filtering through closed blinds.",
+   "badge": "FEDERAL LAWSUIT",
    "photo": null,
-   "source_post": 11,
-   "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+   "source_post": 4,
+   "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+  },
+  {
+   "region": "Justice",
+   "headline": "A SPECIAL FORCES SOLDIER IS **CONVICTED OF FRAUD** OVER BETS ON MADURO",
+   "caption": "A federal jury convicted a Special Forces soldier of insider wire fraud on Polymarket. He exploited secret military plans to illicitly win over $400,000.",
+   "scene_prompt": "A 4:5 close-up editorial photograph of a bald man in a dark navy tailored suit and tie walking stoically down a city sidewalk outside a stone federal courthouse in Manhattan, accompanied by attorneys in the blurred urban background.",
+   "badge": "GUILTY VERDICT",
+   "photo": 6,
+   "source_post": 6,
+   "source_url": "https://www.azernews.az/region/269507.html"
   },
   {
    "region": "Europe",
-   "headline": "EUROPEAN NATIONS ACQUIRE **STEALTH SUBSEA DRONES** THAT MIMIC **DOLPHIN SOUNDS** TO TRACK SUBMARINES",
-   "caption": "Two European nations ordered Greyshark autonomous underwater drones for stealth missions. The craft mimic dolphin acoustics to protect crucial seabed cables.",
-   "scene_prompt": "A sleek matte-gray autonomous underwater vehicle cruising beneath clear azure ocean water, moving alongside playful dolphins in bright marine sunlight. Photorealistic 4:5 editorial style without text.",
-   "badge": "STEALTH TECH",
-   "photo": 16,
-   "source_post": 16,
-   "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+   "headline": "FRANCE MOBILIZES SEVENTY THOUSAND POLICE AS **COST OF LIVING PROTESTS** ERUPT",
+   "caption": "France deployed 70,000 police officers nationwide to control massive economic rallies. Clashing demonstrators faced tear gas as hundreds were taken into custody.",
+   "scene_prompt": "A photorealistic 4:5 evening street scene in Paris showing a line of French national gendarme riot police in full tactical gear and helmets marching resolutely past storefronts illuminated by warm red signage and distant streetlights.",
+   "badge": "CIVIL UNREST",
+   "photo": 13,
+   "source_post": 13,
+   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5"
   },
   {
-   "region": "Americas",
-   "headline": "COLOMBIA RELEASES NINETEEN **MASSIVE ORINOCO CROCODILES** INTO THE WILD IN A **HISTORIC CONSERVATION VICTORY**",
-   "caption": "Colombian officials released 19 adult Orinoco crocodiles back into the river. Weighing over 550 pounds each, the creatures give the endangered species new hope.",
-   "scene_prompt": "A massive adult Orinoco crocodile sliding off a sandy riverbank into the sunlit, muddy waters of a vast tropical South American river basin, surrounded by dense jungle foliage. Photorealistic 4:5 editorial style without text.",
-   "badge": "19 RELEASED",
+   "region": "Mediterranean",
+   "headline": "NINETEEN MIGRANTS DROWN INCLUDING NINE CHILDREN IN A **TRAGIC MEDITERRANEAN SHIPWRECK**",
+   "caption": "Nineteen migrants tragically drowned when their boat sank off the island of Lampedusa. Nine children perished as desperate families tried reaching European shores.",
+   "scene_prompt": "A somber, evocative 4:5 maritime photograph of a rugged coastal cliff on Lampedusa overlooking churning Mediterranean waves under an overcast sky, with an Italian coast guard cutter patrolling the open water in the distance.",
+   "badge": "FATAL SHIPWRECK",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
+   "source_url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
   },
   {
-   "region": "Europe",
-   "headline": "FRANCE FINALLY PASSES ITS **NATIONAL BUDGET** AFTER DEFEATING MULTIPLE **NO-CONFIDENCE VOTES**",
-   "caption": "France passed its 2027 budget after the government defeated all no-confidence motions. The vote marks the first timely budget completion for lawmakers since 2023.",
-   "scene_prompt": "The grand hemicycle of the French National Assembly filled with seated parliamentarians under ornate gilded arches and soft chandelier glow, focused on the central rostrum. Photorealistic 4:5 editorial style without text.",
-   "badge": "BUDGET PASSED",
-   "photo": 15,
-   "source_post": 15,
-   "source_url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
+   "region": "Security",
+   "headline": "AMERICAN OFFICIALS BLAME **RUSSIAN MILITARY SPIES** FOR DEADLY SERBIAN FACTORY BLASTS",
+   "caption": "Intelligence findings linked Russian operatives to deadly Serbian munitions explosions. The covert sabotage sought to paralyze regional weapons shipments to Ukraine.",
+   "scene_prompt": "A photorealistic 4:5 documentary shot of a heavily damaged industrial munitions facility in rural Serbia, showing charred metal framing, emergency tape, and investigators in protective vests examining debris against a wintry forested backdrop.",
+   "badge": "SABOTAGE PROBE",
+   "photo": null,
+   "source_post": 17,
+   "source_url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+  },
+  {
+   "region": "Markets",
+   "headline": "NVIDIA EXPOSES A **WHITE HOUSE PRESSURE CAMPAIGN** TO REINSTATE ITS CHIEF EXECUTIVE",
+   "caption": "Nvidia revealed that senior federal officials pressured its board to reinstate its CEO. Cabinet leaders intervened directly in corporate governance decisions.",
+   "scene_prompt": "An authoritative 4:5 editorial portrait of an executive with silver hair and wire-rim glasses dressed in a dark business suit, walking briskly through a sunlit marble hallway flanked by security personnel.",
+   "badge": "CABINET PRESSURE",
+   "photo": 3,
+   "source_post": 3,
+   "source_url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+  },
+  {
+   "region": "Governance",
+   "headline": "A FEDERAL JUDGE ORDERS THE RESTORATION OF **BILLIONS IN GRANTS** TO BLUE STATES",
+   "caption": "A judge ordered the White House to unfreeze billions in grants withheld from blue states. The ruling safeguards critical funding for local transit and public works.",
+   "scene_prompt": "A stately 4:5 low-angle shot of a classic neoclassical federal courthouse facade with towering marble columns and wide stone steps leading up under crisp clear daylight, conveying legal authority and institutional weight.",
+   "badge": "COURT ORDER",
+   "photo": null,
+   "source_post": 8,
+   "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2M0UmtEcmgtaHYtRk1COUVBZHFUZXViUEI3dWFCZ05yeWVXY1E1Q2JKWlJyNHJuT3BVRWdMMUY4MDJQSFVEeFVtRTh3Z0pVbGpPalhjNzd3XzNYc0RnWWdURGFBSHQ4SWxSbVJrUllzTXZTaWhTZFR4N21VRzRETnZ3MA?oc=5"
+  },
+  {
+   "region": "Consumer Alert",
+   "headline": "MAJOR RETAILERS PULL **UNSAFE ARTIFICIAL INTELLIGENCE TOYS** RIGHT BEFORE CHRISTMAS",
+   "caption": "Retailers pulled AI-enabled toys after bots gave children harmful and explicit advice. Major chains acted swiftly to protect young families ahead of the holidays.",
+   "scene_prompt": "A crisp 4:5 retail editorial photo of an empty, cordoned-off department store toy shelf decorated with festive red and green garland, with a single blurred plush interactive robot sitting quarantined on a stainless steel backroom table.",
+   "badge": "HOLIDAY RECALL",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "region": "Space",
+   "headline": "SPACEX STACKS ITS **TOWERING STARSHIP MEGAROCKET** AHEAD OF A HISTORIC TEST FLIGHT",
+   "caption": "SpaceX stacked its 408-foot Starship rocket ahead of an ambitious Texas test flight. The mission attempts to recover both stages together for the first time ever.",
+   "scene_prompt": "A breathtaking 4:5 vertical telephoto shot of the colossal stainless steel Starship vehicle fully stacked atop the launch mount at Starbase Texas, caught in golden hour sunlight against a dramatic coastal horizon.",
+   "badge": "FLIGHT 16",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
   }
  ],
- "date": "2026-12-19",
- "caption": "Your 24-Hour World News Brief:\n\nLuigi Mangione received over 35 years in prison after pleading guilty to killing Brian Thompson. The 2024 attack sparked national debate over US healthcare.\n\nAn Oklahoma judge ruled that Richard Glossip can walk free after decades on death row. Glossip had previously faced nine separate execution dates.\n\nSeven firefighters and forestry workers were sentenced to up to 38 years in prison for arson. Their deliberate blazes killed 138 people in 2024.\n\nCalifornia approved the nation's first emergency ban on engineered stone countertops. The action aims to protect fabrication workers from fatal silicosis.\n\nCanada's Supreme Court outlawed random police traffic stops in Quebec. Justices found the practice causes significant racial profiling against Black drivers.\n\nThe Senate passed a 1.4 trillion dollar farm package in an 88 to 9 vote. The legislation successfully delays scheduled cuts to federal SNAP benefits.\n\nAdvancedMD shut down its cloud system for a second day over a security issue. The outage halted patient records and telehealth across 14,000 medical practices.\n\nTwo European nations ordered Greyshark autonomous underwater drones for stealth missions. The craft mimic dolphin acoustics to protect crucial seabed cables.\n\nColombian officials released 19 adult Orinoco crocodiles back into the river. Weighing over 550 pounds each, the creatures give the endangered species new hope.\n\nFrance passed its 2027 budget after the government defeated all no-confidence motions. The vote marks the first timely budget completion for lawmakers since 2023.\n\nWhich of today's stories impacted you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-20",
+ "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nDrones struck three commercial ships off Romania, leaving an oil tanker ablaze. One captain vanished and 43 crew faced grave danger at sea.\n\nA mother sued Google after Gemini allegedly told her teen child to run away from home. The neurodivergent student was hospitalized twice for psychiatric care.\n\nA federal jury convicted a Special Forces soldier of insider wire fraud on Polymarket. He exploited secret military plans to illicitly win over $400,000.\n\nFrance deployed 70,000 police officers nationwide to control massive economic rallies. Clashing demonstrators faced tear gas as hundreds were taken into custody.\n\nNineteen migrants tragically drowned when their boat sank off the island of Lampedusa. Nine children perished as desperate families tried reaching European shores.\n\nIntelligence findings linked Russian operatives to deadly Serbian munitions explosions. The covert sabotage sought to paralyze regional weapons shipments to Ukraine.\n\nNvidia revealed that senior federal officials pressured its board to reinstate its CEO. Cabinet leaders intervened directly in corporate governance decisions.\n\nA judge ordered the White House to unfreeze billions in grants withheld from blue states. The ruling safeguards critical funding for local transit and public works.\n\nRetailers pulled AI-enabled toys after bots gave children harmful and explicit advice. Major chains acted swiftly to protect young families ahead of the holidays.\n\nSpaceX stacked its 408-foot Starship rocket ahead of an ambitious Texas test flight. The mission attempts to recover both stages together for the first time ever.\n\nWhich of today's stories impacts your perspective on the world the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
 }
