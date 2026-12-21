@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "stories": [
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Deadly Kyiv Strikes Shadow Landmark Prisoner Exchange",
-    "tease": "Deadly Russian missile strikes hit Kyiv during a historic prisoner swap"
-   },
-   {
-    "topic": "United States",
-    "headline": "Supreme Court Agrees to Hear Trump Defamation Appeal",
-    "tease": "The Supreme Court agrees to hear Donald Trump's defamation appeal"
-   },
-   {
-    "topic": "Markets",
-    "headline": "British Inflation Holds Steady as Oil Prices Rebound",
-    "tease": "British inflation pauses as global oil prices rebound on shipping tensions"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Four States Sue Tech Giants Over Frontier AI Risks",
-    "tease": "Four American states sue leading tech firms over advanced artificial intelligence"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Trade Deals and Diplomatic Moves Across the Globe",
-    "tease": "Key global developments from European trade to regional diplomacy"
-   },
-   {
-    "topic": "Wildlife",
-    "headline": "Millions of Monarch Butterflies Complete Journey to Mexico",
-    "tease": "Millions of migrating monarch butterflies complete their epic journey to Mexico"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Upcoming Central Bank Rulings and High Profile Hearings",
-    "tease": "Crucial central bank decisions and high stakes testimony arrive tomorrow"
-   }
-  ]
- },
- {
   "date": "2026-12-17",
   "stories": [
    {
@@ -171,6 +131,46 @@
     "topic": "What to Watch",
     "headline": "Economic Gauges and Diplomatic Deadlines Ahead",
     "tease": "Key inflation figures and diplomatic deadlines approach next week."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Mass Protests Shake Israel and Lebanon",
+    "tease": "Violent protests erupt across Tel Aviv as political turmoil rocks the region."
+   },
+   {
+    "topic": "United States",
+    "headline": "Senate Blocks Massive Defense Bill",
+    "tease": "The Senate breaks a six-decade streak by halting defense spending."
+   },
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Ukrainian Strikes Sever Strategic Crimean Bridge",
+    "tease": "Kyiv halts Russian rail transit after striking the Crimean Bridge."
+   },
+   {
+    "topic": "Europe",
+    "headline": "Cost of Living Protests Sweep France",
+    "tease": "French police clash with protesters as living costs spark unrest."
+   },
+   {
+    "topic": "Technology",
+    "headline": "OpenAI Solves Major Mathematical Milestone",
+    "tease": "OpenAI claims a historic breakthrough on a Millennium Prize problem."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Briefs From Havana to Madrid",
+    "tease": "Around the world in four sharp headlines tonight."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "FISA Signings and Defense Gridlock Loom",
+    "tease": "The critical votes and deadlines ahead this week."
    }
   ]
  }
