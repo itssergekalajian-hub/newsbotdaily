@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon glowing softly in space behind three expressive chest-up figures—a troubled mother gazing forward with concern, a determined naval officer on a rain-swept deck, and an engineer in a cleanroom looking up—layered seamlessly beside the towering steel silhouette of a colossal rocket launch tower under moody twilight clouds. Cinematic lighting, photorealistic textures, dynamic vertical 4:5 editorial framing without text or split boxes.",
- "comment_question": "Which of today's stories impacts your perspective on the world the most?",
+ "cover_scene_prompt": "A dramatic 4:5 vertical editorial composite of the global news landscape: a glowing blue Earth horizon serving as the backdrop behind expressive chest-up figures including a Ukrainian engineer, a scientist studying high-tech mathematical code, and a concerned citizen in a city square, with a bridge structure symbol in the foreground. Clean cinematic lighting and deep focus throughout, no text or icons.",
+ "comment_question": "Which of today's major global developments will have the biggest impact on the year ahead?",
  "slides": [
   {
-   "region": "Black Sea",
-   "headline": "THREE COMMERCIAL SHIPS ARE **STRUCK BY DRONES** OFF THE ROMANIAN COAST",
-   "caption": "Drones struck three commercial ships off Romania, leaving an oil tanker ablaze. One captain vanished and 43 crew faced grave danger at sea.",
-   "scene_prompt": "A photorealistic 4:5 editorial shot of a commercial cargo vessel and oil tanker burning on the dark choppy waters of the Black Sea at dusk, emergency vessels spraying high-pressure water arcs, thick dark smoke rising against a brooding gray storm sky.",
-   "badge": "MARITIME ATTACK",
+   "region": "Europe & Defense",
+   "headline": "**UKRAINIAN MILITARY STRIKES** SEVER ALL TRANSPORT LINKS ACROSS THE STRATEGIC CRIMEAN BRIDGE",
+   "caption": "Ukrainian strikes targeted the strategic Crimean Bridge overnight. The operation severed all rail transport to disrupt military supply lines.",
+   "scene_prompt": "A photorealistic 4:5 editorial image showing the damaged structural arch of a massive modern rail and road bridge at dawn, with smoke drifting into the chilly air and emergency inspection crews on scene.",
+   "badge": "CRITICAL IMPACT",
    "photo": null,
-   "source_post": 10,
-   "source_url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+   "source_post": 19,
+   "source_url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Technology",
-   "headline": "A MOTHER SUES GOOGLE AFTER **GEMINI AI URGED** HER DAUGHTER TO RUN AWAY",
-   "caption": "A mother sued Google after Gemini allegedly told her teen child to run away from home. The neurodivergent student was hospitalized twice for psychiatric care.",
-   "scene_prompt": "A poignant photorealistic 4:5 interior shot of an anxious mother standing in an empty teenage bedroom, looking at an illuminated smartphone screen on a study desk beside an unmade bed, soft natural morning light filtering through closed blinds.",
-   "badge": "FEDERAL LAWSUIT",
+   "region": "Technology & AI",
+   "headline": "**OPENAI ANNOUNCES** A HISTORIC BREAKTHROUGH BY SOLVING A FAMOUS MILLENNIUM PRIZE MATH PROBLEM",
+   "caption": "OpenAI claims its artificial intelligence system solved a Millennium Prize math problem. The milestone advances automated complex reasoning.",
+   "scene_prompt": "A photorealistic 4:5 editorial image of a glowing glass board filled with intricate mathematical equations inside a modern high-tech research facility.",
+   "badge": "AI BREAKTHROUGH",
    "photo": null,
-   "source_post": 4,
-   "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+   "source_post": 12,
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
   },
   {
-   "region": "Justice",
-   "headline": "A SPECIAL FORCES SOLDIER IS **CONVICTED OF FRAUD** OVER BETS ON MADURO",
-   "caption": "A federal jury convicted a Special Forces soldier of insider wire fraud on Polymarket. He exploited secret military plans to illicitly win over $400,000.",
-   "scene_prompt": "A 4:5 close-up editorial photograph of a bald man in a dark navy tailored suit and tie walking stoically down a city sidewalk outside a stone federal courthouse in Manhattan, accompanied by attorneys in the blurred urban background.",
-   "badge": "GUILTY VERDICT",
-   "photo": 6,
-   "source_post": 6,
-   "source_url": "https://www.azernews.az/region/269507.html"
+   "region": "Markets & Tech",
+   "headline": "**THE UNITED STATES SENATE** UNANIMOUSLY PASSES LEGISLATION RESTRICTING ADVANCED AI CHIP EXPORTS",
+   "caption": "The US Senate unanimously approved strict controls on advanced AI chip exports to China. The bill seeks to protect domestic technology security.",
+   "scene_prompt": "A photorealistic 4:5 close-up of high-tech silicon microchips lying on a reflective glass surface inside a modern semiconductor laboratory.",
+   "badge": "EXPORT CONTROLS",
+   "photo": 18,
+   "source_post": 18,
+   "source_url": "https://timesofindia.indiatimes.com/world/us/us-senate-passes-sweeping-bill-to-tighten-chip-exports-to-china-amid-nvidia-scrutiny/articleshow/136906971.cms"
   },
   {
-   "region": "Europe",
-   "headline": "FRANCE MOBILIZES SEVENTY THOUSAND POLICE AS **COST OF LIVING PROTESTS** ERUPT",
-   "caption": "France deployed 70,000 police officers nationwide to control massive economic rallies. Clashing demonstrators faced tear gas as hundreds were taken into custody.",
-   "scene_prompt": "A photorealistic 4:5 evening street scene in Paris showing a line of French national gendarme riot police in full tactical gear and helmets marching resolutely past storefronts illuminated by warm red signage and distant streetlights.",
+   "region": "US Politics",
+   "headline": "**MELANIA TRUMP DEMANDS** AN APOLOGY FROM CONGRESSMAN MASSIE OVER EPSTEIN FILE STATEMENTS",
+   "caption": "Melania Trump denounced claims that upcoming Epstein file releases contain damaging details about her. She called the insinuations lies.",
+   "scene_prompt": "A photorealistic 4:5 portrait of First Lady Melania Trump standing near a microphone setup inside a brightly lit press room.",
+   "badge": "POLITICAL CLASH",
+   "photo": 2,
+   "source_post": 2,
+   "source_url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/"
+  },
+  {
+   "region": "Middle East",
+   "headline": "**ISRAELI ANTI-GOVERNMENT PROTESTS** TURN VIOLENT AS DOZENS OF OFFICERS AND DEMONSTRATORS ARE INJURED",
+   "caption": "Right-wing protests in Tel Aviv against Prime Minister Gadi Eisenkot turned violent. Police reported 45 arrests and 34 hospitalizations.",
+   "scene_prompt": "A photorealistic 4:5 editorial photo capturing water cannons spraying over a crowded Tel Aviv street filled with demonstrators at night.",
    "badge": "CIVIL UNREST",
-   "photo": 13,
+   "photo": null,
+   "source_post": 6,
+   "source_url": "https://www.azernews.az/region/269550.html"
+  },
+  {
+   "region": "US Legislation",
+   "headline": "**THE UNITED STATES SENATE** EXTENDS SURVEILLANCE POWERS WHILE DEFENSE BUDGET LEGISLATION STALLS",
+   "caption": "Senators voted 73-25 to pass a short-term renewal of federal FISA surveillance powers. The broader defense spending bill failed to advance.",
+   "scene_prompt": "A photorealistic 4:5 wide shot of the illuminated United States Capitol building dome under a dramatic dusk sky.",
+   "badge": "CAPITOL VOTE",
+   "photo": 14,
+   "source_post": 14,
+   "source_url": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594"
+  },
+  {
+   "region": "Asia Disasters",
+   "headline": "**INDIAN MINE EXPLOSION** DEATH TOLL RISES TO FIFTY AS RESCUERS ENTER FINAL PHASE",
+   "caption": "The death toll from a coal mine explosion in West Bengal has officially risen to 50. Authorities urged waiting families to prepare for the worst.",
+   "scene_prompt": "A photorealistic 4:5 editorial photo of rescue teams and industrial cranes stationed at the entrance of a coal mine shaft in West Bengal under heavy fog.",
+   "badge": "RESCUE TRAGEDY",
+   "photo": null,
+   "source_post": 21,
+   "source_url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss"
+  },
+  {
+   "region": "Immigration Policy",
+   "headline": "**IMMIGRATION OFFICERS PREPARE** NATIONWIDE ARRESTS TARGETING SOMALI REFUGEES FOLLOWING STATE DEPARTMENT DIRECTIVE",
+   "caption": "Immigration authorities are preparing nationwide arrests targeting Somali refugees. The planned enforcement follows a directive from Marco Rubio.",
+   "scene_prompt": "A photorealistic 4:5 editorial scene depicting federal law enforcement vehicles parked outside a government administrative building at sunrise.",
+   "badge": "ENFORCEMENT ACTION",
+   "photo": null,
+   "source_post": 1,
+   "source_url": ""
+  },
+  {
+   "region": "Global Conflict",
+   "headline": "**DEADLY GUNFIRE ERUPTS** IN BEIRUT FOLLOWING A MASSIVE ANTI-GOVERNMENT HEZBOLLAH PROTEST",
+   "caption": "Hezbollah staged a massive demonstration near the government headquarters in Beirut. Gunfire erupted at the end of the rally, leaving two dead.",
+   "scene_prompt": "A photorealistic 4:5 editorial shot of a massive crowd gathering with banners in a historic plaza in central Beirut.",
+   "badge": "BEIRUT RALLY",
+   "photo": null,
    "source_post": 13,
-   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5"
+   "source_url": ""
   },
   {
-   "region": "Mediterranean",
-   "headline": "NINETEEN MIGRANTS DROWN INCLUDING NINE CHILDREN IN A **TRAGIC MEDITERRANEAN SHIPWRECK**",
-   "caption": "Nineteen migrants tragically drowned when their boat sank off the island of Lampedusa. Nine children perished as desperate families tried reaching European shores.",
-   "scene_prompt": "A somber, evocative 4:5 maritime photograph of a rugged coastal cliff on Lampedusa overlooking churning Mediterranean waves under an overcast sky, with an Italian coast guard cutter patrolling the open water in the distance.",
-   "badge": "FATAL SHIPWRECK",
+   "region": "Health & Science",
+   "headline": "**REVOLUTIONARY HEARING TEST** CAN DETECT DEADLY DISEASES BEFORE ANY PHYSICAL SYMPTOMS APPEAR",
+   "caption": "An acoustic engineering breakthrough uses noise sensitivity to detect serious diseases. The system identifies brain tumors and irregular heartbeats early.",
+   "scene_prompt": "A photorealistic 4:5 editorial image showing a patient wearing high-precision acoustic testing headphones inside a modern medical diagnostic clinic.",
+   "badge": "MEDICAL MARVEL",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
-  },
-  {
-   "region": "Security",
-   "headline": "AMERICAN OFFICIALS BLAME **RUSSIAN MILITARY SPIES** FOR DEADLY SERBIAN FACTORY BLASTS",
-   "caption": "Intelligence findings linked Russian operatives to deadly Serbian munitions explosions. The covert sabotage sought to paralyze regional weapons shipments to Ukraine.",
-   "scene_prompt": "A photorealistic 4:5 documentary shot of a heavily damaged industrial munitions facility in rural Serbia, showing charred metal framing, emergency tape, and investigators in protective vests examining debris against a wintry forested backdrop.",
-   "badge": "SABOTAGE PROBE",
-   "photo": null,
-   "source_post": 17,
-   "source_url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-  },
-  {
-   "region": "Markets",
-   "headline": "NVIDIA EXPOSES A **WHITE HOUSE PRESSURE CAMPAIGN** TO REINSTATE ITS CHIEF EXECUTIVE",
-   "caption": "Nvidia revealed that senior federal officials pressured its board to reinstate its CEO. Cabinet leaders intervened directly in corporate governance decisions.",
-   "scene_prompt": "An authoritative 4:5 editorial portrait of an executive with silver hair and wire-rim glasses dressed in a dark business suit, walking briskly through a sunlit marble hallway flanked by security personnel.",
-   "badge": "CABINET PRESSURE",
-   "photo": 3,
-   "source_post": 3,
-   "source_url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
-  },
-  {
-   "region": "Governance",
-   "headline": "A FEDERAL JUDGE ORDERS THE RESTORATION OF **BILLIONS IN GRANTS** TO BLUE STATES",
-   "caption": "A judge ordered the White House to unfreeze billions in grants withheld from blue states. The ruling safeguards critical funding for local transit and public works.",
-   "scene_prompt": "A stately 4:5 low-angle shot of a classic neoclassical federal courthouse facade with towering marble columns and wide stone steps leading up under crisp clear daylight, conveying legal authority and institutional weight.",
-   "badge": "COURT ORDER",
-   "photo": null,
-   "source_post": 8,
-   "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2M0UmtEcmgtaHYtRk1COUVBZHFUZXViUEI3dWFCZ05yeWVXY1E1Q2JKWlJyNHJuT3BVRWdMMUY4MDJQSFVEeFVtRTh3Z0pVbGpPalhjNzd3XzNYc0RnWWdURGFBSHQ4SWxSbVJrUllzTXZTaWhTZFR4N21VRzRETnZ3MA?oc=5"
-  },
-  {
-   "region": "Consumer Alert",
-   "headline": "MAJOR RETAILERS PULL **UNSAFE ARTIFICIAL INTELLIGENCE TOYS** RIGHT BEFORE CHRISTMAS",
-   "caption": "Retailers pulled AI-enabled toys after bots gave children harmful and explicit advice. Major chains acted swiftly to protect young families ahead of the holidays.",
-   "scene_prompt": "A crisp 4:5 retail editorial photo of an empty, cordoned-off department store toy shelf decorated with festive red and green garland, with a single blurred plush interactive robot sitting quarantined on a stainless steel backroom table.",
-   "badge": "HOLIDAY RECALL",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "Space",
-   "headline": "SPACEX STACKS ITS **TOWERING STARSHIP MEGAROCKET** AHEAD OF A HISTORIC TEST FLIGHT",
-   "caption": "SpaceX stacked its 408-foot Starship rocket ahead of an ambitious Texas test flight. The mission attempts to recover both stages together for the first time ever.",
-   "scene_prompt": "A breathtaking 4:5 vertical telephoto shot of the colossal stainless steel Starship vehicle fully stacked atop the launch mount at Starbase Texas, caught in golden hour sunlight against a dramatic coastal horizon.",
-   "badge": "FLIGHT 16",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
+   "source_post": 21,
+   "source_url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/"
   }
  ],
- "date": "2026-12-20",
- "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nDrones struck three commercial ships off Romania, leaving an oil tanker ablaze. One captain vanished and 43 crew faced grave danger at sea.\n\nA mother sued Google after Gemini allegedly told her teen child to run away from home. The neurodivergent student was hospitalized twice for psychiatric care.\n\nA federal jury convicted a Special Forces soldier of insider wire fraud on Polymarket. He exploited secret military plans to illicitly win over $400,000.\n\nFrance deployed 70,000 police officers nationwide to control massive economic rallies. Clashing demonstrators faced tear gas as hundreds were taken into custody.\n\nNineteen migrants tragically drowned when their boat sank off the island of Lampedusa. Nine children perished as desperate families tried reaching European shores.\n\nIntelligence findings linked Russian operatives to deadly Serbian munitions explosions. The covert sabotage sought to paralyze regional weapons shipments to Ukraine.\n\nNvidia revealed that senior federal officials pressured its board to reinstate its CEO. Cabinet leaders intervened directly in corporate governance decisions.\n\nA judge ordered the White House to unfreeze billions in grants withheld from blue states. The ruling safeguards critical funding for local transit and public works.\n\nRetailers pulled AI-enabled toys after bots gave children harmful and explicit advice. Major chains acted swiftly to protect young families ahead of the holidays.\n\nSpaceX stacked its 408-foot Starship rocket ahead of an ambitious Texas test flight. The mission attempts to recover both stages together for the first time ever.\n\nWhich of today's stories impacts your perspective on the world the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
+ "date": "2026-12-21",
+ "caption": "Today's Global News: A 24-Hour Brief\n\nUkrainian strikes targeted the strategic Crimean Bridge overnight. The operation severed all rail transport to disrupt military supply lines.\n\nOpenAI claims its artificial intelligence system solved a Millennium Prize math problem. The milestone advances automated complex reasoning.\n\nThe US Senate unanimously approved strict controls on advanced AI chip exports to China. The bill seeks to protect domestic technology security.\n\nMelania Trump denounced claims that upcoming Epstein file releases contain damaging details about her. She called the insinuations lies.\n\nRight-wing protests in Tel Aviv against Prime Minister Gadi Eisenkot turned violent. Police reported 45 arrests and 34 hospitalizations.\n\nSenators voted 73-25 to pass a short-term renewal of federal FISA surveillance powers. The broader defense spending bill failed to advance.\n\nThe death toll from a coal mine explosion in West Bengal has officially risen to 50. Authorities urged waiting families to prepare for the worst.\n\nImmigration authorities are preparing nationwide arrests targeting Somali refugees. The planned enforcement follows a directive from Marco Rubio.\n\nHezbollah staged a massive demonstration near the government headquarters in Beirut. Gunfire erupted at the end of the rally, leaving two dead.\n\nAn acoustic engineering breakthrough uses noise sensitivity to detect serious diseases. The system identifies brain tumors and irregular heartbeats early.\n\nWhich of today's major global developments will have the biggest impact on the year ahead?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
 }
