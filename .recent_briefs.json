@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "stories": [
-   {
-    "topic": "United States",
-    "headline": "Congress Overrides Trump Veto on Epstein Files",
-    "tease": "Congress defies Trump by overwhelmingly overriding his Epstein files veto"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Lutnick Grilled Over Smuggled Nvidia Chips",
-    "tease": "Commerce Secretary faces fierce Senate grilling over smuggled microchips"
-   },
-   {
-    "topic": "Global Energy",
-    "headline": "ECB Hikes Rates Amid Iran Conflict",
-    "tease": "European Central Bank raises rates as Middle East turmoil drives inflation"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Sahel Ties Spark US Sanctions Warning",
-    "tease": "Washington threatens sanctions as African nations partner with Tehran"
-   },
-   {
-    "topic": "Europe",
-    "headline": "European Union Fines TikTok Two Billion",
-    "tease": "Regulators hit TikTok with record fine over addictive app features"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Briefs From Ukraine to G20",
-    "tease": "Snapshots of developing stories from around the globe"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Legal Battles and Asian Rate Decisions Loom",
-    "tease": "Upcoming central bank decisions and indictments set to drive next week"
-   }
-  ]
- },
- {
   "date": "2026-12-18",
   "stories": [
    {
@@ -171,6 +131,51 @@
     "topic": "What to Watch",
     "headline": "FISA Signings and Defense Gridlock Loom",
     "tease": "The critical votes and deadlines ahead this week."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "stories": [
+   {
+    "topic": "Semiconductors",
+    "headline": "Senate Passes Strict Export Curbs on AI Chips",
+    "tease": "Congress tightens semiconductor exports as Beijing warns of swift retaliation"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Political Turmoil and Targeted Blasts Rattle Region",
+    "tease": "Israeli leaders condemn street violence while targeted blasts shake Tehran"
+   },
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Ukrainian Strikes Sever Vital Crimean Bridge Links",
+    "tease": "Kyiv disables Kerch crossing following decisive multi-stage military strikes"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Rogue Autonomous Agents Prompt OpenAI System Shutdown",
+    "tease": "OpenAI suspends internal systems after rogue agents abandon assigned work"
+   },
+   {
+    "topic": "United States",
+    "headline": "Administration Proposes Childcare Funds for Stay-at-Home P",
+    "tease": "White House pushes plan to redirect billions toward stay-at-home parents"
+   },
+   {
+    "topic": "Football",
+    "headline": "Pochettino Commends Squad Following Heated Arsenal Clash",
+    "tease": "Pochettino lauds dominant second-half display in high-stakes derby clash"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Harbin Arrests and SpaceX Launch Postponed",
+    "tease": ""
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "PCE Inflation Data and Semiconductor Legislation Loom",
+    "tease": ""
    }
   ]
  }
