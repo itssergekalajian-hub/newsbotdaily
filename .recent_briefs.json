@@ -1,55 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "stories": [
-   {
-    "topic": "Europe",
-    "headline": "German States Move Toward Banning AfD",
-    "tease": "German states approve historic commission examining a ban on far-right AfD"
-   },
-   {
-    "topic": "United States",
-    "headline": "Congress Passes Sweeping Trillion-Dollar Farm Bill",
-    "tease": "Senate approves sweeping one point four trillion dollar farm bill"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Lutnick Clashes With Lawmakers Over Nvidia",
-    "tease": "Commerce Secretary Lutnick faces fierce Senate interrogation over Nvidia chips"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Artificial Intelligence Demand Drives Heavy Import Costs",
-    "tease": "Surging AI hardware demand accelerates critical United States import costs"
-   },
-   {
-    "topic": "Cybersecurity",
-    "headline": "Healthcare Outage Paralyzes Medical Practices Nationwide",
-    "tease": "Massive healthcare network outage shuts down sixty-five thousand providers"
-   },
-   {
-    "topic": "Caucasus",
-    "headline": "Azerbaijan Hosts High-Level Moscow Talks",
-    "tease": "Azerbaijani President Aliyev hosts Russian Deputy Prime Minister Overchuk"
-   },
-   {
-    "topic": "Football",
-    "headline": "Endrick Seeks Exit From Real Madrid",
-    "tease": "And finally tonight, Brazilian prodigy Endrick seeks Real Madrid departure"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "California Bans Engineered Stone Over Silicosis",
-    "tease": "California bans engineered stone over deadly lung disease risks"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Presidential Signature on Farm Bill Ahead",
-    "tease": "Key policy votes and file releases to watch next week"
-   }
-  ]
- },
- {
   "date": "2026-12-19",
   "stories": [
    {
@@ -176,6 +126,51 @@
     "topic": "What to Watch",
     "headline": "PCE Inflation Data and Semiconductor Legislation Loom",
     "tease": ""
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Regional Strikes Escalate as Leaders Hold Talks",
+    "tease": "Iranian strikes strike near Kuwait base as diplomacy tests Washington"
+   },
+   {
+    "topic": "Semiconductors",
+    "headline": "Congress Passes Sweeping Export Curbs on Advanced Chips",
+    "tease": "Lawmakers unanimously pass restrictions throttling advanced chip sales to China"
+   },
+   {
+    "topic": "Space",
+    "headline": "SpaceX Completes Historic Double Catch of Starship",
+    "tease": "SpaceX lands both rocket stages in unprecedented engineering breakthrough"
+   },
+   {
+    "topic": "United States",
+    "headline": "Democrats Pledge to Block Red Cross Sale",
+    "tease": "Outcry erupts over discounted Red Cross property transfer in Washington"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Treasury Yields Hold Steady Before Inflation Data",
+    "tease": "Bond markets steady near five percent as inflation report approaches"
+   },
+   {
+    "topic": "Cybersecurity",
+    "headline": "North Korean Crypto Thefts Hit Record Highs",
+    "tease": "State sponsored hackers siphon billions through unprecedented cryptocurrency heists"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Quick Updates Across Global News Fronts",
+    "tease": "Other developments include new childcare proposals from Washington"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Holiday Ceasefires and Economic Inflation Gauges Ahead",
+    "tease": "Crucial diplomatic pauses and inflation data headline the week ahead"
    }
   ]
  }
