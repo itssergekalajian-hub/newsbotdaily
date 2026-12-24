@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-12-19",
-  "stories": [
-   {
-    "topic": "United States",
-    "headline": "Luigi Mangione Sentenced to Thirty-Five Years",
-    "tease": "Luigi Mangione receives thirty-five years in prison for CEO killing."
-   },
-   {
-    "topic": "France",
-    "headline": "Budget Passes as Massive Protests Shake Streets",
-    "tease": "French government forces budget through amid nationwide street unrest."
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Airstrikes Hit Yemen Amid Deepening Gaza Crisis",
-    "tease": "Saudi airstrikes pound Sanaa as Houthi forces target power infrastructure."
-   },
-   {
-    "topic": "Eastern Europe",
-    "headline": "Russian Sabotage and Black Sea Drones Target Shipping",
-    "tease": "Commercial vessels struck off Romania as Russian sabotage operations expand."
-   },
-   {
-    "topic": "Markets",
-    "headline": "Nvidia Stumbles as US Political Pressure Surfaces",
-    "tease": "Nvidia faces executive turmoil and slowing artificial intelligence trading momentum."
-   },
-   {
-    "topic": "Asia Pacific",
-    "headline": "Trump Pressures Seoul Over Defense Costs and Trade",
-    "tease": "President Trump threatens South Korea troop withdrawal over trade disputes."
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Briefs From Courtrooms to Undersea Cables",
-    "tease": "Special forces soldier convicted over prediction bets and military drones."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Economic Gauges and Diplomatic Deadlines Ahead",
-    "tease": "Key inflation figures and diplomatic deadlines approach next week."
-   }
-  ]
- },
- {
   "date": "2026-12-20",
   "stories": [
    {
@@ -171,6 +126,51 @@
     "topic": "What to Watch",
     "headline": "Holiday Ceasefires and Economic Inflation Gauges Ahead",
     "tease": "Crucial diplomatic pauses and inflation data headline the week ahead"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Trump Rules Out Immediate Strikes on Iran",
+    "tease": "Trump signals no immediate strikes on Iran after summit"
+   },
+   {
+    "topic": "Lebanon",
+    "headline": "Hezbollah Supporters Clash Across Beirut Streets",
+    "tease": "Violent protests shut down key routes in Beirut"
+   },
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Russian Strikes Pummel Ukraine Ahead of Ceasefire",
+    "tease": "Russian bombardment hits Ukrainian bridges before holiday truce"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Fed Signals Rate Pause as Nvidia Spends",
+    "tease": "Markets weigh Fed rate trajectories and tech spending"
+   },
+   {
+    "topic": "United States",
+    "headline": "Court Halts Somali Refugee Deportation Deadline",
+    "tease": "Federal court blocks sudden Somali refugee removals"
+   },
+   {
+    "topic": "Technology",
+    "headline": "Autonomous Safety Alarms and Cybercab Delivery",
+    "tease": "Tesla delivers first Cybercab as researchers raise alarms"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs on Politics and Diplomacy",
+    "tease": "Quick updates spanning European ballots and diplomacy"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Holiday Ceasefires and Economic Inflation Gauges Ahead",
+    "tease": "Crucial diplomatic deadlines and holiday truces ahead"
    }
   ]
  }
