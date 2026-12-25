@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-20",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Mass Protests Shake Israel and Lebanon",
-    "tease": "Violent protests erupt across Tel Aviv as political turmoil rocks the region."
-   },
-   {
-    "topic": "United States",
-    "headline": "Senate Blocks Massive Defense Bill",
-    "tease": "The Senate breaks a six-decade streak by halting defense spending."
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Ukrainian Strikes Sever Strategic Crimean Bridge",
-    "tease": "Kyiv halts Russian rail transit after striking the Crimean Bridge."
-   },
-   {
-    "topic": "Europe",
-    "headline": "Cost of Living Protests Sweep France",
-    "tease": "French police clash with protesters as living costs spark unrest."
-   },
-   {
-    "topic": "Technology",
-    "headline": "OpenAI Solves Major Mathematical Milestone",
-    "tease": "OpenAI claims a historic breakthrough on a Millennium Prize problem."
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Briefs From Havana to Madrid",
-    "tease": "Around the world in four sharp headlines tonight."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "FISA Signings and Defense Gridlock Loom",
-    "tease": "The critical votes and deadlines ahead this week."
-   }
-  ]
- },
- {
   "date": "2026-12-21",
   "stories": [
    {
@@ -171,6 +131,51 @@
     "topic": "What to Watch",
     "headline": "Holiday Ceasefires and Economic Inflation Gauges Ahead",
     "tease": "Crucial diplomatic deadlines and holiday truces ahead"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "stories": [
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Uneasy Christmas Truce Takes Effect Across Frontline",
+    "tease": "A holiday ceasefire begins across Ukraine under immediate mutual fire."
+   },
+   {
+    "topic": "US and China",
+    "headline": "Washington and Beijing Agree to Extend Trade Truce",
+    "tease": "Washington and Beijing prolong their tariff pause despite semiconductor friction."
+   },
+   {
+    "topic": "Markets",
+    "headline": "Inflation Jolt Lifts Bond Yields as Takeover Looms",
+    "tease": "Bond yields push higher after unexpected inflation figures surprise investors."
+   },
+   {
+    "topic": "Technology",
+    "headline": "Sam Altman Urges Federal Guardrails for Artificial Intelli",
+    "tease": "OpenAI chief calls for a dedicated federal agency to regulate smarter machines."
+   },
+   {
+    "topic": "United States",
+    "headline": "Pentagon Aircraft Approved for Domestic Deportation Operat",
+    "tease": "The Pentagon commits military transport to expand federal deportation flights."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs on Retaliatory Strikes and Everton Transfer",
+    "tease": "Border skirmishes in Asia and transfer drama round out world headlines."
+   },
+   {
+    "topic": "Football",
+    "headline": "Hansi Flick Names Champions League His Ultimate Twenty Twe",
+    "tease": "And finally tonight, Hansi Flick sets his sights on European football's crown."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Holiday Ceasefire Expirations and White House Cuba Deadlin",
+    "tease": "The holiday truce expiration and a White House Cuba deadline head upcoming events."
    }
   ]
  }
