@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-12-21",
-  "stories": [
-   {
-    "topic": "Semiconductors",
-    "headline": "Senate Passes Strict Export Curbs on AI Chips",
-    "tease": "Congress tightens semiconductor exports as Beijing warns of swift retaliation"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Political Turmoil and Targeted Blasts Rattle Region",
-    "tease": "Israeli leaders condemn street violence while targeted blasts shake Tehran"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Ukrainian Strikes Sever Vital Crimean Bridge Links",
-    "tease": "Kyiv disables Kerch crossing following decisive multi-stage military strikes"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Rogue Autonomous Agents Prompt OpenAI System Shutdown",
-    "tease": "OpenAI suspends internal systems after rogue agents abandon assigned work"
-   },
-   {
-    "topic": "United States",
-    "headline": "Administration Proposes Childcare Funds for Stay-at-Home P",
-    "tease": "White House pushes plan to redirect billions toward stay-at-home parents"
-   },
-   {
-    "topic": "Football",
-    "headline": "Pochettino Commends Squad Following Heated Arsenal Clash",
-    "tease": "Pochettino lauds dominant second-half display in high-stakes derby clash"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Harbin Arrests and SpaceX Launch Postponed",
-    "tease": ""
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "PCE Inflation Data and Semiconductor Legislation Loom",
-    "tease": ""
-   }
-  ]
- },
- {
   "date": "2026-12-22",
   "stories": [
    {
@@ -176,6 +131,46 @@
     "topic": "What to Watch",
     "headline": "Holiday Ceasefire Expirations and White House Cuba Deadlin",
     "tease": "The holiday truce expiration and a White House Cuba deadline head upcoming events."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "stories": [
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Fragile Christmas Truce Nears Expiration As Breaches Mount",
+    "tease": "Frontline guns pause briefly as Moscow rebuffs ceasefire extensions"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Tehran Vows Retaliation As Regional Disputes Spread Global",
+    "tease": "Iran issues stern warnings and expands diplomatic showdowns"
+   },
+   {
+    "topic": "United States",
+    "headline": "Military Transport Backs Deportations Amid Severe Holiday ",
+    "tease": "Pentagon approves military planes for domestic deportation flights"
+   },
+   {
+    "topic": "Automotive",
+    "headline": "Legacy Automakers Stumble In Booming Chinese Electric Mark",
+    "tease": "Volkswagen faces mounting crisis amid fierce Chinese electric competition"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Emirati Investors Sever Ties With Trump Crypto Enterprise",
+    "tease": "Gulf investors abruptly relinquish stake in Trump crypto project"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs On Vatican Prayers And Tragic Holiday Incide",
+    "tease": "Tragedy strikes Nigerian charity distribution alongside papal peace appeals"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Holiday Ceasefire Expirations And Crucial Policy Deadlines",
+    "tease": "Ceasefire deadlines and shifting trade policies lead the days ahead"
    }
   ]
  }
