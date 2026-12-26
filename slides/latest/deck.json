@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold vertical editorial visual representing top world news on Christmas Day 2026: an imposing Earth background illuminated by atmospheric winter lighting, featuring a chest-up portrait of three brave hero inmates, an astronaut in a spacesuit attempting a critical orbital repair, and sleek tech smart glasses floating in front of a digital grid composition. High contrast, cinematic lighting, photorealistic details.",
- "comment_question": "Which story from today made the biggest impression on you?",
+ "cover_scene_prompt": "A cinematic vertical 4:5 editorial centerpiece collage featuring a glowing Earth curve along the upper horizon, with two expressive chest-up figures in the foreground—an African rescue worker with an empathetic expression and an aerospace engineer looking determined—flanked by the segmented metallic chassis of a subterranean burrowing probe and snowy boreal pines. Warm golden and deep twilight blue lighting binds the elements into a single dramatic composition with no text, letters, or watermarks.",
+ "comment_question": "Which of today's stories impacted you the most?",
  "slides": [
   {
-   "region": "Heroism",
-   "headline": "THREE HEROIC INMATES **RESCUE TWO CHILDREN** AND THEIR GRANDMOTHER FROM A BURNING HOME",
-   "caption": "Three inmates on their way to work ran into a burning house to save three family members. They gave their own sweatshirts to keep the shivering kids warm.",
-   "scene_prompt": "A gripping, photorealistic 4:5 editorial image showing three men in work clothing outside a smoke-filled suburban house on a cold morning, handing warm sweatshirts to young children wrapped in blankets.",
-   "badge": "3 LIVES SAVED",
+   "region": "Africa",
+   "headline": "A DEADLY STAMPEDE AT A NIGERIAN CHRISTMAS CHARITY EVENT HAS **KILLED NINETEEN PEOPLE**",
+   "caption": "A massive crowd surged during a holiday food distribution drive in Calabar. At least nineteen people were killed and twelve others sustained injuries.",
+   "scene_prompt": "A photorealistic 4:5 editorial scene outside a charity compound in Calabar, Nigeria, showing emergency responders and concerned local citizens gathered near an iron gate under midday tropical sunlight, with scattered food relief boxes on the ground.",
+   "badge": "19 DEAD",
+   "photo": 12,
+   "source_post": 12,
+   "source_url": "https://nypost.com/2026/12/25/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/"
+  },
+  {
+   "region": "Europe",
+   "headline": "FINLAND ANNOUNCES ITS FIGHTER JETS SHOT DOWN A **RUSSIAN CRUISE MISSILE** OVER ITS AIRSPACE",
+   "caption": "Finland downed an unmanned object violating its airspace on Wednesday. President Alexander Stubb confirmed it was highly likely a Russian cruise missile.",
+   "scene_prompt": "A crisp 4:5 aerial editorial photograph looking over a dense, snow-covered Finnish boreal forest where a solitary column of smoke rises from an impact clearing beneath a cold winter sky.",
+   "badge": "MISSILE DOWNED",
+   "photo": 5,
+   "source_post": 5,
+   "source_url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+  },
+  {
+   "region": "Africa",
+   "headline": "DEVASTATING FLASH FLOODS IN KINSHASA HAVE **KILLED OVER ONE HUNDRED PEOPLE** ACROSS THE CAPITAL",
+   "caption": "Heavy flash floods submerged large parts of Kinshasa after severe storms. Officials confirmed at least 115 people died from drownings and structural collapses.",
+   "scene_prompt": "A photorealistic 4:5 photo of a flooded residential avenue in Kinshasa, Democratic Republic of Congo, with residents wading through waist-deep brown water past partially submerged brick homes under a heavy overcast sky.",
+   "badge": "115 DEAD",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/"
+   "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Technology & Privacy",
-   "headline": "A DUTCH COURT BAN ON META SMART GLASSES **PROTECTS PRIVACY** AGAINST COVERT FILMING",
-   "caption": "A court in the Netherlands ordered Meta to halt smart glasses sales over hidden camera risks. The tech giant plans to appeal the ruling immediately.",
-   "scene_prompt": "A photorealistic 4:5 editorial photo of high-tech smart glasses with subtle embedded camera lenses sitting on a polished court table in front of a Dutch wooden gavel.",
-   "badge": "SALES BANNED",
-   "photo": 8,
-   "source_post": 8,
-   "source_url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-top-1022-rdf"
+   "region": "Europe",
+   "headline": "RUSSIA LAUNCHED A **NEW MISSILE BARRAGE AGAINST KYIV** IMMEDIATELY AFTER THE CHRISTMAS CEASEFIRE EXPIRED",
+   "caption": "Russia fired ballistic missiles at Kyiv just after the holiday truce expired. Mayor Vitali Klitschko reported blasts as residents rushed to shelter underground.",
+   "scene_prompt": "A poignant 4:5 editorial scene inside a crowded underground metro station in Kyiv at night, showing Ukrainian families sitting on platforms wrapped in winter coats and blankets beneath fluorescent lighting.",
+   "badge": "TRUCE ENDS",
+   "photo": null,
+   "source_post": 14,
+   "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Disasters & Weather",
-   "headline": "A SEVERE WINTER STORM **GROUNDS FIVE THOUSAND FLIGHTS** AND CAUSES MASSIVE HOLIDAY BLACKOUTS",
-   "caption": "A fierce Christmas Eve storm triggered flash floods and left 250,000 homes without power across the US. Thousands of holiday flights were delayed.",
-   "scene_prompt": "A dramatic 4:5 photorealistic editorial shot of a blizzard-swept airport tarmac at night, with grounded passenger airplanes partially covered in snow under dim runway lights.",
-   "badge": "5,000 FLIGHTS DELAYED",
-   "photo": 15,
-   "source_post": 15,
-   "source_url": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560"
-  },
-  {
-   "region": "Space & Science",
-   "headline": "A CRITICAL SPACEWALK AT THE SPACE STATION **IS HALTED** BY A STUCK COOLANT VALVE",
-   "caption": "Two astronauts floating outside the space station failed to disconnect a stuck ammonia cooling line. Mission Control suspended the urgent spacewalk.",
-   "scene_prompt": "A striking 4:5 editorial photo of an astronaut in a white spacesuit tethered to the exterior of the International Space Station with planet Earth glowing below in deep space.",
-   "badge": "REPAIR HALTED",
+   "region": "Asia",
+   "headline": "BHUTAN IS OFFICIALLY CERTIFIED AS **MALARIA FREE** AFTER SIXTY YEARS OF PUBLIC HEALTH CAMPAIGNS",
+   "caption": "The World Health Organization has certified Bhutan as completely malaria-free. This historic milestone makes it the 48th nation worldwide to defeat the disease.",
+   "scene_prompt": "A photorealistic 4:5 portrait of a smiling Bhutanese female healthcare worker in traditional attire and medical coat standing before a lush green Himalayan valley with prayer flags fluttering on a nearby hillside.",
+   "badge": "MALARIA FREE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/"
   },
   {
-   "region": "Medical Miracles",
-   "headline": "PREMATURE TWIN BROTHERS **SPEND FIRST CHRISTMAS TOGETHER** AFTER A FIVE HUNDRED DAY HOSPITAL STAY",
-   "caption": "Micro-preemie twins born at 23 weeks have finally reunited at home for the Christmas holidays. One brother spent 509 days in intensive care before release.",
-   "scene_prompt": "A heartwarming 4:5 photorealistic portrait of healthy toddler twin boys sitting together near a glowing Christmas tree at home, smiling brightly.",
-   "badge": "509 DAYS IN",
+   "region": "Asia",
+   "headline": "A SUICIDE BOMBER ATTACKS A NORTHWESTERN PAKISTANI FUNERAL AND **KILLS AT LEAST TWENTY-SEVEN MOURNERS**",
+   "caption": "A suicide bomber struck mourners attending a funeral in northwestern Pakistan. At least 27 people were killed in one of the country's deadliest recent attacks.",
+   "scene_prompt": "A photorealistic 4:5 scene in Khyber-Pakhtunkhwa showing emergency ambulances with flashing beacons parked along a dusty road as rescue personnel work near an open gathering area under late afternoon light.",
+   "badge": "27 KILLED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
+   "source_url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Aviation Emergency",
-   "headline": "A BRAVE FLIGHT ATTENDANT **LANDS A PASSENGER PLANE** AFTER THE CO-PILOT FAINTS MID-FLIGHT",
-   "caption": "A flight attendant took over cockpit duties on United Flight 800 when the first officer fainted. The main pilot landed safely at Boston Logan Airport.",
-   "scene_prompt": "A tense 4:5 editorial shot from behind inside a modern commercial airliner cockpit at sunset, showing a pilot and flight attendant managing controls before landing.",
-   "badge": "EMERGENCY LANDING",
+   "region": "Americas",
+   "headline": "TRINIDAD AND TOBAGO **EVACUATES ITS DIPLOMATS FROM HAVANA** AS THREATS OF AMERICAN INTERVENTION INTENSIFY",
+   "caption": "Trinidad and Tobago began withdrawing its diplomatic staff from Havana. The recall comes amid heightened regional fears of imminent US military intervention.",
+   "scene_prompt": "A photorealistic 4:5 editorial photo showing diplomats loading luggage into transport vans outside the Trinidad and Tobago embassy in Havana, Cuba, with palm trees and vintage buildings in the background.",
+   "badge": "DIPLOMATS RECALLED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://nypost.com/2026/12/24/us-news/united-airlines-co-pilot-becomes-incapacitated-mid-air-so-flight-attendant-steps-in-to-land-plane/"
+   "source_url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
   },
   {
-   "region": "Policy & Law",
-   "headline": "THE PENTAGON APPROVES **MILITARY AIRCRAFT** TO FUEL WEEKLY DOMESTIC ICE DEPORTATION FLIGHTS",
-   "caption": "Defense Secretary Pete Hegseth authorized military planes for up to six weekly deportation flights. The Pentagon will absorb all operational transit costs.",
-   "scene_prompt": "A serious 4:5 photorealistic news photograph of Defense Secretary Pete Hegseth standing at a briefing room podium with military aircraft blurred in the background.",
-   "badge": "6 WEEKLY FLIGHTS",
-   "photo": 10,
-   "source_post": 10,
-   "source_url": "https://www.independent.co.uk/news/world/americas/pentagon-immigration-flights-hegseth-ice-b3108291.html"
-  },
-  {
-   "region": "Markets & Economy",
-   "headline": "CANADIAN CASH DEMAND **SURGES NATIONWIDE** FOLLOWING OFFICIAL CYBERATTACK WARNINGS TO CITIZENS",
-   "caption": "Official advice asking Canadians to keep physical cash on hand sparked sudden bank withdrawal issues. Central bank officials confirmed surging cash demand.",
-   "scene_prompt": "A 4:5 editorial photo showing a line of citizens standing outside an ATM machine on a snowy city street in Canada, waiting to withdraw cash notes.",
-   "badge": "HIGH DEMAND",
-   "photo": null,
-   "source_post": 9,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss"
-  },
-  {
-   "region": "Crime & Tech",
-   "headline": "SINGAPORE FILES **CRIMINAL CHARGES** AGAINST MEGASPEED OVER THE NVIDIA CHIP SMUGGLING SCANDAL",
-   "caption": "Authorities in Singapore are prosecuting cloud provider Megaspeed over an illicit chip smuggling ring. The firm also faces a major US federal investigation.",
-   "scene_prompt": "A sleek 4:5 editorial photograph of complex microchip circuit boards inside a high-tech data server room, lit with deep blue neon lights.",
-   "badge": "CHARGES FILED",
+   "region": "Markets",
+   "headline": "VOLKSWAGEN FACES A **SEVERE FINANCIAL CRISIS IN CHINA** AS LOCAL ELECTRIC VEHICLE RIVALS SURGE",
+   "caption": "Volkswagen faces a deep crisis in China as local electric vehicle rivals surge. Domestic brands are seizing market share with lower costs and rapid innovation.",
+   "scene_prompt": "A photorealistic 4:5 interior view of a futuristic multi-level automated car storage tower, filled with modern electric hatchbacks and sedans on metallic shelving under industrial high-bay lighting.",
+   "badge": "MARKET CRISIS",
    "photo": 7,
    "source_post": 7,
-   "source_url": "https://www.independent.co.uk/news/world/asia/megaspeed-charges-nvidia-scandal-huang-b3108215.html"
+   "source_url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
   },
   {
-   "region": "Global Trade",
-   "headline": "THE UNITED STATES AND CHINA **EXTEND TRADE TRUCE** TO PRESERVE STABILITY UNTIL JULY",
-   "caption": "Washington and Beijing agreed to prolong current tariff levels for six months despite chip tension. Officials extended the truce to maintain economic stability.",
-   "scene_prompt": "A formal 4:5 editorial photograph showing the diplomatic meeting environment between American and Chinese trade officials in front of international flags.",
-   "badge": "6-MONTH TRUCE",
-   "photo": 1,
-   "source_post": 1,
-   "source_url": "https://www.independent.co.uk/news/world/americas/us-china-trade-truce-extension-chip-curbs-b3108001.html"
+   "region": "Europe",
+   "headline": "POPE LEO DEDICATES HIS CHRISTMAS BLESSING TO **SUFFERING CHILDREN** IN UKRAINE, GAZA, AND SUDAN",
+   "caption": "Pope Leo delivered his Christmas address at the Vatican to plead for peace. He urged humanity to protect suffering children caught in Gaza, Ukraine, and Sudan.",
+   "scene_prompt": "A photorealistic 4:5 editorial photo of Pope Leo in white vestments and golden miter presenting a carved wooden infant figure before the gilded high altar of St. Peter's Basilica during Christmas Mass.",
+   "badge": "VATICAN ADDRESS",
+   "photo": 3,
+   "source_post": 3,
+   "source_url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+  },
+  {
+   "region": "Science",
+   "headline": "SCIENTISTS IN SWITZERLAND INVENT A **BURROWING ROBOTIC WORM** TO SAFELY INSPECT UNDERGROUND INFRASTRUCTURE",
+   "caption": "Engineers at ETH Zurich created a robotic probe that burrows through sand. It analyzes soil stability beneath critical roads and bridges where drilling is tough.",
+   "scene_prompt": "A high-detail 4:5 laboratory photograph showing a segmented, metallic worm-like robot with expanding mechanical anchors burrowing into a transparent glass cross-section container of layered sand and gravel.",
+   "badge": "ROBOTICS BREAKTHROUGH",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
   }
  ],
- "date": "2026-12-25",
- "caption": "Today's Global News: A 24-Hour Brief\n\nThree inmates on their way to work ran into a burning house to save three family members. They gave their own sweatshirts to keep the shivering kids warm.\n\nA court in the Netherlands ordered Meta to halt smart glasses sales over hidden camera risks. The tech giant plans to appeal the ruling immediately.\n\nA fierce Christmas Eve storm triggered flash floods and left 250,000 homes without power across the US. Thousands of holiday flights were delayed.\n\nTwo astronauts floating outside the space station failed to disconnect a stuck ammonia cooling line. Mission Control suspended the urgent spacewalk.\n\nMicro-preemie twins born at 23 weeks have finally reunited at home for the Christmas holidays. One brother spent 509 days in intensive care before release.\n\nA flight attendant took over cockpit duties on United Flight 800 when the first officer fainted. The main pilot landed safely at Boston Logan Airport.\n\nDefense Secretary Pete Hegseth authorized military planes for up to six weekly deportation flights. The Pentagon will absorb all operational transit costs.\n\nOfficial advice asking Canadians to keep physical cash on hand sparked sudden bank withdrawal issues. Central bank officials confirmed surging cash demand.\n\nAuthorities in Singapore are prosecuting cloud provider Megaspeed over an illicit chip smuggling ring. The firm also faces a major US federal investigation.\n\nWashington and Beijing agreed to prolong current tariff levels for six months despite chip tension. Officials extended the truce to maintain economic stability.\n\nWhich story from today made the biggest impression on you?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
+ "date": "2026-12-26",
+ "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nA massive crowd surged during a holiday food distribution drive in Calabar. At least nineteen people were killed and twelve others sustained injuries.\n\nFinland downed an unmanned object violating its airspace on Wednesday. President Alexander Stubb confirmed it was highly likely a Russian cruise missile.\n\nHeavy flash floods submerged large parts of Kinshasa after severe storms. Officials confirmed at least 115 people died from drownings and structural collapses.\n\nRussia fired ballistic missiles at Kyiv just after the holiday truce expired. Mayor Vitali Klitschko reported blasts as residents rushed to shelter underground.\n\nThe World Health Organization has certified Bhutan as completely malaria-free. This historic milestone makes it the 48th nation worldwide to defeat the disease.\n\nA suicide bomber struck mourners attending a funeral in northwestern Pakistan. At least 27 people were killed in one of the country's deadliest recent attacks.\n\nTrinidad and Tobago began withdrawing its diplomatic staff from Havana. The recall comes amid heightened regional fears of imminent US military intervention.\n\nVolkswagen faces a deep crisis in China as local electric vehicle rivals surge. Domestic brands are seizing market share with lower costs and rapid innovation.\n\nPope Leo delivered his Christmas address at the Vatican to plead for peace. He urged humanity to protect suffering children caught in Gaza, Ukraine, and Sudan.\n\nEngineers at ETH Zurich created a robotic probe that burrows through sand. It analyzes soil stability beneath critical roads and bridges where drilling is tough.\n\nWhich of today's stories impacted you the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
 }
