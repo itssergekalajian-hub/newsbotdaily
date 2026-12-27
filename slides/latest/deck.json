@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A cinematic vertical 4:5 editorial centerpiece collage featuring a glowing Earth curve along the upper horizon, with two expressive chest-up figures in the foreground—an African rescue worker with an empathetic expression and an aerospace engineer looking determined—flanked by the segmented metallic chassis of a subterranean burrowing probe and snowy boreal pines. Warm golden and deep twilight blue lighting binds the elements into a single dramatic composition with no text, letters, or watermarks.",
- "comment_question": "Which of today's stories impacted you the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic curved Earth horizon illuminated by atmospheric sunlight, behind three expressive chest-up figures including a concerned maritime officer looking through binoculars, a relieved female civilian, and an alert first responder, alongside a looming modern gray naval vessel anchored in open ocean. Layer the subjects into one cohesive, cinematic vertical 4:5 composition without split boxes, text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's global stories impacts you the most?",
  "slides": [
   {
-   "region": "Africa",
-   "headline": "A DEADLY STAMPEDE AT A NIGERIAN CHRISTMAS CHARITY EVENT HAS **KILLED NINETEEN PEOPLE**",
-   "caption": "A massive crowd surged during a holiday food distribution drive in Calabar. At least nineteen people were killed and twelve others sustained injuries.",
-   "scene_prompt": "A photorealistic 4:5 editorial scene outside a charity compound in Calabar, Nigeria, showing emergency responders and concerned local citizens gathered near an iron gate under midday tropical sunlight, with scattered food relief boxes on the ground.",
-   "badge": "19 DEAD",
-   "photo": 12,
-   "source_post": 12,
-   "source_url": "https://nypost.com/2026/12/25/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/"
-  },
-  {
-   "region": "Europe",
-   "headline": "FINLAND ANNOUNCES ITS FIGHTER JETS SHOT DOWN A **RUSSIAN CRUISE MISSILE** OVER ITS AIRSPACE",
-   "caption": "Finland downed an unmanned object violating its airspace on Wednesday. President Alexander Stubb confirmed it was highly likely a Russian cruise missile.",
-   "scene_prompt": "A crisp 4:5 aerial editorial photograph looking over a dense, snow-covered Finnish boreal forest where a solitary column of smoke rises from an impact clearing beneath a cold winter sky.",
-   "badge": "MISSILE DOWNED",
-   "photo": 5,
-   "source_post": 5,
-   "source_url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-  },
-  {
-   "region": "Africa",
-   "headline": "DEVASTATING FLASH FLOODS IN KINSHASA HAVE **KILLED OVER ONE HUNDRED PEOPLE** ACROSS THE CAPITAL",
-   "caption": "Heavy flash floods submerged large parts of Kinshasa after severe storms. Officials confirmed at least 115 people died from drownings and structural collapses.",
-   "scene_prompt": "A photorealistic 4:5 photo of a flooded residential avenue in Kinshasa, Democratic Republic of Congo, with residents wading through waist-deep brown water past partially submerged brick homes under a heavy overcast sky.",
-   "badge": "115 DEAD",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Europe",
-   "headline": "RUSSIA LAUNCHED A **NEW MISSILE BARRAGE AGAINST KYIV** IMMEDIATELY AFTER THE CHRISTMAS CEASEFIRE EXPIRED",
-   "caption": "Russia fired ballistic missiles at Kyiv just after the holiday truce expired. Mayor Vitali Klitschko reported blasts as residents rushed to shelter underground.",
-   "scene_prompt": "A poignant 4:5 editorial scene inside a crowded underground metro station in Kyiv at night, showing Ukrainian families sitting on platforms wrapped in winter coats and blankets beneath fluorescent lighting.",
-   "badge": "TRUCE ENDS",
-   "photo": null,
+   "region": "Americas",
+   "headline": "A UNITED STATES NAVY WARSHIP SIGHTED NEAR CUBA TRIGGERS **MOUNTING FEARS OF MILITARY INTERVENTION**",
+   "caption": "A cruise ship filmed an American naval warship just eight miles off Cuba's coast. The sighting stoked severe fears as Washington weighs direct military action.",
+   "scene_prompt": "A photorealistic 4:5 editorial shot of the massive gray hull of an expeditionary mobile naval base ship navigating deep blue Caribbean waters under a tense, sun-drenched sky.",
+   "badge": "CARIBBEAN TENSIONS",
+   "photo": 14,
    "source_post": 14,
-   "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html"
   },
   {
-   "region": "Asia",
-   "headline": "BHUTAN IS OFFICIALLY CERTIFIED AS **MALARIA FREE** AFTER SIXTY YEARS OF PUBLIC HEALTH CAMPAIGNS",
-   "caption": "The World Health Organization has certified Bhutan as completely malaria-free. This historic milestone makes it the 48th nation worldwide to defeat the disease.",
-   "scene_prompt": "A photorealistic 4:5 portrait of a smiling Bhutanese female healthcare worker in traditional attire and medical coat standing before a lush green Himalayan valley with prayer flags fluttering on a nearby hillside.",
-   "badge": "MALARIA FREE",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/"
+   "region": "Middle East",
+   "headline": "AN ISRAELI AIRSTRIKE TARGETS HEZBOLLAH’S CHIEF OF STAFF IN A **MAJOR ESCALATION** NEAR BEIRUT",
+   "caption": "Israel struck a residential building near Beirut targeting Hezbollah's chief of staff. The attack marks Israel's closest strike to the capital in several months.",
+   "scene_prompt": "A photorealistic 4:5 vertical night scene of a multi-story urban apartment building in Mount Lebanon with damaged exterior masonry and rising plumes of smoke illuminated by emergency floodlights.",
+   "badge": "BEIRUT STRIKE",
+   "photo": 17,
+   "source_post": 17,
+   "source_url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
   },
   {
-   "region": "Asia",
-   "headline": "A SUICIDE BOMBER ATTACKS A NORTHWESTERN PAKISTANI FUNERAL AND **KILLS AT LEAST TWENTY-SEVEN MOURNERS**",
-   "caption": "A suicide bomber struck mourners attending a funeral in northwestern Pakistan. At least 27 people were killed in one of the country's deadliest recent attacks.",
-   "scene_prompt": "A photorealistic 4:5 scene in Khyber-Pakhtunkhwa showing emergency ambulances with flashing beacons parked along a dusty road as rescue personnel work near an open gathering area under late afternoon light.",
-   "badge": "27 KILLED",
+   "region": "Technology",
+   "headline": "NORTH KOREAN HACKERS USE **ARTIFICIAL INTELLIGENCE** TO STEAL OVER FOUR HUNDRED MILLION DOLLARS",
+   "caption": "State-backed hackers compromised five exchange workers before a massive crypto theft. Over 1,400 victims were targeted as stolen funds topped $400 million.",
+   "scene_prompt": "A photorealistic vertical 4:5 editorial scene of an open modern cryptocurrency trading desk with multiple monitors displaying lines of code and network breach telemetry in a dim room.",
+   "badge": "CYBER HEIST",
+   "photo": null,
+   "source_post": 18,
+   "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  {
+   "region": "Middle East",
+   "headline": "FALLING MISSILE DEBRIS KILLS TWO WOMEN AND INJURES DOZENS IN **CENTRAL RIYADH**",
+   "caption": "Falling shrapnel from an intercepted projectile struck residential areas in Riyadh. Two women died and 24 people suffered injuries during the Yemeni rebel attack.",
+   "scene_prompt": "A photorealistic 4:5 vertical shot of a Riyadh street at dusk where Saudi emergency response crews and ambulances gather near shattered concrete and falling debris cordon tape.",
+   "badge": "RIYADH ATTACK",
+   "photo": null,
+   "source_post": 13,
+   "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXR0SVdNbEowcEhJXzRJY0hMMkI3RmV3dUo5QldKenBJejFqX0RIUmhldENaUm0zTWJMcXJmYS1Vb3Q5cDRHRW95TlV6RDNDRXdUaGhtcFFVYmdydHZ4dm5EcUJRWXpIR0l3SVh6UG9jbTRPSEtIaFp4UmdIYjVEQWkyMndycmgzMWpFeGdfV1laRGhYTHpLOGNUT2lYQVBYOWs3Y1FsazdUaHViWjZYUEVsQWJWV2xmeGhlbVNKRVlUUjA?oc=5"
+  },
+  {
+   "region": "Africa",
+   "headline": "BOKO HARAM MILITANTS KILL FIFTY-SIX SOLDIERS IN A **DEVASTATING LAKE CHAD AMBUSH**",
+   "caption": "Armed militants ambushed a Chadian military patrol along the border region. Fifty-six soldiers were killed as violent insurgent attacks surged across West Africa.",
+   "scene_prompt": "A photorealistic vertical 4:5 shot of arid Sahel terrain along the Lake Chad basin with tire tracks, dusty military vehicles, and somber security forces standing watch at sunset.",
+   "badge": "WEST AFRICA",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Middle East",
+   "headline": "VIOLENT PROTESTS ERUPT IN TEL AVIV AS **DEMONSTRATORS CLASH WITH POLICE** ON HIGHWAY",
+   "caption": "Hundreds of protesters stormed past barricades onto Tel Aviv's major highway. Riot police fired stun grenades, leaving thirty-one officers injured in the unrest.",
+   "scene_prompt": "A photorealistic 4:5 vertical editorial view of a crowded Tel Aviv highway at night filled with smoke, flashing blue police emergency lights, and water cannons facing demonstrators.",
+   "badge": "TEL AVIV PROTESTS",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
   },
   {
    "region": "Americas",
-   "headline": "TRINIDAD AND TOBAGO **EVACUATES ITS DIPLOMATS FROM HAVANA** AS THREATS OF AMERICAN INTERVENTION INTENSIFY",
-   "caption": "Trinidad and Tobago began withdrawing its diplomatic staff from Havana. The recall comes amid heightened regional fears of imminent US military intervention.",
-   "scene_prompt": "A photorealistic 4:5 editorial photo showing diplomats loading luggage into transport vans outside the Trinidad and Tobago embassy in Havana, Cuba, with palm trees and vintage buildings in the background.",
-   "badge": "DIPLOMATS RECALLED",
+   "headline": "A FIRE AT A BRAZILIAN CARE HOME KILLS **FOURTEEN ELDERLY RESIDENTS** ON CHRISTMAS",
+   "caption": "A deadly fire tore through an elderly nursing facility in southern Santa Catarina. Fourteen residents died while several others were pulled to safety by rescuers.",
+   "scene_prompt": "A photorealistic 4:5 vertical shot outside a single-story Brazilian retirement home with scorched walls, yellow cordon tape, and local firefighters comforting evacuated survivors.",
+   "badge": "FATAL FIRE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
-  },
-  {
-   "region": "Markets",
-   "headline": "VOLKSWAGEN FACES A **SEVERE FINANCIAL CRISIS IN CHINA** AS LOCAL ELECTRIC VEHICLE RIVALS SURGE",
-   "caption": "Volkswagen faces a deep crisis in China as local electric vehicle rivals surge. Domestic brands are seizing market share with lower costs and rapid innovation.",
-   "scene_prompt": "A photorealistic 4:5 interior view of a futuristic multi-level automated car storage tower, filled with modern electric hatchbacks and sedans on metallic shelving under industrial high-bay lighting.",
-   "badge": "MARKET CRISIS",
-   "photo": 7,
-   "source_post": 7,
-   "source_url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+   "source_url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
   },
   {
    "region": "Europe",
-   "headline": "POPE LEO DEDICATES HIS CHRISTMAS BLESSING TO **SUFFERING CHILDREN** IN UKRAINE, GAZA, AND SUDAN",
-   "caption": "Pope Leo delivered his Christmas address at the Vatican to plead for peace. He urged humanity to protect suffering children caught in Gaza, Ukraine, and Sudan.",
-   "scene_prompt": "A photorealistic 4:5 editorial photo of Pope Leo in white vestments and golden miter presenting a carved wooden infant figure before the gilded high altar of St. Peter's Basilica during Christmas Mass.",
-   "badge": "VATICAN ADDRESS",
-   "photo": 3,
-   "source_post": 3,
-   "source_url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
-  },
-  {
-   "region": "Science",
-   "headline": "SCIENTISTS IN SWITZERLAND INVENT A **BURROWING ROBOTIC WORM** TO SAFELY INSPECT UNDERGROUND INFRASTRUCTURE",
-   "caption": "Engineers at ETH Zurich created a robotic probe that burrows through sand. It analyzes soil stability beneath critical roads and bridges where drilling is tough.",
-   "scene_prompt": "A high-detail 4:5 laboratory photograph showing a segmented, metallic worm-like robot with expanding mechanical anchors burrowing into a transparent glass cross-section container of layered sand and gravel.",
-   "badge": "ROBOTICS BREAKTHROUGH",
+   "headline": "A SECRET HAND SIGNAL HELPS A **PREGNANT DOMESTIC ABUSE VICTIM** ESCAPE HER CAPTOR",
+   "caption": "A pregnant woman in Slough secretly signaled for help to an alert stranger. Police swiftly intervened and arrested the suspect, bringing her to safe shelter.",
+   "scene_prompt": "A photorealistic 4:5 vertical close-up of a discreet hand gesture signalling distress in a public British high street, with blurry warm shop lights and shoppers passing in the background.",
+   "badge": "DISCREET RESCUE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss"
+  },
+  {
+   "region": "United States",
+   "headline": "A KIND TRUCK DRIVER MAKES A **NINE HUNDRED MILE TRIP** TO RETURN LOST KITTEN",
+   "caption": "A Chicago truck driver discovered an eight-month-old kitten that slipped into his trailer. He drove 950 miles over Christmas to reunite the pet with its owner.",
+   "scene_prompt": "A photorealistic 4:5 vertical shot of a semi-truck driver smiling warmly in the cab of his big rig while gently holding a small curious gray kitten wrapped in a warm blanket.",
+   "badge": "CROSS-COUNTRY RESCUE",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://nypost.com/2026/12/26/us-news/driver-makes-950-mile-round-trip-from-chicago-to-missouri-to-return-kitten-that-snuck-onto-his-moving-truck/"
+  },
+  {
+   "region": "Asia",
+   "headline": "PAKISTAN SHUTS DOWN **AL JAZEERA BUREAU** FOLLOWING CONTROVERSIAL REPORTING ON A DEADLY MINING ATTACK",
+   "caption": "Pakistani authorities shuttered the broadcaster's Islamabad bureau under a sudden ban. Officials claimed coverage of a Balochistan attack violated regulations.",
+   "scene_prompt": "A photorealistic vertical 4:5 shot of the exterior entrance of a news bureau building in Islamabad with official regulatory notices taped to the closed glass doors.",
+   "badge": "BUREAU BANNED",
+   "photo": null,
+   "source_post": 11,
+   "source_url": "https://www.azernews.az/region/269960.html"
   }
  ],
- "date": "2026-12-26",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nA massive crowd surged during a holiday food distribution drive in Calabar. At least nineteen people were killed and twelve others sustained injuries.\n\nFinland downed an unmanned object violating its airspace on Wednesday. President Alexander Stubb confirmed it was highly likely a Russian cruise missile.\n\nHeavy flash floods submerged large parts of Kinshasa after severe storms. Officials confirmed at least 115 people died from drownings and structural collapses.\n\nRussia fired ballistic missiles at Kyiv just after the holiday truce expired. Mayor Vitali Klitschko reported blasts as residents rushed to shelter underground.\n\nThe World Health Organization has certified Bhutan as completely malaria-free. This historic milestone makes it the 48th nation worldwide to defeat the disease.\n\nA suicide bomber struck mourners attending a funeral in northwestern Pakistan. At least 27 people were killed in one of the country's deadliest recent attacks.\n\nTrinidad and Tobago began withdrawing its diplomatic staff from Havana. The recall comes amid heightened regional fears of imminent US military intervention.\n\nVolkswagen faces a deep crisis in China as local electric vehicle rivals surge. Domestic brands are seizing market share with lower costs and rapid innovation.\n\nPope Leo delivered his Christmas address at the Vatican to plead for peace. He urged humanity to protect suffering children caught in Gaza, Ukraine, and Sudan.\n\nEngineers at ETH Zurich created a robotic probe that burrows through sand. It analyzes soil stability beneath critical roads and bridges where drilling is tough.\n\nWhich of today's stories impacted you the most?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-27",
+ "caption": "Your 24-Hour World News Brief:\n\nA cruise ship filmed an American naval warship just eight miles off Cuba's coast. The sighting stoked severe fears as Washington weighs direct military action.\n\nIsrael struck a residential building near Beirut targeting Hezbollah's chief of staff. The attack marks Israel's closest strike to the capital in several months.\n\nState-backed hackers compromised five exchange workers before a massive crypto theft. Over 1,400 victims were targeted as stolen funds topped $400 million.\n\nFalling shrapnel from an intercepted projectile struck residential areas in Riyadh. Two women died and 24 people suffered injuries during the Yemeni rebel attack.\n\nArmed militants ambushed a Chadian military patrol along the border region. Fifty-six soldiers were killed as violent insurgent attacks surged across West Africa.\n\nHundreds of protesters stormed past barricades onto Tel Aviv's major highway. Riot police fired stun grenades, leaving thirty-one officers injured in the unrest.\n\nA deadly fire tore through an elderly nursing facility in southern Santa Catarina. Fourteen residents died while several others were pulled to safety by rescuers.\n\nA pregnant woman in Slough secretly signaled for help to an alert stranger. Police swiftly intervened and arrested the suspect, bringing her to safe shelter.\n\nA Chicago truck driver discovered an eight-month-old kitten that slipped into his trailer. He drove 950 miles over Christmas to reunite the pet with its owner.\n\nPakistani authorities shuttered the broadcaster's Islamabad bureau under a sudden ban. Officials claimed coverage of a Balochistan attack violated regulations.\n\nWhich of today's global stories impacts you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
 }
