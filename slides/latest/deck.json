@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic curved Earth horizon illuminated by atmospheric sunlight, behind three expressive chest-up figures including a concerned maritime officer looking through binoculars, a relieved female civilian, and an alert first responder, alongside a looming modern gray naval vessel anchored in open ocean. Layer the subjects into one cohesive, cinematic vertical 4:5 composition without split boxes, text, letters, logos, or watermarks.",
- "comment_question": "Which of today's global stories impacts you the most?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon behind two or three expressive chest-up people, plus the single most striking visual prop grounded in today's stories. Layer the subjects into one cohesive, cinematic vertical 4:5 composition; do not use split landscape boxes. No text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's developing global stories surprised you the most?",
  "slides": [
   {
-   "region": "Americas",
-   "headline": "A UNITED STATES NAVY WARSHIP SIGHTED NEAR CUBA TRIGGERS **MOUNTING FEARS OF MILITARY INTERVENTION**",
-   "caption": "A cruise ship filmed an American naval warship just eight miles off Cuba's coast. The sighting stoked severe fears as Washington weighs direct military action.",
-   "scene_prompt": "A photorealistic 4:5 editorial shot of the massive gray hull of an expeditionary mobile naval base ship navigating deep blue Caribbean waters under a tense, sun-drenched sky.",
-   "badge": "CARIBBEAN TENSIONS",
-   "photo": 14,
-   "source_post": 14,
-   "source_url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html"
+   "region": "Middle East",
+   "headline": "ISRAELI AIRSTRIKE **KILLS HEZBOLLAH** CHIEF OF STAFF IN ESCALATION NEAR BEIRUT",
+   "caption": "An Israeli strike in the Mount Lebanon area targeted senior commander Bilal Abu Issa. The high-stakes attack marks a major escalation in regional hostilities.",
+   "scene_prompt": "A dramatic twilight urban skyline over Beirut with distant smoke rising from a targeted neighborhood, captured in a photorealistic 4:5 editorial style.",
+   "badge": "MAJOR ESCALATION",
+   "photo": 1,
+   "source_post": 1,
+   "source_url": ""
   },
   {
-   "region": "Middle East",
-   "headline": "AN ISRAELI AIRSTRIKE TARGETS HEZBOLLAH’S CHIEF OF STAFF IN A **MAJOR ESCALATION** NEAR BEIRUT",
-   "caption": "Israel struck a residential building near Beirut targeting Hezbollah's chief of staff. The attack marks Israel's closest strike to the capital in several months.",
-   "scene_prompt": "A photorealistic 4:5 vertical night scene of a multi-story urban apartment building in Mount Lebanon with damaged exterior masonry and rising plumes of smoke illuminated by emergency floodlights.",
-   "badge": "BEIRUT STRIKE",
+   "region": "Americas",
+   "headline": "US LAWMAKERS WARN TRUMP **AGAINST MILITARY** ACTION IN SURGING CUBA TENSIONS",
+   "caption": "Congressional members are pushing back against potential military involvement in Cuba. Lawmakers emphasize that diplomacy must take precedence.",
+   "scene_prompt": "A photorealistic 4:5 editorial view of a United States naval vessel patrolling open blue waters near a distant coastline under a tense cloudy sky.",
+   "badge": "FOREIGN POLICY",
    "photo": 17,
    "source_post": 17,
-   "source_url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
-  },
-  {
-   "region": "Technology",
-   "headline": "NORTH KOREAN HACKERS USE **ARTIFICIAL INTELLIGENCE** TO STEAL OVER FOUR HUNDRED MILLION DOLLARS",
-   "caption": "State-backed hackers compromised five exchange workers before a massive crypto theft. Over 1,400 victims were targeted as stolen funds topped $400 million.",
-   "scene_prompt": "A photorealistic vertical 4:5 editorial scene of an open modern cryptocurrency trading desk with multiple monitors displaying lines of code and network breach telemetry in a dim room.",
-   "badge": "CYBER HEIST",
-   "photo": null,
-   "source_post": 18,
-   "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-  },
-  {
-   "region": "Middle East",
-   "headline": "FALLING MISSILE DEBRIS KILLS TWO WOMEN AND INJURES DOZENS IN **CENTRAL RIYADH**",
-   "caption": "Falling shrapnel from an intercepted projectile struck residential areas in Riyadh. Two women died and 24 people suffered injuries during the Yemeni rebel attack.",
-   "scene_prompt": "A photorealistic 4:5 vertical shot of a Riyadh street at dusk where Saudi emergency response crews and ambulances gather near shattered concrete and falling debris cordon tape.",
-   "badge": "RIYADH ATTACK",
-   "photo": null,
-   "source_post": 13,
-   "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXR0SVdNbEowcEhJXzRJY0hMMkI3RmV3dUo5QldKenBJejFqX0RIUmhldENaUm0zTWJMcXJmYS1Vb3Q5cDRHRW95TlV6RDNDRXdUaGhtcFFVYmdydHZ4dm5EcUJRWXpIR0l3SVh6UG9jbTRPSEtIaFp4UmdIYjVEQWkyMndycmgzMWpFeGdfV1laRGhYTHpLOGNUT2lYQVBYOWs3Y1FsazdUaHViWjZYUEVsQWJWV2xmeGhlbVNKRVlUUjA?oc=5"
-  },
-  {
-   "region": "Africa",
-   "headline": "BOKO HARAM MILITANTS KILL FIFTY-SIX SOLDIERS IN A **DEVASTATING LAKE CHAD AMBUSH**",
-   "caption": "Armed militants ambushed a Chadian military patrol along the border region. Fifty-six soldiers were killed as violent insurgent attacks surged across West Africa.",
-   "scene_prompt": "A photorealistic vertical 4:5 shot of arid Sahel terrain along the Lake Chad basin with tire tracks, dusty military vehicles, and somber security forces standing watch at sunset.",
-   "badge": "WEST AFRICA",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Middle East",
-   "headline": "VIOLENT PROTESTS ERUPT IN TEL AVIV AS **DEMONSTRATORS CLASH WITH POLICE** ON HIGHWAY",
-   "caption": "Hundreds of protesters stormed past barricades onto Tel Aviv's major highway. Riot police fired stun grenades, leaving thirty-one officers injured in the unrest.",
-   "scene_prompt": "A photorealistic 4:5 vertical editorial view of a crowded Tel Aviv highway at night filled with smoke, flashing blue police emergency lights, and water cannons facing demonstrators.",
-   "badge": "TEL AVIV PROTESTS",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Americas",
-   "headline": "A FIRE AT A BRAZILIAN CARE HOME KILLS **FOURTEEN ELDERLY RESIDENTS** ON CHRISTMAS",
-   "caption": "A deadly fire tore through an elderly nursing facility in southern Santa Catarina. Fourteen residents died while several others were pulled to safety by rescuers.",
-   "scene_prompt": "A photorealistic 4:5 vertical shot outside a single-story Brazilian retirement home with scorched walls, yellow cordon tape, and local firefighters comforting evacuated survivors.",
-   "badge": "FATAL FIRE",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
   },
   {
    "region": "Europe",
-   "headline": "A SECRET HAND SIGNAL HELPS A **PREGNANT DOMESTIC ABUSE VICTIM** ESCAPE HER CAPTOR",
-   "caption": "A pregnant woman in Slough secretly signaled for help to an alert stranger. Police swiftly intervened and arrested the suspect, bringing her to safe shelter.",
-   "scene_prompt": "A photorealistic 4:5 vertical close-up of a discreet hand gesture signalling distress in a public British high street, with blurry warm shop lights and shoppers passing in the background.",
-   "badge": "DISCREET RESCUE",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss"
+   "headline": "POLISH AIR DEFENCES ON **ALERT AFTER** RUSSIAN DRONE BREACHES AIRSPACE",
+   "caption": "A jet-powered Geran-5 drone crashed in southeastern Poland near Hrubieszow. Authorities placed defense systems on high alert to secure airspace.",
+   "scene_prompt": "A photorealistic 4:5 editorial shot of military personnel inspecting drone wreckage in an open rural field beside a green transport vehicle.",
+   "badge": "BORDER ALERT",
+   "photo": 6,
+   "source_post": 6,
+   "source_url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html"
   },
   {
-   "region": "United States",
-   "headline": "A KIND TRUCK DRIVER MAKES A **NINE HUNDRED MILE TRIP** TO RETURN LOST KITTEN",
-   "caption": "A Chicago truck driver discovered an eight-month-old kitten that slipped into his trailer. He drove 950 miles over Christmas to reunite the pet with its owner.",
-   "scene_prompt": "A photorealistic 4:5 vertical shot of a semi-truck driver smiling warmly in the cab of his big rig while gently holding a small curious gray kitten wrapped in a warm blanket.",
-   "badge": "CROSS-COUNTRY RESCUE",
+   "region": "Middle East",
+   "headline": "PRO-NETANYAHU PROTESTERS **CLASH WITH** POLICE IN TEL AVIV STREET UNREST",
+   "caption": "Demonstrations turned violent as protesters lit bonfires and blocked major highways. Scores of individuals and police officers sustained injuries.",
+   "scene_prompt": "A nighttime street scene in Tel Aviv with glowing bonfires, a dense crowd of protesters, and flashing police lights reflecting on pavement.",
+   "badge": "CIVIL UNREST",
+   "photo": 8,
+   "source_post": 8,
+   "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Europe",
+   "headline": "SERBIAS STUDENT MOVEMENT **DECLARES VICTORY** IN HISTORIC PRESIDENTIAL RACE",
+   "caption": "Chemistry professor Radomir Saicic secured over eighty percent of the vote. The historic win ends fourteen years of political dominance.",
+   "scene_prompt": "A jubilant crowd of university students celebrating in a historic European plaza with banners and confetti under bright daylight.",
+   "badge": "ELECTION WIN",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://nypost.com/2026/12/26/us-news/driver-makes-950-mile-round-trip-from-chicago-to-missouri-to-return-kitten-that-snuck-onto-his-moving-truck/"
+   "source_post": 14,
+   "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
   },
   {
    "region": "Asia",
-   "headline": "PAKISTAN SHUTS DOWN **AL JAZEERA BUREAU** FOLLOWING CONTROVERSIAL REPORTING ON A DEADLY MINING ATTACK",
-   "caption": "Pakistani authorities shuttered the broadcaster's Islamabad bureau under a sudden ban. Officials claimed coverage of a Balochistan attack violated regulations.",
-   "scene_prompt": "A photorealistic vertical 4:5 shot of the exterior entrance of a news bureau building in Islamabad with official regulatory notices taped to the closed glass doors.",
-   "badge": "BUREAU BANNED",
+   "headline": "CHINESE ELECTRIC VEHICLES **POSE EXISTENTIAL** THREAT TO DETROIT AUTOMAKERS",
+   "caption": "Rapid production and export of affordable electric vehicles challenge traditional markets. The manufacturing surge threatens domestic trade landscapes.",
+   "scene_prompt": "A vast, densely packed outdoor parking lot filled with rows of colorful modern electric vehicles under a bright sunny sky.",
+   "badge": "MARKET THREAT",
+   "photo": 12,
+   "source_post": 12,
+   "source_url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+  },
+  {
+   "region": "Technology",
+   "headline": "TRUMP WILL NOT SIGN **CHIP EXPORT** BILL BUT ALLOWS LAW TO PASS",
+   "caption": "President Trump refused his signature on legislation tightening AI chip restrictions on China. He argued strict limits would harm bilateral ties.",
+   "scene_prompt": "A formal portrait-style editorial shot of Donald Trump speaking at a podium with an American flag draped softly in the background.",
+   "badge": "POLICY SHIFT",
+   "photo": 18,
+   "source_post": 18,
+   "source_url": "https://www.trend.az/world/4262071.html"
+  },
+  {
+   "region": "Space",
+   "headline": "ASTRONAUTS COMPLETE SPACEDECK REPAIR **TO FIX FAULTY** ISS COOLING PUMP",
+   "caption": "Anil Menon and Joshua Kutryk successfully replaced a failed coolant pump module. The grueling spacewalk restored the station's cooling system.",
+   "scene_prompt": "A photorealistic 4:5 editorial image of an astronaut working in spacesuit outside the International Space Station against the black curve of Earth.",
+   "badge": "SPACE MISSION",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
+  },
+  {
+   "region": "Middle East",
+   "headline": "BEIRUT AIRPORT SUSPENDS FLIGHTS **AS HEZBOLLAH** PROTESTS BLOCK ACCESS",
+   "caption": "Authorities suspended flights after supporters resumed roadblocks following a Christmas pause. The national carrier cancelled thirty-six flights.",
+   "scene_prompt": "A grounded commercial airplane parked near an airport terminal building under a hazy afternoon sky with no passenger activity.",
+   "badge": "TRAVEL DISRUPTION",
+   "photo": null,
+   "source_post": 2,
+   "source_url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+  },
+  {
+   "region": "Energy",
+   "headline": "IRAN CLAIMS NUCLEAR ACTIVITIES **HAVE ACCELERATED** DESPITE FOREIGN ATTACKS",
+   "caption": "The head of Iran's Atomic Energy Organization stated capabilities remain unaffected. Officials asserted the program is stronger than ever before.",
+   "scene_prompt": "A high-tech scientific research facility interior with advanced instrumentation and control panels illuminated in cool blue light.",
+   "badge": "NUCLEAR UPDATE",
    "photo": null,
    "source_post": 11,
-   "source_url": "https://www.azernews.az/region/269960.html"
+   "source_url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
   }
  ],
- "date": "2026-12-27",
- "caption": "Your 24-Hour World News Brief:\n\nA cruise ship filmed an American naval warship just eight miles off Cuba's coast. The sighting stoked severe fears as Washington weighs direct military action.\n\nIsrael struck a residential building near Beirut targeting Hezbollah's chief of staff. The attack marks Israel's closest strike to the capital in several months.\n\nState-backed hackers compromised five exchange workers before a massive crypto theft. Over 1,400 victims were targeted as stolen funds topped $400 million.\n\nFalling shrapnel from an intercepted projectile struck residential areas in Riyadh. Two women died and 24 people suffered injuries during the Yemeni rebel attack.\n\nArmed militants ambushed a Chadian military patrol along the border region. Fifty-six soldiers were killed as violent insurgent attacks surged across West Africa.\n\nHundreds of protesters stormed past barricades onto Tel Aviv's major highway. Riot police fired stun grenades, leaving thirty-one officers injured in the unrest.\n\nA deadly fire tore through an elderly nursing facility in southern Santa Catarina. Fourteen residents died while several others were pulled to safety by rescuers.\n\nA pregnant woman in Slough secretly signaled for help to an alert stranger. Police swiftly intervened and arrested the suspect, bringing her to safe shelter.\n\nA Chicago truck driver discovered an eight-month-old kitten that slipped into his trailer. He drove 950 miles over Christmas to reunite the pet with its owner.\n\nPakistani authorities shuttered the broadcaster's Islamabad bureau under a sudden ban. Officials claimed coverage of a Balochistan attack violated regulations.\n\nWhich of today's global stories impacts you the most?\n\nFollow @midworlddaily for updates. Find our live 24/7 Telegram channels via the link in bio."
+ "date": "2026-12-28",
+ "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nAn Israeli strike in the Mount Lebanon area targeted senior commander Bilal Abu Issa. The high-stakes attack marks a major escalation in regional hostilities.\n\nCongressional members are pushing back against potential military involvement in Cuba. Lawmakers emphasize that diplomacy must take precedence.\n\nA jet-powered Geran-5 drone crashed in southeastern Poland near Hrubieszow. Authorities placed defense systems on high alert to secure airspace.\n\nDemonstrations turned violent as protesters lit bonfires and blocked major highways. Scores of individuals and police officers sustained injuries.\n\nChemistry professor Radomir Saicic secured over eighty percent of the vote. The historic win ends fourteen years of political dominance.\n\nRapid production and export of affordable electric vehicles challenge traditional markets. The manufacturing surge threatens domestic trade landscapes.\n\nPresident Trump refused his signature on legislation tightening AI chip restrictions on China. He argued strict limits would harm bilateral ties.\n\nAnil Menon and Joshua Kutryk successfully replaced a failed coolant pump module. The grueling spacewalk restored the station's cooling system.\n\nAuthorities suspended flights after supporters resumed roadblocks following a Christmas pause. The national carrier cancelled thirty-six flights.\n\nThe head of Iran's Atomic Energy Organization stated capabilities remain unaffected. Officials asserted the program is stronger than ever before.\n\nWhich of today's developing global stories surprised you the most?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
 }
