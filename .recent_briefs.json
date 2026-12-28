@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-12-23",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Trump Rules Out Immediate Strikes on Iran",
-    "tease": "Trump signals no immediate strikes on Iran after summit"
-   },
-   {
-    "topic": "Lebanon",
-    "headline": "Hezbollah Supporters Clash Across Beirut Streets",
-    "tease": "Violent protests shut down key routes in Beirut"
-   },
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Russian Strikes Pummel Ukraine Ahead of Ceasefire",
-    "tease": "Russian bombardment hits Ukrainian bridges before holiday truce"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Fed Signals Rate Pause as Nvidia Spends",
-    "tease": "Markets weigh Fed rate trajectories and tech spending"
-   },
-   {
-    "topic": "United States",
-    "headline": "Court Halts Somali Refugee Deportation Deadline",
-    "tease": "Federal court blocks sudden Somali refugee removals"
-   },
-   {
-    "topic": "Technology",
-    "headline": "Autonomous Safety Alarms and Cybercab Delivery",
-    "tease": "Tesla delivers first Cybercab as researchers raise alarms"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Briefs on Politics and Diplomacy",
-    "tease": "Quick updates spanning European ballots and diplomacy"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Holiday Ceasefires and Economic Inflation Gauges Ahead",
-    "tease": "Crucial diplomatic deadlines and holiday truces ahead"
-   }
-  ]
- },
- {
   "date": "2026-12-24",
   "stories": [
    {
@@ -166,6 +121,46 @@
     "topic": "What to Watch",
     "headline": "Crucial Elections and Diplomatic Deadlines Ahead",
     "tease": "Serbian elections and New Year strikes ahead this week"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Israel Targets Hezbollah Military Chief in Beirut",
+    "tease": "Israel strikes Hezbollah's military leadership as Tel Aviv erupts in unrest"
+   },
+   {
+    "topic": "NATO Airspace",
+    "headline": "Russian Jet Drone Crashes Deep Inside Poland",
+    "tease": "A Russian jet-powered drone crashes across the Polish border"
+   },
+   {
+    "topic": "Caribbean Tensions",
+    "headline": "Congress Resists White House Military Threat on Cuba",
+    "tease": "Lawmakers push back as Washington weighs military action against Cuba"
+   },
+   {
+    "topic": "Automotive",
+    "headline": "Chinese Electric Cars Threaten Detroit Automakers",
+    "tease": "Cheap Chinese electric cars mount an existential threat to Detroit"
+   },
+   {
+    "topic": "Europe",
+    "headline": "Student Movement Sweeps Serbia's Presidential Election",
+    "tease": "A student movement candidate wins Serbia's presidency by a landslide"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs on Remittances Cyberattacks and Encryption",
+    "tease": "Tonight's global briefing covers cyber theft, remittances, and encryption"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Diplomatic Clashes and Border Security Challenges Ahead",
+    "tease": "Crucial diplomatic flashpoints and air defenses define the week ahead"
    }
   ]
  }
