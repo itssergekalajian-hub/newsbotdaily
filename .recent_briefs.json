@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-12-24",
-  "stories": [
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Uneasy Christmas Truce Takes Effect Across Frontline",
-    "tease": "A holiday ceasefire begins across Ukraine under immediate mutual fire."
-   },
-   {
-    "topic": "US and China",
-    "headline": "Washington and Beijing Agree to Extend Trade Truce",
-    "tease": "Washington and Beijing prolong their tariff pause despite semiconductor friction."
-   },
-   {
-    "topic": "Markets",
-    "headline": "Inflation Jolt Lifts Bond Yields as Takeover Looms",
-    "tease": "Bond yields push higher after unexpected inflation figures surprise investors."
-   },
-   {
-    "topic": "Technology",
-    "headline": "Sam Altman Urges Federal Guardrails for Artificial Intelli",
-    "tease": "OpenAI chief calls for a dedicated federal agency to regulate smarter machines."
-   },
-   {
-    "topic": "United States",
-    "headline": "Pentagon Aircraft Approved for Domestic Deportation Operat",
-    "tease": "The Pentagon commits military transport to expand federal deportation flights."
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Briefs on Retaliatory Strikes and Everton Transfer",
-    "tease": "Border skirmishes in Asia and transfer drama round out world headlines."
-   },
-   {
-    "topic": "Football",
-    "headline": "Hansi Flick Names Champions League His Ultimate Twenty Twe",
-    "tease": "And finally tonight, Hansi Flick sets his sights on European football's crown."
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Holiday Ceasefire Expirations and White House Cuba Deadlin",
-    "tease": "The holiday truce expiration and a White House Cuba deadline head upcoming events."
-   }
-  ]
- },
- {
   "date": "2026-12-25",
   "stories": [
    {
@@ -161,6 +116,51 @@
     "topic": "What to Watch",
     "headline": "Diplomatic Clashes and Border Security Challenges Ahead",
     "tease": "Crucial diplomatic flashpoints and air defenses define the week ahead"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "stories": [
+   {
+    "topic": "Caribbean Tensions",
+    "headline": "United States Strikes Havana Sparking Diplomatic Rupture",
+    "tease": "Airstrikes hit Havana as Cuba severs diplomatic ties with Washington"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Regional Strains Deepen Following Strikes and Assassinatio",
+    "tease": "Israel assesses Hezbollah's retaliation risk after chief of staff killing"
+   },
+   {
+    "topic": "US and China",
+    "headline": "Trump Reverses Signature on Artificial Intelligence Export",
+    "tease": "Trump refuses to sign artificial intelligence chip export curbs"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Singapore Brings Criminal Charges Over Nvidia Server Schem",
+    "tease": "Singapore files criminal charges in massive Nvidia chip conspiracy"
+   },
+   {
+    "topic": "South Asia",
+    "headline": "Sheikh Hasina Blocked at Border Amid Clashes",
+    "tease": "Ousted leader Sheikh Hasina stopped during Bangladesh return attempt"
+   },
+   {
+    "topic": "Europe",
+    "headline": "Student Movement Declares Presidential Victory in Serbia",
+    "tease": "Student movement claims sweeping win in Serbian presidential election"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Cyber Disruptions and Major Global Outages",
+    "tease": "Global research publisher battles multi-day digital outage"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Congressional Deadlines and New Year Tariff Threats",
+    "tease": "Washington deadlines and January tariff showdowns take center stage"
    }
   ]
  }
