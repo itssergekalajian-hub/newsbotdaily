@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A cinematic vertical 4:5 news collage featuring a high-impact Earth horizon in dark space. In the foreground, chest-up portraits of an intense Cuban diplomatic envoy, a determined 99-year-old military veteran graduate in a cap, and a concerned rescue worker in high-visibility gear. Behind them, glowing digital AI server racks and stormy winter clouds overlap seamlessly. Photorealistic editorial photography with dramatic key lighting. No text, logos, or split boxes.",
- "comment_question": "Which of these powerful news stories impacted you the most today?",
+ "cover_scene_prompt": "A bold cinematic vertical 4:5 editorial collage showing the curved horizon of planet Earth against deep space, fronted by expressive portraits of a determined rescue worker in snowy winter gear and an international diplomat, with a sleek high-tech server rack glowing alongside a military jet silhouette. Dramatic lighting, vivid documentary realism, cohesive single composition without split boxes or text.",
+ "comment_question": "Which of these global events do you think will carry the biggest impact heading into 2027?",
  "slides": [
   {
-   "region": "Geopolitics",
-   "headline": "CUBA **SEVERS DIPLOMATIC TIES** WITH THE UNITED STATES AFTER PREDAWN MILITARY STRIKES HIT HAVANA",
-   "caption": "Cuba severed diplomatic relations and ordered American officials to leave Havana. The government vowed to respond forcefully after US airstrikes hit a shipyard.",
-   "scene_prompt": "A tense photorealistic 4:5 editorial scene outside an official government building in Havana with Cuban officials giving a dramatic statement to gathered journalists, smoke visible in the distant background sky.",
-   "badge": "DIPLOMATIC CUT",
-   "photo": 8,
-   "source_post": 8,
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+   "region": "Diplomacy",
+   "headline": "**THE UN SECURITY COUNCIL** CONVENED AN EMERGENCY SESSION TO DEBATE RECENT AMERICAN AIRSTRIKES ON CUBA",
+   "caption": "The UN Security Council held an emergency session following US strikes on Havana. Diplomats sharply clashed over international law as calls for peace grew.",
+   "scene_prompt": "A photorealistic 4:5 editorial shot inside the United Nations Security Council chamber in New York, with national ambassadors seated around the iconic curved wooden table listening intently under focused overhead lighting.",
+   "badge": "EMERGENCY SESSION",
+   "photo": 6,
+   "source_post": 6,
+   "source_url": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/"
   },
   {
-   "region": "Asia",
-   "headline": "OUSTED LEADER SHEIKH HASINA WAS **TURNED BACK AT THE BORDER** AMID VIOLENT POLITICAL CLASHES",
-   "caption": "Former Prime Minister Sheikh Hasina attempted to return from exile but was stopped at the border. Clashes immediately broke out between rival political groups.",
-   "scene_prompt": "A photorealistic 4:5 editorial scene at a heavily guarded international border post with armored security vehicles, crowds of political supporters, and flashing emergency lights.",
-   "badge": "BORDER CLASHES",
-   "photo": 2,
-   "source_post": 2,
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
-  },
-  {
-   "region": "Markets",
-   "headline": "SINGAPORE HAS FIRED **CRIMINAL CHARGES AGAINST MEGASPEED** OVER AN ILLEGAL NVIDIA CHIP SMUGGLING SCHEME",
-   "caption": "Singapore filed criminal charges against Megaspeed for illegally transferring advanced Nvidia chips. The firm faces global scrutiny following a massive scandal.",
-   "scene_prompt": "A photorealistic 4:5 high-tech corporate courtroom exterior in Singapore, featuring slick modern architecture and glass facades illuminated by subtle evening lighting.",
-   "badge": "CHIP SCANDAL",
-   "photo": null,
+   "region": "Security",
+   "headline": "**VLADIMIR PUTIN BLAMED** A TECHNICAL MALFUNCTION AFTER A RUSSIAN CRUISE MISSILE CRASHED INSIDE FINLAND",
+   "caption": "Vladimir Putin told Finland that a cruise missile crossed the border due to a system failure. Finnish officials called the Kremlin leader's apology quite rare.",
+   "scene_prompt": "A photorealistic 4:5 editorial scene of an official state press room in the Kremlin, showing Vladimir Putin seated in an ornate armchair speaking solemnly during an official briefing.",
+   "badge": "AIRSPACE BREACH",
+   "photo": 4,
    "source_post": 4,
-   "source_url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+   "source_url": "https://www.upi.com/Top_News/World-News/2026/12/29/blames-malfunction-missile-entering-Finland-airspace/8191798520952/"
   },
   {
-   "region": "United States",
-   "headline": "A **POWERFUL BOMB CYCLONE** KILLED SEVERAL PEOPLE AND LEFT HUNDREDS OF THOUSANDS WITHOUT POWER",
-   "caption": "A severe nor'easter storm battered the US East Coast with heavy snow and flooding. Over 1,750 flights were canceled as nearly 700,000 homes lost electricity.",
-   "scene_prompt": "A dramatic 4:5 photorealistic editorial shot of a snow-covered suburban street during a powerful nor'easter storm, with downed power lines and heavy snowfall glowing under streetlamps.",
-   "badge": "BOMB CYCLONE",
+   "region": "Rescue",
+   "headline": "**RESCUERS PULLED A DRIVER ALIVE** AFTER FOUR DAYS TRAPPED UNDER A MASSIVE KASHMIR AVALANCHE",
+   "caption": "Emergency crews in Drass rescued a trapped driver four days after snow buried his vehicle. The survivor was pulled out alive from the deep avalanche debris.",
+   "scene_prompt": "A photorealistic 4:5 high-altitude mountain rescue scene in Kashmir, showing rescue workers in neon high-visibility gear digging through deep snowdrifts around a partially exposed vehicle under a dramatic overcast sky.",
+   "badge": "MIRACLE RESCUE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss"
   },
   {
-   "region": "Europe",
-   "headline": "AN **APARTMENT BUILDING COLLAPSED** IN GERMANY LEAVING TWO DEAD AND SEVERAL RESIDENTS TRAPPED",
-   "caption": "A residential building collapsed early Monday in the western German city of Leverkusen. At least two people died while rescue crews search for survivors.",
-   "scene_prompt": "A photorealistic 4:5 emergency search-and-rescue scene in Leverkusen Germany, showing firefighters in protective gear navigating rubble illuminated by bright emergency floodlights.",
-   "badge": "DISASTER",
+   "region": "Technology",
+   "headline": "**HACKERS STOLE ADVANCED AI CODE** FROM GOOGLE SYSTEMS DURING A SOPHISTICATED CHRISTMAS CYBERATTACK",
+   "caption": "Google confirmed that proprietary code for its Gemini AI model was stolen during a holiday breach. The theft adds to mounting alarms over rising cyber threats.",
+   "scene_prompt": "A photorealistic 4:5 shot of a high-security server room with glowing blue LED racks, reflecting off sleek polished flooring as an engineer examines terminal readouts in silhouette.",
+   "badge": "SYSTEM BREACH",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Africa",
-   "headline": "A **DEADLY CONCERT CRUSH** IN CAMEROON KILLED TWENTY ONE PEOPLE IN AN OVERCROWDED STADIUM",
-   "caption": "A massive crowd crush occurred during a stadium concert in the capital city of Yaounde. At least 21 people lost their lives after attendance exceeded capacity.",
-   "scene_prompt": "A 4:5 photorealistic editorial photo of an empty sports stadium at night surrounded by flashing police lights, ambulances, and security barricades following a crisis.",
-   "badge": "STAMPEDE TRAGEDY",
+   "region": "Obituary",
+   "headline": "**ADOPTION RIGHTS CAMPAIGNER PHILOMENA LEE** DIED AT AGE NINETY THREE AFTER DECADES OF ADVOCACY",
+   "caption": "Irish activist Philomena Lee passed away at the age of ninety-three. Her search for her forced-adoption son inspired thousands of families and an Oscar film.",
+   "scene_prompt": "A tender photorealistic 4:5 black-and-white portrait of an elderly Irish woman with gentle eyes and weathered hands, holding a vintage framed photograph by a softly lit window.",
+   "badge": "PASSED AT 93",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Asia",
-   "headline": "JAPAN EXECUTED A MASS KILLER WHO **MURDERED NINETEEN DISABLED PEOPLE** AT A CARE HOME",
-   "caption": "Japan executed two death row inmates including a man convicted of a brutal 2016 stabbing spree. The care home attack claimed 19 lives in a deadly mass killing.",
-   "scene_prompt": "A somber 4:5 photorealistic wide shot of the exterior of a high-security judicial facility in Tokyo, Japan under an overcast early morning sky.",
-   "badge": "JUSTICE",
+   "region": "Culture",
+   "headline": "**AN ELEVEN YEAR OLD BOY** WAS OFFICIALLY ENTHRONED AS THE TOP BUDDHIST LEADER OF MONGOLIA",
+   "caption": "An eleven-year-old US-born child was enthroned as Mongolia's supreme spiritual leader. The Dalai Lama's recognition carries delicate geopolitical significance.",
+   "scene_prompt": "A photorealistic 4:5 ceremonial scene inside an ornate Mongolian Buddhist monastery, with an 11-year-old boy in traditional gold and red ceremonial robes seated gracefully before sacred tapestries.",
+   "badge": "ENTHRONEMENT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Science",
-   "headline": "NEW CT SCANNER TECH **CUTS RADIATION EXPOSURE BY NINETY PERCENT** FOR HOSPITAL PATIENTS",
-   "caption": "Chinese hospitals deployed photon counting CT scanners after a decade of medical research. The technology reduces patient radiation exposure by up to 90 percent.",
-   "scene_prompt": "A futuristic yet warm 4:5 photorealistic hospital radiology room featuring an advanced photon-counting CT scanner machine with soft modern blue ambient lights.",
-   "badge": "MEDICAL TECH",
+   "region": "Vatican",
+   "headline": "**POPE LEO WELCOMED A CHOW CHOW PUPPY** NAMED MAX TO LIVE AT THE VATICAN",
+   "caption": "Pope Leo introduced a six-month-old Chow Chow puppy named Max to the Vatican. The gifted canine companion now travels alongside the pontiff across Rome.",
+   "scene_prompt": "A heartwarming photorealistic 4:5 editorial scene of the Pope in white papal cassock smiling warmly while crouching beside a fluffy six-month-old reddish Chow Chow puppy in a sunlit Vatican garden courtyard.",
+   "badge": "VATICAN GIFT",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/"
+   "source_url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Human Interest",
-   "headline": "A **NINETY NINE YEAR OLD VETERAN** BECAME THE OLDEST GRADUATE IN UNIVERSITY HISTORY",
-   "caption": "World War II Navy veteran Ed Cerni earned his college degree at ninety nine years old. He fulfilled his lifelong dream by becoming UCF's oldest graduate ever.",
-   "scene_prompt": "A heartwarming 4:5 photorealistic portrait of a smiling 99-year-old WWII veteran wearing a navy blue graduation cap and gown, holding a university diploma with pride.",
-   "badge": "INSPIRATION",
+   "region": "Accident",
+   "headline": "**TWO F-16 FIGHTER JETS COLLIDED** ON AN ARIZONA AIRPORT TARMAC AND BURST INTO FLAMES",
+   "caption": "Two Air National Guard F-16 fighter jets collided while taxiing at Tucson International Airport. Both military pilots escaped from the aircraft without injury.",
+   "scene_prompt": "A dramatic photorealistic 4:5 scene at an airfield tarmac with airport emergency response fire trucks spraying white foam onto the scorched fuselage of military fighter aircraft under a sunny desert sky.",
+   "badge": "PILOTS SAFE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/"
+   "source_url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Human Interest",
-   "headline": "A QUICK THINKING MOTORIST **RESCUED A NEIGHBOR AND HER DOG** FROM ATTACKING COYOTES",
-   "caption": "A Washington motorist pulled over to shield a woman and her dog from a coyote swarm. The brave neighbor pulled both victims inside his vehicle just in time.",
-   "scene_prompt": "A 4:5 photorealistic suburban road scene at dusk in Washington state, showing a car parked with open doors beside a sidewalk near misty wooded brush.",
-   "badge": "HEROIC RESCUE",
+   "region": "Heroes",
+   "headline": "**PHILIPPINE COAST GUARD OFFICERS** WERE HONORED AFTER EVACUATING HUNDREDS OF PASSENGERS FROM A SINKING FERRY",
+   "caption": "Two Philippine coast guard heroes were honored for saving passengers on a listing ferry. The duo guided hundreds safely into lifeboats and were rescued last.",
+   "scene_prompt": "A dramatic photorealistic 4:5 maritime night rescue scene showing uniform coast guard officers assisting families into orange lifeboats alongside the illuminated, sharply tilted hull of a ferry vessel in choppy waters.",
+   "badge": "MEDAL OF BRAVERY",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/"
+   "source_url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/"
+  },
+  {
+   "region": "Cybersecurity",
+   "headline": "**WYOMING DECLARED A STATE OF EMERGENCY** AND MOBILIZED THE NATIONAL GUARD FOLLOWING TARGETED CYBERATTACKS",
+   "caption": "Wyoming declared a state of emergency after aggressive cyberattacks hit state systems. Officials deployed the National Guard to protect essential public data.",
+   "scene_prompt": "A photorealistic 4:5 state operations center scene in Wyoming, where National Guard cyber defense specialists in military fatigues monitor wall-sized digital network maps and analytics displays.",
+   "badge": "STATE OF EMERGENCY",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html"
   }
  ],
- "date": "2026-12-29",
- "caption": "Today's Global News: A 24-Hour Brief\n\nCuba severed diplomatic relations and ordered American officials to leave Havana. The government vowed to respond forcefully after US airstrikes hit a shipyard.\n\nFormer Prime Minister Sheikh Hasina attempted to return from exile but was stopped at the border. Clashes immediately broke out between rival political groups.\n\nSingapore filed criminal charges against Megaspeed for illegally transferring advanced Nvidia chips. The firm faces global scrutiny following a massive scandal.\n\nA severe nor'easter storm battered the US East Coast with heavy snow and flooding. Over 1,750 flights were canceled as nearly 700,000 homes lost electricity.\n\nA residential building collapsed early Monday in the western German city of Leverkusen. At least two people died while rescue crews search for survivors.\n\nA massive crowd crush occurred during a stadium concert in the capital city of Yaounde. At least 21 people lost their lives after attendance exceeded capacity.\n\nJapan executed two death row inmates including a man convicted of a brutal 2016 stabbing spree. The care home attack claimed 19 lives in a deadly mass killing.\n\nChinese hospitals deployed photon counting CT scanners after a decade of medical research. The technology reduces patient radiation exposure by up to 90 percent.\n\nWorld War II Navy veteran Ed Cerni earned his college degree at ninety nine years old. He fulfilled his lifelong dream by becoming UCF's oldest graduate ever.\n\nA Washington motorist pulled over to shield a woman and her dog from a coyote swarm. The brave neighbor pulled both victims inside his vehicle just in time.\n\nWhich of these powerful news stories impacted you the most today?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
+ "date": "2026-12-30",
+ "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nThe UN Security Council held an emergency session following US strikes on Havana. Diplomats sharply clashed over international law as calls for peace grew.\n\nVladimir Putin told Finland that a cruise missile crossed the border due to a system failure. Finnish officials called the Kremlin leader's apology quite rare.\n\nEmergency crews in Drass rescued a trapped driver four days after snow buried his vehicle. The survivor was pulled out alive from the deep avalanche debris.\n\nGoogle confirmed that proprietary code for its Gemini AI model was stolen during a holiday breach. The theft adds to mounting alarms over rising cyber threats.\n\nIrish activist Philomena Lee passed away at the age of ninety-three. Her search for her forced-adoption son inspired thousands of families and an Oscar film.\n\nAn eleven-year-old US-born child was enthroned as Mongolia's supreme spiritual leader. The Dalai Lama's recognition carries delicate geopolitical significance.\n\nPope Leo introduced a six-month-old Chow Chow puppy named Max to the Vatican. The gifted canine companion now travels alongside the pontiff across Rome.\n\nTwo Air National Guard F-16 fighter jets collided while taxiing at Tucson International Airport. Both military pilots escaped from the aircraft without injury.\n\nTwo Philippine coast guard heroes were honored for saving passengers on a listing ferry. The duo guided hundreds safely into lifeboats and were rescued last.\n\nWyoming declared a state of emergency after aggressive cyberattacks hit state systems. Officials deployed the National Guard to protect essential public data.\n\nWhich of these global events do you think will carry the biggest impact heading into 2027?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
 }
