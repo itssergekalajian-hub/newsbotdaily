@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-25",
-  "stories": [
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Fragile Christmas Truce Nears Expiration As Breaches Mount",
-    "tease": "Frontline guns pause briefly as Moscow rebuffs ceasefire extensions"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Tehran Vows Retaliation As Regional Disputes Spread Global",
-    "tease": "Iran issues stern warnings and expands diplomatic showdowns"
-   },
-   {
-    "topic": "United States",
-    "headline": "Military Transport Backs Deportations Amid Severe Holiday ",
-    "tease": "Pentagon approves military planes for domestic deportation flights"
-   },
-   {
-    "topic": "Automotive",
-    "headline": "Legacy Automakers Stumble In Booming Chinese Electric Mark",
-    "tease": "Volkswagen faces mounting crisis amid fierce Chinese electric competition"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Emirati Investors Sever Ties With Trump Crypto Enterprise",
-    "tease": "Gulf investors abruptly relinquish stake in Trump crypto project"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Briefs On Vatican Prayers And Tragic Holiday Incide",
-    "tease": "Tragedy strikes Nigerian charity distribution alongside papal peace appeals"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Holiday Ceasefire Expirations And Crucial Policy Deadlines",
-    "tease": "Ceasefire deadlines and shifting trade policies lead the days ahead"
-   }
-  ]
- },
- {
   "date": "2026-12-26",
   "stories": [
    {
@@ -161,6 +121,41 @@
     "topic": "What to Watch",
     "headline": "Congressional Deadlines and New Year Tariff Threats",
     "tease": "Washington deadlines and January tariff showdowns take center stage"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "stories": [
+   {
+    "topic": "Caribbean Tensions",
+    "headline": "Global Backlash Mounts Over Strikes in Cuba",
+    "tease": "Global outrage mounts as Washington defends airstrikes across Havana"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Trump Claims Control of Strait of Hormuz",
+    "tease": "Trump declares total control over vital oil route amid ongoing attacks"
+   },
+   {
+    "topic": "Eastern Europe",
+    "headline": "Deadly Strikes Hit Southern Ukraine Ahead of Truce",
+    "tease": "Russian bombardment kills civilians as Moscow explains stray missile incursion"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Gold Slides as Chinese Hong Kong Imports Tumble",
+    "tease": "Gold retreats as Chinese imports drop sharply through Hong Kong"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Dispatches From Azerbaijan and the Vatican",
+    "tease": "Memorial ceremonies in Baku and new arrivals at the Vatican"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Upcoming War Powers Votes and Ceasefire Deadlines",
+    "tease": "Upcoming legislative battles and critical truce deadlines to watch"
    }
   ]
  }
