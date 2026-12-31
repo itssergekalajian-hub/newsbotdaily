@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-26",
-  "stories": [
-   {
-    "topic": "Russia and Ukraine",
-    "headline": "Missiles Pound Kyiv as Ceasefire Expires",
-    "tease": "Missiles hit Kyiv within minutes as holiday truce expires"
-   },
-   {
-    "topic": "Caribbean Tensions",
-    "headline": "Warship Off Cuba Sparks Global Warnings",
-    "tease": "American warship near Cuba triggers warnings from Beijing"
-   },
-   {
-    "topic": "US and China",
-    "headline": "Beijing Threatens Chaos Over Semiconductor Bill",
-    "tease": "China vows retaliation if microchip bill becomes law"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Chip Giants Power Broader Market Gains",
-    "tease": "Chipmakers Nvidia and Micron anchor Wall Street gains"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Deadly Shrapnel Strikes Saudi Capital Riyadh",
-    "tease": "Missile debris kills two civilians in Saudi capital"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Dispatches From Pakistan and the Vatican",
-    "tease": "Pakistan shutters news bureau while Pope warns on artificial intelligence"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Crucial Elections and Diplomatic Deadlines Ahead",
-    "tease": "Serbian elections and New Year strikes ahead this week"
-   }
-  ]
- },
- {
   "date": "2026-12-27",
   "stories": [
    {
@@ -156,6 +116,46 @@
     "topic": "What to Watch",
     "headline": "Upcoming War Powers Votes and Ceasefire Deadlines",
     "tease": "Upcoming legislative battles and critical truce deadlines to watch"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "stories": [
+   {
+    "topic": "Caribbean Crisis",
+    "headline": "Diplomatic Fallout Mounts Over Cuba Strikes",
+    "tease": "Global condemnation mounts as Washington defends strikes on Cuba"
+   },
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "Ceasefire Takes Effect After Deadly Strikes",
+    "tease": "Ukraine truce begins following massive Russian infrastructure strikes"
+   },
+   {
+    "topic": "North Korea",
+    "headline": "Kim Pledges Long Range Missiles Deployment",
+    "tease": "Pyongyang deploys long-range missiles citing regional aggression"
+   },
+   {
+    "topic": "Cyber Warfare",
+    "headline": "French Parliament Hit in Cyber Surge",
+    "tease": "French parliament crippled by severe holiday cyberattack"
+   },
+   {
+    "topic": "Markets",
+    "headline": "Dollar Slips as AI Giants Stumble",
+    "tease": "Tech breaches and executive controversies shake holiday trading"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs Across Tech and Law",
+    "tease": "Snap settles landmark child safety lawsuit"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "War Powers Votes and Truce Deadlines",
+    "tease": "Ceasefire deadlines and congressional votes headline next week"
    }
   ]
  }
