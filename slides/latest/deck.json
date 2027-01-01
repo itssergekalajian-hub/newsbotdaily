@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A bold cinematic vertical 4:5 editorial collage showing the curved horizon of planet Earth against deep space, fronted by expressive portraits of a determined rescue worker in snowy winter gear and an international diplomat, with a sleek high-tech server rack glowing alongside a military jet silhouette. Dramatic lighting, vivid documentary realism, cohesive single composition without split boxes or text.",
- "comment_question": "Which of these global events do you think will carry the biggest impact heading into 2027?",
+ "cover_scene_prompt": "A cinematic vertical 4:5 editorial centerpiece collage featuring a glowing curved Earth horizon in deep space. In the foreground, three expressive chest-up figures stand layered together: an exhausted Himalayan rescue worker in heavy winter clothes, a focused endurance runner wearing a running vest, and a solemn diplomat. A glowing constellation map of satellites orbiting the globe seamlessly layers into the background sky. Photorealistic editorial lighting, 8k resolution, no split boxes, no text, logos, or watermarks.",
+ "comment_question": "Which of today's headlines resonated with you the most as we begin 2027?",
  "slides": [
   {
-   "region": "Diplomacy",
-   "headline": "**THE UN SECURITY COUNCIL** CONVENED AN EMERGENCY SESSION TO DEBATE RECENT AMERICAN AIRSTRIKES ON CUBA",
-   "caption": "The UN Security Council held an emergency session following US strikes on Havana. Diplomats sharply clashed over international law as calls for peace grew.",
-   "scene_prompt": "A photorealistic 4:5 editorial shot inside the United Nations Security Council chamber in New York, with national ambassadors seated around the iconic curved wooden table listening intently under focused overhead lighting.",
-   "badge": "EMERGENCY SESSION",
-   "photo": 6,
-   "source_post": 6,
-   "source_url": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/"
+   "region": "Crisis",
+   "headline": "A MASSIVE **KASHMIR AVALANCHE** BURIES A REMOTE VILLAGE AND KILLS AT LEAST SIXTY FIVE PEOPLE",
+   "caption": "An avalanche struck GG Sheikh village in Kashmir's Gurez valley. Officials confirmed at least 65 people died while rescue teams search for survivors.",
+   "scene_prompt": "Photorealistic 4:5 editorial photo of rescue teams in heavy winter clothing digging through deep avalanche snow in a mountain valley near buried village homes under a grey winter sky.",
+   "badge": "65 FEARED DEAD",
+   "photo": null,
+   "source_post": 8,
+   "source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Security",
-   "headline": "**VLADIMIR PUTIN BLAMED** A TECHNICAL MALFUNCTION AFTER A RUSSIAN CRUISE MISSILE CRASHED INSIDE FINLAND",
-   "caption": "Vladimir Putin told Finland that a cruise missile crossed the border due to a system failure. Finnish officials called the Kremlin leader's apology quite rare.",
-   "scene_prompt": "A photorealistic 4:5 editorial scene of an official state press room in the Kremlin, showing Vladimir Putin seated in an ornate armchair speaking solemnly during an official briefing.",
-   "badge": "AIRSPACE BREACH",
-   "photo": 4,
-   "source_post": 4,
-   "source_url": "https://www.upi.com/Top_News/World-News/2026/12/29/blames-malfunction-missile-entering-Finland-airspace/8191798520952/"
+   "region": "Energy",
+   "headline": "GLOBAL **OIL PRICES SURGE** AS TEHRAN WARNS IT IS FULLY PREPARED FOR RENEWED WARFARE",
+   "caption": "Oil prices jumped 7 percent after reports that America is weighing fresh strikes on Iran. Tehran declared it is prepared for renewed war.",
+   "scene_prompt": "Photorealistic 4:5 editorial image showing an industrial oil refinery at twilight with dramatic smoke stacks against a stormy red-tinted horizon.",
+   "badge": "OIL UP 7%",
+   "photo": 9,
+   "source_post": 9,
+   "source_url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
   {
-   "region": "Rescue",
-   "headline": "**RESCUERS PULLED A DRIVER ALIVE** AFTER FOUR DAYS TRAPPED UNDER A MASSIVE KASHMIR AVALANCHE",
-   "caption": "Emergency crews in Drass rescued a trapped driver four days after snow buried his vehicle. The survivor was pulled out alive from the deep avalanche debris.",
-   "scene_prompt": "A photorealistic 4:5 high-altitude mountain rescue scene in Kashmir, showing rescue workers in neon high-visibility gear digging through deep snowdrifts around a partially exposed vehicle under a dramatic overcast sky.",
-   "badge": "MIRACLE RESCUE",
+   "region": "Inspiration",
+   "headline": "A BRITISH RUNNER COMPLETES HIS **365TH DAILY HALF MARATHON** TO RAISE HOSPICE FUNDS",
+   "caption": "Endurance runner Mark Allison completed a half marathon every day of 2026. His 365th consecutive run raised over $10,000 for hospice care.",
+   "scene_prompt": "Photorealistic 4:5 photo of an emotional male runner crossing a finish line on a cold morning in northern England, supported by cheering onlookers.",
+   "badge": "365 RUNS COMPLETE",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss"
+   "source_url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"
   },
   {
    "region": "Technology",
-   "headline": "**HACKERS STOLE ADVANCED AI CODE** FROM GOOGLE SYSTEMS DURING A SOPHISTICATED CHRISTMAS CYBERATTACK",
-   "caption": "Google confirmed that proprietary code for its Gemini AI model was stolen during a holiday breach. The theft adds to mounting alarms over rising cyber threats.",
-   "scene_prompt": "A photorealistic 4:5 shot of a high-security server room with glowing blue LED racks, reflecting off sleek polished flooring as an engineer examines terminal readouts in silhouette.",
-   "badge": "SYSTEM BREACH",
+   "headline": "ADVANCED **ARTIFICIAL INTELLIGENCE MODELS** GENERATE MATHEMATICAL PROOFS FOR THE FAMOUS RIEMANN HYPOTHESIS",
+   "caption": "OpenAI and Anthropic systems created novel proofs for the famous Riemann hypothesis. Researchers leveraged advanced AI techniques to solve the math.",
+   "scene_prompt": "Photorealistic 4:5 editorial image of complex mathematical equations and geometric tensor lines glowing softly on a dark monitor glass surface in a high-tech laboratory.",
+   "badge": "MATH BREAKTHROUGH",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+   "source_post": 11,
+   "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
   },
   {
-   "region": "Obituary",
-   "headline": "**ADOPTION RIGHTS CAMPAIGNER PHILOMENA LEE** DIED AT AGE NINETY THREE AFTER DECADES OF ADVOCACY",
-   "caption": "Irish activist Philomena Lee passed away at the age of ninety-three. Her search for her forced-adoption son inspired thousands of families and an Oscar film.",
-   "scene_prompt": "A tender photorealistic 4:5 black-and-white portrait of an elderly Irish woman with gentle eyes and weathered hands, holding a vintage framed photograph by a softly lit window.",
-   "badge": "PASSED AT 93",
+   "region": "World",
+   "headline": "AN ECUADORIAN **MILITARY AIRPLANE CRASHES** INTO RESIDENTIAL HOMES IN CUENCA KILLING TWO AIRMEN",
+   "caption": "A military plane crashed into residential homes near an airport in Cuenca, Ecuador. The tragic impact caused an explosion that killed two airmen.",
+   "scene_prompt": "Photorealistic 4:5 wide editorial view of emergency response vehicles with flashing lights near damaged residential structures in Cuenca under dark gray smoke.",
+   "badge": "FATAL CRASH",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+   "source_post": 4,
+   "source_url": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/"
   },
   {
-   "region": "Culture",
-   "headline": "**AN ELEVEN YEAR OLD BOY** WAS OFFICIALLY ENTHRONED AS THE TOP BUDDHIST LEADER OF MONGOLIA",
-   "caption": "An eleven-year-old US-born child was enthroned as Mongolia's supreme spiritual leader. The Dalai Lama's recognition carries delicate geopolitical significance.",
-   "scene_prompt": "A photorealistic 4:5 ceremonial scene inside an ornate Mongolian Buddhist monastery, with an 11-year-old boy in traditional gold and red ceremonial robes seated gracefully before sacred tapestries.",
-   "badge": "ENTHRONEMENT",
+   "region": "Environment",
+   "headline": "RELENTLESS **CALIFORNIA STORMS FORCE** HISTORIC FIRST POSTPONEMENT OF THE FAMOUS ROSE PARADE",
+   "caption": "A massive atmospheric river storm battered California with torrential rains. Organizers postponed the 137-year-old Rose Parade for the first time.",
+   "scene_prompt": "Photorealistic 4:5 editorial view of flooded streets in California during heavy rain, with palm trees swaying under powerful storm winds.",
+   "badge": "PARADE POSTPONED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "region": "Vatican",
-   "headline": "**POPE LEO WELCOMED A CHOW CHOW PUPPY** NAMED MAX TO LIVE AT THE VATICAN",
-   "caption": "Pope Leo introduced a six-month-old Chow Chow puppy named Max to the Vatican. The gifted canine companion now travels alongside the pontiff across Rome.",
-   "scene_prompt": "A heartwarming photorealistic 4:5 editorial scene of the Pope in white papal cassock smiling warmly while crouching beside a fluffy six-month-old reddish Chow Chow puppy in a sunlit Vatican garden courtyard.",
-   "badge": "VATICAN GIFT",
-   "photo": null,
-   "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+   "region": "Geopolitics",
+   "headline": "RUSSIA AND UKRAINE **EXCHANGE HUNDREDS OF PRISONERS** AS A NEW YEAR CEASEFIRE TAKES HOLD",
+   "caption": "Russia and Ukraine completed a major prisoner exchange under a 48-hour ceasefire. Over 350 detainees returned home on each side for the New Year.",
+   "scene_prompt": "Photorealistic 4:5 editorial photograph of liberated prisoners wrapped in warm coats and blankets greeting family members at a snowy border checkpoint.",
+   "badge": "700 POWS SWAPPED",
+   "photo": 7,
+   "source_post": 7,
+   "source_url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf"
   },
   {
-   "region": "Accident",
-   "headline": "**TWO F-16 FIGHTER JETS COLLIDED** ON AN ARIZONA AIRPORT TARMAC AND BURST INTO FLAMES",
-   "caption": "Two Air National Guard F-16 fighter jets collided while taxiing at Tucson International Airport. Both military pilots escaped from the aircraft without injury.",
-   "scene_prompt": "A dramatic photorealistic 4:5 scene at an airfield tarmac with airport emergency response fire trucks spraying white foam onto the scorched fuselage of military fighter aircraft under a sunny desert sky.",
-   "badge": "PILOTS SAFE",
+   "region": "Markets",
+   "headline": "THE UNITED STATES **RAISES CAR TARIFFS** ON CANADIAN IMPORTS TO THIRTY FIVE PERCENT",
+   "caption": "President Donald Trump signed a proclamation raising Canadian auto tariffs to 35 percent. The decision escalates trade tensions across North America.",
+   "scene_prompt": "Photorealistic 4:5 photo of commercial vehicle transports queued at an international border crossing, viewed through a misty windshield.",
+   "badge": "TARIFFS AT 35%",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-top-1022-rdf"
+   "source_post": 13,
+   "source_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
   },
   {
-   "region": "Heroes",
-   "headline": "**PHILIPPINE COAST GUARD OFFICERS** WERE HONORED AFTER EVACUATING HUNDREDS OF PASSENGERS FROM A SINKING FERRY",
-   "caption": "Two Philippine coast guard heroes were honored for saving passengers on a listing ferry. The duo guided hundreds safely into lifeboats and were rescued last.",
-   "scene_prompt": "A dramatic photorealistic 4:5 maritime night rescue scene showing uniform coast guard officers assisting families into orange lifeboats alongside the illuminated, sharply tilted hull of a ferry vessel in choppy waters.",
-   "badge": "MEDAL OF BRAVERY",
+   "region": "Space Tech",
+   "headline": "REGULATORS APPROVE **EIGHTY EIGHT THOUSAND SATELLITES** FOR ORBITAL SPACE DATA CENTERS",
+   "caption": "The FCC approved Starcloud's plan to launch up to 88,000 low-Earth orbit satellites. The project creates space-based data centers around the globe.",
+   "scene_prompt": "Photorealistic 4:5 digital artwork of sleek low-Earth orbit satellites arrayed against the black backdrop of space above a brightly illuminated Earth continent.",
+   "badge": "88K SATELLITES",
    "photo": null,
-   "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/"
+   "source_post": 10,
+   "source_url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/"
   },
   {
-   "region": "Cybersecurity",
-   "headline": "**WYOMING DECLARED A STATE OF EMERGENCY** AND MOBILIZED THE NATIONAL GUARD FOLLOWING TARGETED CYBERATTACKS",
-   "caption": "Wyoming declared a state of emergency after aggressive cyberattacks hit state systems. Officials deployed the National Guard to protect essential public data.",
-   "scene_prompt": "A photorealistic 4:5 state operations center scene in Wyoming, where National Guard cyber defense specialists in military fatigues monitor wall-sized digital network maps and analytics displays.",
-   "badge": "STATE OF EMERGENCY",
+   "region": "Tragedy",
+   "headline": "A GEORGIA BOUND **TOUR BUS PLUNGES** DOWN A TURKISH RAVINE KILLING TWENTY THREE PEOPLE",
+   "caption": "A holiday tour bus plunged 50 meters into a steep ravine in northeastern Turkey. The tragic crash killed 23 passengers and injured 25 others.",
+   "scene_prompt": "Photorealistic 4:5 editorial image showing emergency lights cutting through darkness on a winding mountainous highway in Turkey near a steep cliff descent.",
+   "badge": "23 KILLED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html"
+   "source_url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-top-1022-rdf"
   }
  ],
- "date": "2026-12-30",
- "caption": "Here's What Happened in the World in the Last 24 Hours:\n\nThe UN Security Council held an emergency session following US strikes on Havana. Diplomats sharply clashed over international law as calls for peace grew.\n\nVladimir Putin told Finland that a cruise missile crossed the border due to a system failure. Finnish officials called the Kremlin leader's apology quite rare.\n\nEmergency crews in Drass rescued a trapped driver four days after snow buried his vehicle. The survivor was pulled out alive from the deep avalanche debris.\n\nGoogle confirmed that proprietary code for its Gemini AI model was stolen during a holiday breach. The theft adds to mounting alarms over rising cyber threats.\n\nIrish activist Philomena Lee passed away at the age of ninety-three. Her search for her forced-adoption son inspired thousands of families and an Oscar film.\n\nAn eleven-year-old US-born child was enthroned as Mongolia's supreme spiritual leader. The Dalai Lama's recognition carries delicate geopolitical significance.\n\nPope Leo introduced a six-month-old Chow Chow puppy named Max to the Vatican. The gifted canine companion now travels alongside the pontiff across Rome.\n\nTwo Air National Guard F-16 fighter jets collided while taxiing at Tucson International Airport. Both military pilots escaped from the aircraft without injury.\n\nTwo Philippine coast guard heroes were honored for saving passengers on a listing ferry. The duo guided hundreds safely into lifeboats and were rescued last.\n\nWyoming declared a state of emergency after aggressive cyberattacks hit state systems. Officials deployed the National Guard to protect essential public data.\n\nWhich of these global events do you think will carry the biggest impact heading into 2027?\n\nFollow @midworlddaily — join our live 24/7 Telegram channels via the link in bio."
+ "date": "2027-01-01",
+ "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nAn avalanche struck GG Sheikh village in Kashmir's Gurez valley. Officials confirmed at least 65 people died while rescue teams search for survivors.\n\nOil prices jumped 7 percent after reports that America is weighing fresh strikes on Iran. Tehran declared it is prepared for renewed war.\n\nEndurance runner Mark Allison completed a half marathon every day of 2026. His 365th consecutive run raised over $10,000 for hospice care.\n\nOpenAI and Anthropic systems created novel proofs for the famous Riemann hypothesis. Researchers leveraged advanced AI techniques to solve the math.\n\nA military plane crashed into residential homes near an airport in Cuenca, Ecuador. The tragic impact caused an explosion that killed two airmen.\n\nA massive atmospheric river storm battered California with torrential rains. Organizers postponed the 137-year-old Rose Parade for the first time.\n\nRussia and Ukraine completed a major prisoner exchange under a 48-hour ceasefire. Over 350 detainees returned home on each side for the New Year.\n\nPresident Donald Trump signed a proclamation raising Canadian auto tariffs to 35 percent. The decision escalates trade tensions across North America.\n\nThe FCC approved Starcloud's plan to launch up to 88,000 low-Earth orbit satellites. The project creates space-based data centers around the globe.\n\nA holiday tour bus plunged 50 meters into a steep ravine in northeastern Turkey. The tragic crash killed 23 passengers and injured 25 others.\n\nWhich of today's headlines resonated with you the most as we begin 2027?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
 }
