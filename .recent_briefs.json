@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-27",
-  "stories": [
-   {
-    "topic": "Middle East",
-    "headline": "Israel Targets Hezbollah Military Chief in Beirut",
-    "tease": "Israel strikes Hezbollah's military leadership as Tel Aviv erupts in unrest"
-   },
-   {
-    "topic": "NATO Airspace",
-    "headline": "Russian Jet Drone Crashes Deep Inside Poland",
-    "tease": "A Russian jet-powered drone crashes across the Polish border"
-   },
-   {
-    "topic": "Caribbean Tensions",
-    "headline": "Congress Resists White House Military Threat on Cuba",
-    "tease": "Lawmakers push back as Washington weighs military action against Cuba"
-   },
-   {
-    "topic": "Automotive",
-    "headline": "Chinese Electric Cars Threaten Detroit Automakers",
-    "tease": "Cheap Chinese electric cars mount an existential threat to Detroit"
-   },
-   {
-    "topic": "Europe",
-    "headline": "Student Movement Sweeps Serbia's Presidential Election",
-    "tease": "A student movement candidate wins Serbia's presidency by a landslide"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Global Briefs on Remittances Cyberattacks and Encryption",
-    "tease": "Tonight's global briefing covers cyber theft, remittances, and encryption"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Diplomatic Clashes and Border Security Challenges Ahead",
-    "tease": "Crucial diplomatic flashpoints and air defenses define the week ahead"
-   }
-  ]
- },
- {
   "date": "2026-12-28",
   "stories": [
    {
@@ -156,6 +116,46 @@
     "topic": "What to Watch",
     "headline": "War Powers Votes and Truce Deadlines",
     "tease": "Ceasefire deadlines and congressional votes headline next week"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "stories": [
+   {
+    "topic": "Middle East",
+    "headline": "Oil Surges as US Weighs Iran Strikes",
+    "tease": "Oil surges as Washington weighs fresh military strikes against Iran."
+   },
+   {
+    "topic": "Caribbean Crisis",
+    "headline": "Trump Formalizes Cuba War Powers as Intelligence Contradic",
+    "tease": "Intelligence agencies contradict White House claims over alleged Cuban missile threats."
+   },
+   {
+    "topic": "Russia and Ukraine",
+    "headline": "New Year Truce Holds Amid Major Prisoner Exchange",
+    "tease": "A forty-eight hour New Year ceasefire largely holds along Ukrainian frontlines."
+   },
+   {
+    "topic": "Markets",
+    "headline": "Treasury Yields Hit Five Percent as Chinese Cars Banned",
+    "tease": "Ten-year Treasury yields close the year at historic twenty-five-year highs."
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs on Disasters and Breakthroughs",
+    "tease": "Tragedy strikes Himalayan villages while artificial intelligence cracks historic mathematics."
+   },
+   {
+    "topic": "Football",
+    "headline": "BBC Pundit Troy Deeney Unveils Premier League Lineup",
+    "tease": "And finally, Troy Deeney honors goalkeeping brilliance in Premier League selections."
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Congress Convenes on War Powers and Truce Expirations",
+    "tease": "War powers votes and expiring truces headline the first week of twenty twenty-seven."
    }
   ]
  }
