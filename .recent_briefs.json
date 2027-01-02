@@ -1,50 +1,5 @@
 [
  {
-  "date": "2026-12-28",
-  "stories": [
-   {
-    "topic": "Caribbean Tensions",
-    "headline": "United States Strikes Havana Sparking Diplomatic Rupture",
-    "tease": "Airstrikes hit Havana as Cuba severs diplomatic ties with Washington"
-   },
-   {
-    "topic": "Middle East",
-    "headline": "Regional Strains Deepen Following Strikes and Assassinatio",
-    "tease": "Israel assesses Hezbollah's retaliation risk after chief of staff killing"
-   },
-   {
-    "topic": "US and China",
-    "headline": "Trump Reverses Signature on Artificial Intelligence Export",
-    "tease": "Trump refuses to sign artificial intelligence chip export curbs"
-   },
-   {
-    "topic": "Markets",
-    "headline": "Singapore Brings Criminal Charges Over Nvidia Server Schem",
-    "tease": "Singapore files criminal charges in massive Nvidia chip conspiracy"
-   },
-   {
-    "topic": "South Asia",
-    "headline": "Sheikh Hasina Blocked at Border Amid Clashes",
-    "tease": "Ousted leader Sheikh Hasina stopped during Bangladesh return attempt"
-   },
-   {
-    "topic": "Europe",
-    "headline": "Student Movement Declares Presidential Victory in Serbia",
-    "tease": "Student movement claims sweeping win in Serbian presidential election"
-   },
-   {
-    "topic": "Also Today",
-    "headline": "Cyber Disruptions and Major Global Outages",
-    "tease": "Global research publisher battles multi-day digital outage"
-   },
-   {
-    "topic": "What to Watch",
-    "headline": "Congressional Deadlines and New Year Tariff Threats",
-    "tease": "Washington deadlines and January tariff showdowns take center stage"
-   }
-  ]
- },
- {
   "date": "2026-12-29",
   "stories": [
    {
@@ -156,6 +111,46 @@
     "topic": "What to Watch",
     "headline": "Congress Convenes on War Powers and Truce Expirations",
     "tease": "War powers votes and expiring truces headline the first week of twenty twenty-seven."
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "stories": [
+   {
+    "topic": "Trade Warfare",
+    "headline": "Trump Hikes Canadian Tariffs Amid Auto Dispute",
+    "tease": "Trump escalates trade battles with steep duties on Canadian autos"
+   },
+   {
+    "topic": "Middle East",
+    "headline": "Tehran Plans Talks as US Weighs Strikes",
+    "tease": "Tehran calls regional talks as fears of American strikes mount"
+   },
+   {
+    "topic": "Caribbean Crisis",
+    "headline": "Trump Signals Castro Exit After Havana Strikes",
+    "tease": "Trump expects the Castro family to depart Cuba"
+   },
+   {
+    "topic": "Markets",
+    "headline": "New York AI Safety Mandate Takes Effect",
+    "tease": "New York enforces strict seventy-two-hour reporting for artificial intelligence"
+   },
+   {
+    "topic": "South Asia",
+    "headline": "Scores Killed in Pakistan Frontier Military Clashes",
+    "tease": "Dozens die in fierce clashes across southwestern Pakistan"
+   },
+   {
+    "topic": "Also Today",
+    "headline": "Global Briefs on Courts and Capital",
+    "tease": "Courts push back on clemency and political divisions"
+   },
+   {
+    "topic": "What to Watch",
+    "headline": "Impending Auto Tariffs and Tehran Diplomatic Talks",
+    "tease": "Trade deadlines and regional summits head the coming week"
    }
   ]
  }
