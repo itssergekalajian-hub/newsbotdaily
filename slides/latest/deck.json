@@ -1,108 +1,108 @@
 {
- "cover_scene_prompt": "A cinematic vertical 4:5 editorial centerpiece collage featuring a glowing curved Earth horizon in deep space. In the foreground, three expressive chest-up figures stand layered together: an exhausted Himalayan rescue worker in heavy winter clothes, a focused endurance runner wearing a running vest, and a solemn diplomat. A glowing constellation map of satellites orbiting the globe seamlessly layers into the background sky. Photorealistic editorial lighting, 8k resolution, no split boxes, no text, logos, or watermarks.",
- "comment_question": "Which of today's headlines resonated with you the most as we begin 2027?",
+ "cover_scene_prompt": "A bold, high-impact global-news centerpiece collage: a dramatic Earth horizon glowing softly against deep space behind three expressive chest-up figures including a concerned diplomat, a resilient emergency responder, and a wildlife researcher holding field telemetry equipment, layered seamlessly beside a distant silhouetted night skyline illuminated by flashes of light. Rich cinematic lighting, vertical 4:5 composition, no text, letters, logos, or watermarks.",
+ "comment_question": "Which of today's global developments will have the biggest impact on the year ahead?",
  "slides": [
   {
-   "region": "Crisis",
-   "headline": "A MASSIVE **KASHMIR AVALANCHE** BURIES A REMOTE VILLAGE AND KILLS AT LEAST SIXTY FIVE PEOPLE",
-   "caption": "An avalanche struck GG Sheikh village in Kashmir's Gurez valley. Officials confirmed at least 65 people died while rescue teams search for survivors.",
-   "scene_prompt": "Photorealistic 4:5 editorial photo of rescue teams in heavy winter clothing digging through deep avalanche snow in a mountain valley near buried village homes under a grey winter sky.",
-   "badge": "65 FEARED DEAD",
+   "region": "Middle East",
+   "headline": "THE UNITED STATES AND ISRAEL LAUNCH **MASSIVE AIRSTRIKES** TARGETING MILITARY SITES ACROSS IRAN",
+   "caption": "Joint American and Israeli strikes hit missile sites across Iran. The unprecedented operation targeted military leadership and nuclear installations.",
+   "scene_prompt": "A dramatic wide editorial night scene of a distant desert military airfield illuminated by smoke plumes and flashing fires along the horizon under a dark sky.",
+   "badge": "MAJOR ESCALATION",
    "photo": null,
-   "source_post": 8,
-   "source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Energy",
-   "headline": "GLOBAL **OIL PRICES SURGE** AS TEHRAN WARNS IT IS FULLY PREPARED FOR RENEWED WARFARE",
-   "caption": "Oil prices jumped 7 percent after reports that America is weighing fresh strikes on Iran. Tehran declared it is prepared for renewed war.",
-   "scene_prompt": "Photorealistic 4:5 editorial image showing an industrial oil refinery at twilight with dramatic smoke stacks against a stormy red-tinted horizon.",
-   "badge": "OIL UP 7%",
-   "photo": 9,
    "source_post": 9,
-   "source_url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+   "source_url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
   },
   {
-   "region": "Inspiration",
-   "headline": "A BRITISH RUNNER COMPLETES HIS **365TH DAILY HALF MARATHON** TO RAISE HOSPICE FUNDS",
-   "caption": "Endurance runner Mark Allison completed a half marathon every day of 2026. His 365th consecutive run raised over $10,000 for hospice care.",
-   "scene_prompt": "Photorealistic 4:5 photo of an emotional male runner crossing a finish line on a cold morning in northern England, supported by cheering onlookers.",
-   "badge": "365 RUNS COMPLETE",
+   "region": "United States",
+   "headline": "CALIFORNIA SUPREME COURT BLOCKS GOVERNOR NEWSOM FROM COMMUTING HUNDREDS OF **DEATH ROW SENTENCES**",
+   "caption": "State justices blocked Governor Gavin Newsom from granting blanket clemency. The decision leaves 548 prisoners facing capital punishment on death row.",
+   "scene_prompt": "An editorial photograph inside an ornate high-ceilinged courtroom with carved wooden benches and a grand judicial bench under warm dramatic lighting.",
+   "badge": "DEATH ROW RULING",
+   "photo": 1,
+   "source_post": 1,
+   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5"
+  },
+  {
+   "region": "United States",
+   "headline": "WISCONSIN GOVERNOR COMMUTES THE **LIFE SENTENCE** OF MAKING A MURDERER SUBJECT BRENDAN DASSEY",
+   "caption": "Governor Tony Evers commuted the life sentence of prison inmate Brendan Dassey. The controversial clemency order paves the way for his eventual release.",
+   "scene_prompt": "A somber, realistic portrait of an empty visitor room in a correctional facility with cold ambient light filtering through high reinforced windows.",
+   "badge": "SENTENCE COMMUTED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"
+   "source_url": ""
   },
   {
    "region": "Technology",
-   "headline": "ADVANCED **ARTIFICIAL INTELLIGENCE MODELS** GENERATE MATHEMATICAL PROOFS FOR THE FAMOUS RIEMANN HYPOTHESIS",
-   "caption": "OpenAI and Anthropic systems created novel proofs for the famous Riemann hypothesis. Researchers leveraged advanced AI techniques to solve the math.",
-   "scene_prompt": "Photorealistic 4:5 editorial image of complex mathematical equations and geometric tensor lines glowing softly on a dark monitor glass surface in a high-tech laboratory.",
-   "badge": "MATH BREAKTHROUGH",
+   "headline": "NEW YORK ENFORCES STRICT **AI SAFETY RULES** MANDATING EMERGENCY INCIDENT REPORTING WITHIN DAYS",
+   "caption": "New York's RAISE Act took effect to regulate top frontier AI companies. Firms like OpenAI must disclose critical safety incidents within 72 hours.",
+   "scene_prompt": "A high-tech server facility filled with towering racks of glowing blue and amber computing hardware reflected across polished concrete floors.",
+   "badge": "72-HOUR MANDATE",
    "photo": null,
-   "source_post": 11,
-   "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+   "source_post": 5,
+   "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
   },
   {
-   "region": "World",
-   "headline": "AN ECUADORIAN **MILITARY AIRPLANE CRASHES** INTO RESIDENTIAL HOMES IN CUENCA KILLING TWO AIRMEN",
-   "caption": "A military plane crashed into residential homes near an airport in Cuenca, Ecuador. The tragic impact caused an explosion that killed two airmen.",
-   "scene_prompt": "Photorealistic 4:5 wide editorial view of emergency response vehicles with flashing lights near damaged residential structures in Cuenca under dark gray smoke.",
-   "badge": "FATAL CRASH",
-   "photo": null,
-   "source_post": 4,
-   "source_url": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/"
+   "region": "Global Trade",
+   "headline": "CHINA PROMISES **SWIFT RETALIATION** AFTER THE UNITED STATES BANS ALL CHINESE VEHICLES NATIONWIDE",
+   "caption": "China promised countermeasures over new US laws banning Chinese motor vehicles. Officials warned the protectionist embargo deprives drivers of affordable cars.",
+   "scene_prompt": "An expansive industrial shipping port dock lined with thousands of brand-new modern electric cars neatly parked under vast commercial cargo cranes.",
+   "badge": "TRADE RETALIATION",
+   "photo": 8,
+   "source_post": 8,
+   "source_url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html"
   },
   {
-   "region": "Environment",
-   "headline": "RELENTLESS **CALIFORNIA STORMS FORCE** HISTORIC FIRST POSTPONEMENT OF THE FAMOUS ROSE PARADE",
-   "caption": "A massive atmospheric river storm battered California with torrential rains. Organizers postponed the 137-year-old Rose Parade for the first time.",
-   "scene_prompt": "Photorealistic 4:5 editorial view of flooded streets in California during heavy rain, with palm trees swaying under powerful storm winds.",
-   "badge": "PARADE POSTPONED",
+   "region": "Europe",
+   "headline": "STORM ERIC BATTERS FRANCE WITH BLIZZARDS AND CUTS **POWER TO OVER HALF A MILLION** HOMES",
+   "caption": "Violent winds and blizzards from Storm Eric paralyzed transport across France. The extreme weather injured three people and cut electricity to 550,000 homes.",
+   "scene_prompt": "A French village street engulfed in heavy driving snow and gale-force winds, with downed power lines and darkened homes under a stormy grey winter sky.",
+   "badge": "550K WITHOUT POWER",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+   "source_url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
   },
   {
-   "region": "Geopolitics",
-   "headline": "RUSSIA AND UKRAINE **EXCHANGE HUNDREDS OF PRISONERS** AS A NEW YEAR CEASEFIRE TAKES HOLD",
-   "caption": "Russia and Ukraine completed a major prisoner exchange under a 48-hour ceasefire. Over 350 detainees returned home on each side for the New Year.",
-   "scene_prompt": "Photorealistic 4:5 editorial photograph of liberated prisoners wrapped in warm coats and blankets greeting family members at a snowy border checkpoint.",
-   "badge": "700 POWS SWAPPED",
-   "photo": 7,
-   "source_post": 7,
-   "source_url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf"
-  },
-  {
-   "region": "Markets",
-   "headline": "THE UNITED STATES **RAISES CAR TARIFFS** ON CANADIAN IMPORTS TO THIRTY FIVE PERCENT",
-   "caption": "President Donald Trump signed a proclamation raising Canadian auto tariffs to 35 percent. The decision escalates trade tensions across North America.",
-   "scene_prompt": "Photorealistic 4:5 photo of commercial vehicle transports queued at an international border crossing, viewed through a misty windshield.",
-   "badge": "TARIFFS AT 35%",
+   "region": "Wildlife",
+   "headline": "WILD EUROPEAN KITTENS BORN IN SOMERSET WOODLANDS MARK A **CENTURY LONG CONSERVATION TRIUMPH**",
+   "caption": "Trail cameras spotted wildcat kittens in Somerset after a century of extinction. The births show thirty-six released predators are flourishing in local forests.",
+   "scene_prompt": "A close-up photorealistic shot of an adorable European wildcat kitten with distinct tabby stripes nestled among mossy roots on an English forest floor.",
+   "badge": "CENTENNIAL MIRACLE",
    "photo": null,
-   "source_post": 13,
-   "source_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+   "source_post": null,
+   "source_url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/"
   },
   {
-   "region": "Space Tech",
-   "headline": "REGULATORS APPROVE **EIGHTY EIGHT THOUSAND SATELLITES** FOR ORBITAL SPACE DATA CENTERS",
-   "caption": "The FCC approved Starcloud's plan to launch up to 88,000 low-Earth orbit satellites. The project creates space-based data centers around the globe.",
-   "scene_prompt": "Photorealistic 4:5 digital artwork of sleek low-Earth orbit satellites arrayed against the black backdrop of space above a brightly illuminated Earth continent.",
-   "badge": "88K SATELLITES",
+   "region": "Americas",
+   "headline": "CUBA DEFENDS ITS **DOMESTIC DRONE PROGRAM** AS PURELY DEFENSIVE FOLLOWING AMERICAN SHIPYARD AIRSTRIKES",
+   "caption": "Cuba claimed its targeted drone fleet was built strictly for national defense. A military shipyard in Havana was shredded by strikes that wrecked dozens of craft.",
+   "scene_prompt": "A coastal naval shipyard featuring damaged maritime hangars and twisted steel girders overlooking tropical blue water under a clear daytime sky.",
+   "badge": "NAVAL SHIPYARD HIT",
    "photo": null,
    "source_post": 10,
-   "source_url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/"
+   "source_url": "https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/"
   },
   {
-   "region": "Tragedy",
-   "headline": "A GEORGIA BOUND **TOUR BUS PLUNGES** DOWN A TURKISH RAVINE KILLING TWENTY THREE PEOPLE",
-   "caption": "A holiday tour bus plunged 50 meters into a steep ravine in northeastern Turkey. The tragic crash killed 23 passengers and injured 25 others.",
-   "scene_prompt": "Photorealistic 4:5 editorial image showing emergency lights cutting through darkness on a winding mountainous highway in Turkey near a steep cliff descent.",
-   "badge": "23 KILLED",
+   "region": "United States",
+   "headline": "ACCIDENTAL BOX TRUCK EXPLOSION SHATTERS AN **EAST VILLAGE STREET** AND INJURES EIGHT PEOPLE",
+   "caption": "A propane cooking stove ignited an accidental box truck explosion in Manhattan. The powerful blast shattered storefront windows and left eight people injured.",
+   "scene_prompt": "Emergency responders and fire trucks cordoning off a New York City avenue littered with glass shards and structural debris beside a damaged commercial truck.",
+   "badge": "8 PEOPLE INJURED",
    "photo": null,
    "source_post": null,
-   "source_url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-top-1022-rdf"
+   "source_url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Middle East",
+   "headline": "UNITED NATIONS PEACEKEEPERS BEGIN **HISTORIC WITHDRAWAL** FROM LEBANON AFTER FIVE DECADES ON DUTY",
+   "caption": "UN peacekeepers began withdrawing from southern Lebanon after forty-eight years. The phased departure aims to prevent an abrupt security crisis along the border.",
+   "scene_prompt": "A United Nations armored convoy with blue flags slowly driving along a rugged Mediterranean hillside outpost overlooking rolling dusty border terrain.",
+   "badge": "PEACEKEEPERS EXIT",
+   "photo": null,
+   "source_post": null,
+   "source_url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
   }
  ],
- "date": "2027-01-01",
- "caption": "The World in the Last 24 Hours: The Stories That Matter\n\nAn avalanche struck GG Sheikh village in Kashmir's Gurez valley. Officials confirmed at least 65 people died while rescue teams search for survivors.\n\nOil prices jumped 7 percent after reports that America is weighing fresh strikes on Iran. Tehran declared it is prepared for renewed war.\n\nEndurance runner Mark Allison completed a half marathon every day of 2026. His 365th consecutive run raised over $10,000 for hospice care.\n\nOpenAI and Anthropic systems created novel proofs for the famous Riemann hypothesis. Researchers leveraged advanced AI techniques to solve the math.\n\nA military plane crashed into residential homes near an airport in Cuenca, Ecuador. The tragic impact caused an explosion that killed two airmen.\n\nA massive atmospheric river storm battered California with torrential rains. Organizers postponed the 137-year-old Rose Parade for the first time.\n\nRussia and Ukraine completed a major prisoner exchange under a 48-hour ceasefire. Over 350 detainees returned home on each side for the New Year.\n\nPresident Donald Trump signed a proclamation raising Canadian auto tariffs to 35 percent. The decision escalates trade tensions across North America.\n\nThe FCC approved Starcloud's plan to launch up to 88,000 low-Earth orbit satellites. The project creates space-based data centers around the globe.\n\nA holiday tour bus plunged 50 meters into a steep ravine in northeastern Turkey. The tragic crash killed 23 passengers and injured 25 others.\n\nWhich of today's headlines resonated with you the most as we begin 2027?\n\nFollow @midworlddaily — find our live 24/7 Telegram channels through the link in bio."
+ "date": "2027-01-02",
+ "caption": "Today's Global News: A 24-Hour Brief\n\nJoint American and Israeli strikes hit missile sites across Iran. The unprecedented operation targeted military leadership and nuclear installations.\n\nState justices blocked Governor Gavin Newsom from granting blanket clemency. The decision leaves 548 prisoners facing capital punishment on death row.\n\nGovernor Tony Evers commuted the life sentence of prison inmate Brendan Dassey. The controversial clemency order paves the way for his eventual release.\n\nNew York's RAISE Act took effect to regulate top frontier AI companies. Firms like OpenAI must disclose critical safety incidents within 72 hours.\n\nChina promised countermeasures over new US laws banning Chinese motor vehicles. Officials warned the protectionist embargo deprives drivers of affordable cars.\n\nViolent winds and blizzards from Storm Eric paralyzed transport across France. The extreme weather injured three people and cut electricity to 550,000 homes.\n\nTrail cameras spotted wildcat kittens in Somerset after a century of extinction. The births show thirty-six released predators are flourishing in local forests.\n\nCuba claimed its targeted drone fleet was built strictly for national defense. A military shipyard in Havana was shredded by strikes that wrecked dozens of craft.\n\nA propane cooking stove ignited an accidental box truck explosion in Manhattan. The powerful blast shattered storefront windows and left eight people injured.\n\nUN peacekeepers began withdrawing from southern Lebanon after forty-eight years. The phased departure aims to prevent an abrupt security crisis along the border.\n\nWhich of today's global developments will have the biggest impact on the year ahead?\n\nFollow @midworlddaily. Get live 24/7 Telegram updates through the link in bio."
 }
