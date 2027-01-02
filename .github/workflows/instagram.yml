@@ -1,12 +1,12 @@
 name: MidWorld Today (Instagram)
 
 on:
-  schedule:
-    # shortly after the video bulletin's midnight slots (Beirut local):
-    - cron: "15 21 * * *"   # 00:15 local during EEST (UTC+3)
-    - cron: "15 22 * * *"   # 00:15 local during EET  (UTC+2)
-    # The off-season run finds the deck already rendered for the day and
-    # exits; the publish step is deduplicated by the .last_ig marker.
+  # schedule:
+  #   # shortly after the video bulletin's midnight slots (Beirut local):
+  #   - cron: "15 21 * * *"   # 00:15 local during EEST (UTC+3)
+  #   - cron: "15 22 * * *"   # 00:15 local during EET  (UTC+2)
+  #   # The off-season run finds the deck already rendered for the day and
+  #   # exits; the publish step is deduplicated by the .last_ig marker.
   workflow_dispatch:
     inputs:
       target_date:
